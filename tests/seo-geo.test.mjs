@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {vehicles,vehicleHref} from '../src/data/catalog';
 import {catalogCardData} from '../src/data/catalogCardData';
-import {blankCatalogFilters,matchesCatalog,usedCatalogRanges} from '../src/data/catalogFilters';
+import {blankCatalogFilters,catalogRanges,matchesCatalog} from '../src/data/catalogFilters';
 import {sortCatalogVehicles} from '../src/data/catalogSort';
 import {vehicleCategories} from '../src/data/vehicleCategories';
 import {assembleVehicleDetails} from '../src/data/vehicleDetailAssembly';
@@ -12,6 +12,7 @@ import {siteEntities} from '../src/data/siteStructuredData';
 import {destinationGuides} from '../src/data/destinationGuides';
 import {procurementGuides} from '../src/data/procurementGuides';
 import {company} from '../src/data/company';
+import withdrawnGuides from '../src/data/withdrawnBuyingGuides.json';
 const today=new Date('2026-11-06T00:00:00Z');
 const ids=rows=>rows.map(vehicleHref);
 test('card projection reduces catalog serialization by at least 70 percent without exporting detailed evidence',()=>{
@@ -30,7 +31,7 @@ test('all brand, category, powertrain, range and version searches retain the sam
  for(const kind of ['new','used']){
   const full=vehicles.filter(v=>v.kind===kind),cards=full.map(catalogCardData),base=blankCatalogFilters(kind);
   const filters=[base,...vehicleCategories.map(category=>({...base,category})),...[...new Set(full.map(v=>v.brandSlug))].map(brand=>({...base,brands:[brand]})),...[...new Set(full.map(v=>v.powertrain))].map(power=>({...base,power})),...full.map(v=>({...base,q:v.defaultVariantName||v.variants?.[0]?.name||v.name}))];
-  if(kind==='used')for(const {key,options}of usedCatalogRanges)for(const option of options)filters.push({...base,[key]:option.value});
+  for(const {key,options}of catalogRanges(kind))for(const option of options)filters.push({...base,[key]:option.value});
   for(const filter of filters)assert.deepEqual(ids(cards.filter(v=>matchesCatalog(v,filter,today))),ids(full.filter(v=>matchesCatalog(v,filter,today))),JSON.stringify(filter));
   for(const sort of ['featured','name','year','mileage'])assert.deepEqual(ids(sortCatalogVehicles(cards,sort,kind)),ids(sortCatalogVehicles(full,sort,kind)));
  }
@@ -44,7 +45,7 @@ test('full detail variants and gallery stay available outside catalog cards',()=
 test('focused buyer information preserves record provenance and has unique metadata without invented offers',()=>{
  const focused=vehicles.filter(v=>['new/byd/seal-07-dm-i','new/toyota/corolla','new/jetour/traveler','used/byd/seagull'].includes(v.kind+'/'+v.brandSlug+'/'+v.slug));assert.equal(focused.length,4);
  assert.equal(new Set(focused.map(vehicleTitle)).size,4);assert.equal(new Set(focused.map(vehicleDescription)).size,4);
- for(const vehicle of focused){const checks=vehicleBuyerChecks(vehicle);assert.equal(checks.checks.length,3);assert.ok(checks.links.length>=3);assert.doesNotMatch(JSON.stringify(vehicleStructuredData(vehicle,'https://keeyakauto.com')),/"(?:offers|price|aggregateRating)"/);}
+ for(const vehicle of focused){const checks=vehicleBuyerChecks(vehicle);assert.equal(checks.checks.length,3);assert.ok(checks.links.length>=1);assert.doesNotMatch(JSON.stringify(vehicleStructuredData(vehicle,'https://keeyakauto.com')),/"(?:offers|price|aggregateRating)"/);}
  const seagull=focused.find(v=>v.kind==='used');assert.match(vehicleBuyerChecks(seagull).intro,new RegExp(seagull.usedRecord.mileageKm.toLocaleString('en-US')));assert.match(vehicleBuyerChecks(seagull).intro,/Current availability/);
 });
 test('site identity uses stable canonical IDs and the documented operator and contact',()=>{
@@ -64,8 +65,9 @@ test('every vehicle has buyer checks, distinct metadata and valid guide links wi
   const detail=assembleVehicleDetails(vehicle),checks=vehicleBuyerChecks(detail);
   assert.ok(checks.heading.includes(vehicle.name),vehicleHref(vehicle));
   assert.equal(checks.checks.length,3);assert.equal(new Set(checks.checks.map(c=>c.title)).size,3);
-  assert.equal(new Set(checks.links.map(l=>l.href)).size,3);
-  for(const link of checks.links)assert.ok(guides.has(link.href),vehicleHref(vehicle)+': '+link.href);
+  assert.ok(checks.links.length>=1,vehicleHref(vehicle));
+  assert.equal(new Set(checks.links.map(l=>l.href)).size,checks.links.length);
+  for(const link of checks.links){assert.ok(guides.has(link.href),vehicleHref(vehicle)+': '+link.href);assert.ok(!withdrawnGuides.paths.includes(link.href),'Withdrawn guide on '+vehicleHref(vehicle)+': '+link.href);}
   if(vehicle.usedRecord){assert.ok(checks.intro.includes(vehicle.usedRecord.mileageKm.toLocaleString('en-US')));assert.ok(checks.intro.includes(vehicle.usedRecord.registrationMonth));}
   titles.push(vehicleTitle(vehicle));descriptions.push(vehicleDescription(detail));
  }

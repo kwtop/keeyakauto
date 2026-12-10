@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "phev-fleet-running-costs",
+    "enWords": 2819,
+    "esWords": 3085,
+    "sections": 8,
+    "blocks": [
+      12,
+      5,
+      20,
+      6,
+      4,
+      3,
+      3,
+      10
+    ],
+    "tableListCellShape": "pass",
+    "numericValues": "pass",
+    "missingNumbers": [],
+    "additionalNumbers": [],
+    "allLinksInOrder": "pass"
+  },
+  {
+    "slug": "choose-mini-truck-cab-bed-delivery",
+    "enWords": 2786,
+    "esWords": 2710,
+    "sections": 8,
+    "blocks": [
+      5,
+      5,
+      4,
+      9,
+      6,
+      4,
+      1,
+      10
+    ],
+    "tableListCellShape": "pass",
+    "numericValues": "pass",
+    "missingNumbers": [],
+    "additionalNumbers": [],
+    "allLinksInOrder": "pass"
+  },
+  {
+    "slug": "family-mpv-vs-seven-seat-suv",
+    "enWords": 2917,
+    "esWords": 2850,
+    "sections": 9,
+    "blocks": [
+      3,
+      3,
+      8,
+      4,
+      8,
+      4,
+      2,
+      2,
+      10
+    ],
+    "tableListCellShape": "pass",
+    "numericValues": "pass",
+    "missingNumbers": [],
+    "additionalNumbers": [],
+    "allLinksInOrder": "pass"
+  },
+  {
+    "slug": "byd-export-supplier",
+    "enWords": 2653,
+    "esWords": 2621,
+    "sections": 7,
+    "blocks": [
+      5,
+      4,
+      10,
+      9,
+      7,
+      1,
+      10
+    ],
+    "tableListCellShape": "pass",
+    "numericValues": "pass",
+    "missingNumbers": [],
+    "additionalNumbers": [],
+    "allLinksInOrder": "pass"
+  }
+]

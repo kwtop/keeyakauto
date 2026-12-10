@@ -15,7 +15,7 @@ import {detailModelScene} from '../src/data/modelVisuals';
 import {assembleVehicleDetails} from '../src/data/vehicleDetailAssembly';
 import {resolveSelectableVariantId,resolveVariantId,selectableVehicleVariants} from '../src/data/vehicleDefaultVariant';
 import detailedData from '../src/data/vehicle-detail-data.json';
-import {comparisonFields,findSpec,specField,summaryMetrics,groupSpecifications} from '../src/components/vehicle-detail/presentation';
+import {comparisonFields,findSpec,specField,summaryMetrics,groupSpecifications,indexSpecifications} from '../src/components/vehicle-detail/presentation';
 import {specificationNote} from '../src/data/keySpecifications';
 import {readFileSync,existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -93,6 +93,18 @@ test('Tiggo 8 homepage entry opens the new detail page and uses its reviewed cov
   assert.ok(!gallery.some(photo=>photo.src===home.image.src),'Scene covers stay outside the product gallery');
   for(const photo of gallery)assert.ok(existsSync('public'+photo.src),photo.src);
   assert.ok(!home.image.src.includes('tiggo-7'));
+});
+
+test('Gallery descriptions reflect reviewed views despite mixed filenames and formats', () => {
+  const tang = vehicles.find(vehicle => vehicle.kind === 'new' && vehicle.brandSlug === 'byd' && vehicle.slug === 'tang-dm-i');
+  const tangGallery = vehicleGalleryPhotos(tang);
+  assert.equal(tangGallery.find(photo => photo.original.endsWith('tang-dm-i-side-view-01.webp')).alt, 'BYD Tang DM-i, front three-quarter view');
+  assert.equal(tangGallery.find(photo => photo.original.endsWith('tang-dm-i-front-three-quarter-01.webp')).alt, 'BYD Tang DM-i, side view');
+
+  const c16 = vehicles.find(vehicle => vehicle.kind === 'used' && vehicle.brandSlug === 'leapmotor' && vehicle.slug === 'c16');
+  const c16Gallery = vehicleGalleryPhotos(c16);
+  assert.equal(c16Gallery.find(photo => photo.original.endsWith('/05.png'))?.alt, 'Leapmotor C16, rear three-quarter view');
+  assert.equal(c16Gallery.find(photo => photo.original.endsWith('/02.jpg'))?.alt, 'Leapmotor C16, front seating area viewed through an open door');
 });
 
 test('collapsed catalog brands show the configured popular brands with actual vehicle records',()=>{
@@ -261,6 +273,24 @@ test('version disclosure groups keep differing test cycles, qualifications and c
  }
 });
 
+test('version comparison pairs only matching range cycles and charging intervals',()=>{
+ const [extendedRange,,batteryElectric]=detailedData.records['aion/i60'].variants;
+ const extendedSpecs=indexSpecifications(extendedRange.specs);
+ const electricSpecs=indexSpecifications(batteryElectric.specs);
+ const rangeKey=cycle=>[...extendedSpecs].find(([,spec])=>spec.field==='electricRange'&&spec.testCycle===cycle)[0];
+ assert.equal(extendedSpecs.get(rangeKey('WLTC')).value,'280');
+ assert.equal(electricSpecs.has(rangeKey('WLTC')),false);
+ assert.equal(extendedSpecs.get(rangeKey('CLTC')).value,'350');
+ assert.equal(electricSpecs.get(rangeKey('CLTC')).value,'520');
+
+ const chargingRows=interval=>detailedData.records['fangchengbao/bao-5'].variants.find(variant=>
+  variant.specs.some(spec=>spec.field==='fastCharging'&&spec.chargeRange===interval)).specs;
+ const standardCharge=indexSpecifications(chargingRows('30–80%'));
+ const flashCharge=indexSpecifications(chargingRows('10–97%'));
+ const standardKey=[...standardCharge].find(([,spec])=>spec.field==='fastCharging'&&spec.chargeRange==='30–80%')[0];
+ assert.equal(flashCharge.has(standardKey),false);
+});
+
 test('unknown specification fields remain visible without borrowing fields from another version',()=>{
  const partial=[{label:'Recorded equipment',value:'Supplied equipment list',source:'Test fixture'}];
  assert.deepEqual(groupSpecifications(partial).map(group=>group.id),['additional']);
@@ -307,7 +337,7 @@ test('new-car discovery includes the original brands and the five imported comme
   assert.deepEqual(newCarBrands.map(brand => brand.slug), requested);
   assert.equal(new Set(newCarBrands.map(brand => brand.slug)).size, 33);
   assert.deepEqual(brands('new'), newCarBrands);
-  assert.equal(vehicles.filter(vehicle => vehicle.kind === 'new').length, 88);
+  assert.equal(vehicles.filter(vehicle => vehicle.kind === 'new').length, 126);
   assert.equal(vehicles.filter(vehicle => vehicle.kind === 'used').length, 31);
   for (const brand of newCarBrands) {
     assert.ok(existsSync('public' + catalogBrandAsset(brand.slug)?.src), `Missing brand mark: ${brand.slug}`);
@@ -360,14 +390,14 @@ test('commercial defaults and conflicts do not merge seating, fuels or charging 
   assert.ok(ec75.variants.every(v=>v.specs.find(s=>s.field==='fastCharging').value==='18'));
 });
 
-test('brands without listed new models retain their selection and inquiry identity', () => {
+test('every new-car brand has listed models and retains its selection and inquiry identity', () => {
   const listed = vehicles.filter(vehicle => vehicle.kind === 'new');
-  const requestOnly = newCarBrands.filter(brand => !listed.some(vehicle => vehicle.brandSlug === brand.slug));
-  assert.equal(requestOnly.length, 10);
-  for (const brand of requestOnly) {
+  for (const brand of newCarBrands) {
     const filters = readCatalogFilters(`?brand=${brand.slug}`);
     assert.deepEqual(filters.brands, [brand.slug]);
-    assert.equal(listed.filter(vehicle => matchesCatalog(vehicle, filters)).length, 0);
+    const results = listed.filter(vehicle => matchesCatalog(vehicle, filters));
+    assert.ok(results.length > 0, brand.slug);
+    assert.deepEqual(results, listed.filter(vehicle => vehicle.brandSlug === brand.slug));
     assert.equal(catalogParameters(filters).get('brand'), brand.slug);
     const draft = draftFromQuery(`?${new URLSearchParams({kind: 'new', brand: brand.name})}`, blankDraft());
     assert.equal(draft.vehicles[0].brand, brand.name);
@@ -397,7 +427,7 @@ test('every used-car brand has a local genuine mark and every showroom cover ret
     const cover=vehicleCardPhoto(vehicle);
     const expected=usedShowroomCovers[`${vehicle.brandSlug}/${vehicle.slug}`];
     assert.ok(expected,`Missing showroom cover: ${vehicle.name}`);
-    assert.deepEqual(cover,{...expected,'data-ai-showroom':'true'});
+    assert.deepEqual(cover,{...expected,showroom:true});
     for(const candidate of cover.srcSet.split(', ')){
       assert.ok(existsSync('public'+candidate.split(' ')[0]),`Missing showroom image: ${candidate}`);
     }

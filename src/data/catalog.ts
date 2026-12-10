@@ -2,6 +2,7 @@ import publicData from './vehicle-public-data.json';
 import usedData from './used-vehicle-data.json';
 import usedPresentations from './used-car-presentations.json';
 import {newCarPhotoOrder} from './newCarPhotoOrder';
+import {vehiclePhotoAltTemplate} from './vehiclePhotoDescriptions';
 import {vehicleCategory, type VehicleCategory} from './vehicleCategories';
 import {newCarBrands} from './catalogBrands';
 import {vehicleHref} from './catalogPaths';
@@ -25,7 +26,7 @@ export type VehicleImage = {
   alt: string;
   treatment: 'original' | 'corrected' | 'generated';
   evidenceType: 'model-reference' | 'stock-unit' | 'concept';
-  note: string;
+  note?: string;
 };
 
 export type VehicleVariant = {
@@ -100,19 +101,12 @@ const localNewVehicles = publicData.records
   .map(record => {
     const vehicle = record as Vehicle;
     const key = `${vehicle.brandSlug}/${vehicle.slug}`;
-    const order = newCarPhotoOrder[key] ?? ('photoOrder' in record ? record.photoOrder as number[] : undefined);
+    const order = ('photoOrder' in record ? record.photoOrder as number[] : undefined) ?? newCarPhotoOrder[key];
     const photos = vehicle.gallery ?? [];
     if (!order || order.length !== photos.length || new Set(order).size !== photos.length || order.some(index => !photos[index])) {
       throw new Error(`Invalid photo order for ${vehicle.brandSlug}/${vehicle.slug}`);
     }
-    const gallery = order.map((index, position) => ({
-      src: photos[index].src,
-      ...(photos[index].original ? {original:photos[index].original} : {}),
-      alt: `${vehicle.name} model reference photograph ${position + 1}`,
-      treatment: photos[index].treatment,
-      evidenceType: photos[index].evidenceType,
-      note: photos[index].note,
-    }));
+    const gallery = order.map(index => photos[index]);
     return {...vehicle, category: vehicleCategory(vehicle) || undefined, image: gallery[0].src, gallery};
   });
 
@@ -137,15 +131,19 @@ export const vehicles: Vehicle[] = [
     availability: 'Unverified' as const,
     gallery: [{
       src: vehicle.image,
-      alt: `${vehicle.name} photograph from a past third-party listing`,
+      alt: vehicle.name,
       treatment: 'original' as const,
       evidenceType: 'model-reference' as const,
       note: 'Photograph from a past third-party listing. It does not show a confirmed KEEYAK stock vehicle or its current condition.',
     }],
   })),
 ].map(vehicle => {
+  const gallery = vehicle.gallery?.map(photo => ({
+    ...photo,
+    alt: vehiclePhotoAltTemplate(photo.src).replace('{model}', () => vehicle.name),
+  }));
   const presentation = (usedPresentations as Record<string, Vehicle['presentationImage']>)[`${vehicle.brandSlug}/${vehicle.slug}`];
-  return vehicle.kind === 'used' && presentation ? {...vehicle, presentationImage: presentation} : vehicle;
+  return {...vehicle, gallery, ...(vehicle.kind === 'used' && presentation ? {presentationImage: presentation} : {})};
 });
 
 export const vehicleDataSummary = publicData.summary;

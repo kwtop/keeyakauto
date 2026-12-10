@@ -1,6 +1,7 @@
 import type {Vehicle,VehicleVariant} from './catalog';
 import {countryGuidePath,purchaseGuidePath,type GuideLink} from './guideEditorial';
 import {vehicleCategory} from './vehicleCategories';
+import {publishedGuideLinks} from './guidePublication';
 export type BuyerCheck={title:string;body:string;icon?:'layout'|'battery'|'engine'|'inspection'|'quote'|'load'};
 export type BuyerChecks={heading:string;intro:string;checks:BuyerCheck[];links:GuideLink[]};
 type Selection={selected?:VehicleVariant;unlisted?:boolean};
@@ -35,6 +36,11 @@ const content:Record<string,BuyerChecks>={
  },
 };
 export function vehicleBuyerChecks(vehicle:Vehicle,selection:Selection={}):BuyerChecks{
+ const checks = buildVehicleBuyerChecks(vehicle, selection);
+ return {...checks, links: publishedGuideLinks(checks.links)};
+}
+
+function buildVehicleBuyerChecks(vehicle:Vehicle,selection:Selection={}):BuyerChecks{
  if(vehicle.kind==='new'&&selection.unlisted)return {
   heading:`Confirm the ${vehicle.name} version before ordering`,
   intro:'The linked version is not listed. Resolve its original designation before using another version’s specifications.',

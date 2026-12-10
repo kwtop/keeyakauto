@@ -1,0 +1,7 @@
+{
+  "fourDistinctTopics": true,
+  "new": 3,
+  "update": 1,
+  "dedup": "28 owns existing inspection-commissioning URL; source02A01 also proposes that URL but is not used in this batch and must later resolve its broader used-car buying intent. Existing source02 condition checklist retained. New05 route energy,20 VW order,26 model fit have distinct decisions.",
+  "withheldSource": "23_03 Chery powertrain: central China manual could not be revalidated (web and primary host connection failure), replaced by26_02; no unsupported engine/fluid claims published."
+}

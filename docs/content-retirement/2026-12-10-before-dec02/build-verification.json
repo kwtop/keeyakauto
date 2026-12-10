@@ -1,0 +1,18 @@
+{
+  "verifiedAt": "2026-12-10T09:59:11.858Z",
+  "removedArticles": 20,
+  "removedLocaleUrls": 40,
+  "retainedArticles": 17,
+  "retainedLocaleUrls": 34,
+  "canonicalUrls": 576,
+  "en": 288,
+  "es": 288,
+  "checkedInternalLinks": 157942,
+  "withdrawnLinkReferences": 0,
+  "withdrawnSchemaReferences": 0,
+  "htmlAndMarkdownRemoval": "pass",
+  "retainedCanonicalAndHreflang": "pass",
+  "retainedArticleParagraphs": "unchanged",
+  "hubLayout": "pass",
+  "deployment": "not-performed"
+}

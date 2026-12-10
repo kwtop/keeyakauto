@@ -20,3 +20,6 @@
 /rss.xml
   Content-Type: application/rss+xml; charset=utf-8
   Cache-Control: public, max-age=300
+
+/es/*
+  Content-Language: es-419

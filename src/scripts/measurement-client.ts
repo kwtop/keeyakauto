@@ -39,12 +39,26 @@ function initialize(){
   const declineButton=preferences?.querySelector<HTMLButtonElement>('[data-decline-measurement]');
   const status=preferences?.querySelector<HTMLElement>('[data-measurement-status]');
   let mode=measurementMode(),queue:QueuedEvent[]=[],timer=0,sessionAt=0,starting:Promise<boolean>|null=null,busy=false,retries=0;
+  const spanish=document.documentElement.lang.startsWith('es');
+  const copy=spanish?{
+    blocked:'La configuración de privacidad del navegador mantiene desactivada la medición de uso.',
+    detailed:'La medición de uso del sitio está activada.',
+    anonymous:'El conteo anónimo de uso está activado.',
+    off:'La medición de uso está desactivada.',
+    saveError:'El navegador no pudo guardar esta preferencia.',
+  }:{
+    blocked:'Your browser privacy preference keeps usage measurement off.',
+    detailed:'Website usage measurement is on.',
+    anonymous:'Anonymous usage counts are on.',
+    off:'Usage measurement is off.',
+    saveError:'Your browser could not save this preference.',
+  };
   function showPreference(message?:string){
     const blocked=browserOptsOut();
     allowButtons.forEach(button=>button.disabled=mode==='detailed'||blocked);
     basicButtons.forEach(button=>button.disabled=blocked);
     if(declineButton)declineButton.disabled=mode==='off';
-    if(status)status.textContent=message??(blocked?'Your browser privacy preference keeps usage measurement off.':mode==='detailed'?'Website usage measurement is on.':mode==='anonymous'?'Anonymous usage counts are on.':'Usage measurement is off.');
+    if(status)status.textContent=message??(blocked?copy.blocked:copy[mode]);
     if(preferences)preferences.hidden=false;
   }
   if(mode==='detailed')try{const saved=JSON.parse(sessionStorage.getItem(PENDING)||'null');if(saved&&Date.now()-saved.at<30*60000&&Array.isArray(saved.events))queue=saved.events.slice(0,90).map((event:EventRecord)=>({event,mode:'detailed'}));}catch{}
@@ -126,13 +140,13 @@ function initialize(){
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')void flush();});
   allowButtons.forEach(button=>button.addEventListener('click',()=>{
     if(mode==='detailed'||browserOptsOut())return;
-    try{localStorage.setItem(CONSENT,'allowed');}catch{showPreference('Your browser could not save this preference.');return;}
+    try{localStorage.setItem(CONSENT,'allowed');}catch{showPreference(copy.saveError);return;}
     updateMode();
     if(measurementAllowed())void session();
   }));
   basicButtons.forEach(button=>button.addEventListener('click',()=>{
     if(browserOptsOut())return;
-    try{localStorage.setItem(CONSENT,'basic');}catch{showPreference('Your browser could not save this preference.');return;}
+    try{localStorage.setItem(CONSENT,'basic');}catch{showPreference(copy.saveError);return;}
     updateMode();
     void jsonPost('/api/telemetry/forget/',{}).catch(()=>{});
   }));

@@ -1,0 +1,38 @@
+{
+  "cutoffExclusive": "2026-12-02",
+  "withdrawnOn": "2026-12-10",
+  "reason": "User requested removal of Buying Guide articles dated before 2 December 2026 in English and Spanish.",
+  "paths": [
+    "/export-services/buying-guide/car-import-documents-checklist/",
+    "/export-services/buying-guide/car-order-payment-and-changes/",
+    "/export-services/buying-guide/car-warranty-and-after-sales/",
+    "/export-services/buying-guide/check-car-import-eligibility/",
+    "/export-services/buying-guide/compare-car-export-quotes/",
+    "/export-services/buying-guide/countries/algeria/",
+    "/export-services/buying-guide/countries/bolivia/",
+    "/export-services/buying-guide/countries/chile/",
+    "/export-services/buying-guide/countries/colombia/",
+    "/export-services/buying-guide/countries/ecuador/",
+    "/export-services/buying-guide/countries/egypt/",
+    "/export-services/buying-guide/countries/mexico/",
+    "/export-services/buying-guide/countries/morocco/",
+    "/export-services/buying-guide/countries/peru/",
+    "/export-services/buying-guide/countries/tunisia/",
+    "/export-services/buying-guide/exw-fob-cif-car-shipping/",
+    "/export-services/buying-guide/how-to-buy-cars-from-china/",
+    "/export-services/buying-guide/new-vs-used-cars/",
+    "/export-services/buying-guide/used-ev-battery-report/",
+    "/export-services/buying-guide/vehicle-arrival-checklist/"
+  ],
+  "hubAnchors": [
+    "country-guides",
+    "process",
+    "destination",
+    "destination-check",
+    "quotation",
+    "payment",
+    "documents",
+    "arrival-checks",
+    "warranty"
+  ]
+}

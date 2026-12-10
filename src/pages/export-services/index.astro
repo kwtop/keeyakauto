@@ -1,13 +1,21 @@
 ---
 import TrustLayout from '../../layouts/TrustLayout.astro';
 import {exportLinks} from '../../data/exportServices';
+import {caseStudies, caseStudiesPath, type CasePhoto} from '../../data/exportCaseStudies';
 import {trustPages} from '../../data/trustContent';
 import {trustMedia} from '../../data/trustMedia';
 import TrustBlock from '../../components/trust/TrustBlock.astro';
 import '../../styles/export-illustrated.css';
 
 const {title, description, label, group, opening} = trustPages.overview;
-const cardImages = ['buying-guide-multibrand', 'vehicle-inspection-evidence', 'shipping', 'support-branded', 'records'];
+const cardImages: Record<string, ReturnType<typeof trustMedia> | CasePhoto> = {
+  '/export-services/buying-guide/': trustMedia('buying-guide-multibrand'),
+  '/export-services/sourcing-inspection/': trustMedia('vehicle-inspection-evidence'),
+  '/export-services/shipping-support/': trustMedia('shipping'),
+  [caseStudiesPath]: caseStudies[0].photos[0],
+  '/export-services/after-sales/': trustMedia('support-branded'),
+  '/export-services/faq/': trustMedia('records'),
+};
 const intro = opening.body.split('\n')[0];
 const steps = [
   {title: 'Send your brief', body: 'Share the models, quantity and destination so we can prepare the vehicle search.', href: '/quote/?service=export-services', action: 'Request a quote'},
@@ -26,14 +34,13 @@ const steps = [
 
   <ul id="services" class="tc-wrap overview-services" aria-label="Export services and buying resources">
     {exportLinks.map((link, index) => {
-      const wide = index >= 3;
-      const asset = trustMedia(cardImages[index]);
-      return <li class:list={{'overview-service--wide': wide}}>
+      const asset = cardImages[link.href];
+      return <li>
         <a class="overview-card" href={link.href} aria-labelledby={`service-title-${index}`} aria-describedby={`service-summary-${index}`}>
-          <img src={asset.src} srcset={asset.srcset}
-            sizes={wide ? '(max-width: 679px) calc(100vw - 50px), (max-width: 1416px) 47vw, 640px' : '(max-width: 679px) calc(100vw - 50px), (max-width: 1416px) 31vw, 420px'}
-            width={asset.width} height={asset.height} alt={asset.alt}
-            loading={wide ? 'lazy' : 'eager'} decoding="async" data-asset-kind={asset.kind}/>
+          <img src={asset.src} srcset={'srcset' in asset ? asset.srcset : undefined}
+            sizes="(max-width: 679px) calc(100vw - 50px), (max-width: 1416px) 31vw, 420px"
+            width={asset.width} height={asset.height} alt={'alt' in asset ? asset.alt : asset.caption}
+            loading={index < 3 ? 'eager' : 'lazy'} decoding="async"/>
           <div class="overview-card-copy">
             <h2 id={`service-title-${index}`}>{link.label}</h2>
             <p id={`service-summary-${index}`}>{link.summary}</p>
@@ -66,14 +73,13 @@ const steps = [
   :global(body.inner-autohaus #main) .overview-opening .tc-button { margin-top: 6px; }
   :global(body.inner-autohaus #main) .overview-services {
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: var(--space-grid);
     margin: 0 auto clamp(56px, 7vw, 88px);
     padding: 0;
     list-style: none;
   }
-  .overview-services > li { grid-column: span 2; min-width: 0; }
-  .overview-services > .overview-service--wide { grid-column: span 3; }
+  .overview-services > li { min-width: 0; }
   /* Autohaus-style photo cards: white frame, title and summary set on a dark fade over the photograph. */
   .overview-card {
     position: relative;
@@ -94,13 +100,12 @@ const steps = [
     display: block;
     width: 100%;
     height: 100%;
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
     border-radius: 20px;
     transition: transform 400ms ease;
   }
   .overview-card:hover img { transform: scale(1.03); }
-  .overview-service--wide .overview-card img { aspect-ratio: 16 / 9; }
   :global(body.inner-autohaus #main) .overview-card-copy {
     position: absolute;
     inset: auto 4px 4px;
@@ -127,9 +132,6 @@ const steps = [
   }
   @media (max-width: 679px) {
     :global(body.inner-autohaus #main) .overview-services { grid-template-columns: minmax(0, 1fr); }
-    .overview-services > li,
-    .overview-services > .overview-service--wide { grid-column: 1; }
-    .overview-card img, .overview-service--wide .overview-card img { aspect-ratio: 4 / 3; }
     .overview-steps { grid-template-columns: minmax(0, 1fr); }
   }
   @media (max-width: 599px) {

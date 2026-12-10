@@ -1,0 +1,78 @@
+{
+  "checkedAt": "2026-12-09T02:13:09.601448+00:00",
+  "primarySources": [
+    {
+      "url": "https://afdc.energy.gov/vehicles/electric-basics-phev",
+      "verified": "External charging, use pattern and low-charge hybrid operation; no universal model fuel consumption."
+    },
+    {
+      "url": "https://afdc.energy.gov/vehicles/electric-basics-hev",
+      "verified": "HEVs charge from engine and regeneration, not external plug."
+    },
+    {
+      "url": "https://www.fueleconomy.gov/feg/label/learn-more-PHEV-label.shtml",
+      "verified": "Separate electricity and gasoline operating figures; US label explicitly not China certification."
+    },
+    {
+      "url": "https://afdc.energy.gov/vehicles/electric-maintenance",
+      "verified": "PHEVs retain combustion-engine maintenance; BEVs generally fewer moving parts/fluids."
+    },
+    {
+      "url": "https://www.isi.fraunhofer.de/en/presse/2022/presseinfo-16-Kraftstoffverbrauch-Plug-in-Hybridfahrzeuge.html",
+      "verified": "2022 historical study about 9000 European PHEVs; not current Chinese fleet prediction."
+    },
+    {
+      "url": "https://www.sgmw.com.cn/carDetail?id=36",
+      "verified": "1.5L single/double cab columns: 2/5 occupants, bed 2710/2080 x1520x320 mm, no common model year asserted."
+    },
+    {
+      "url": "https://www.isuzucv.com/en/app/site/pdf?file=2023ProductBrochure_Final.pdf",
+      "verified": "2023 N/F-series brochure supports cab-over space principle only, no transfer of dimensions to Chinese trucks."
+    },
+    {
+      "url": "https://bluesky-cogcms-prodb.cdn.imgeng.in/media/20thm13x/900434-harris-maxus-mifa-7-a4-print-high-res.pdf",
+      "verified": "UK Elite77/Luxury77/Premium90 tables max sliding opening710mm, approx280/760L third row unfolded/folded, no model year invented."
+    },
+    {
+      "url": "https://www.gacgroup.com/en/mpv/gac-m8",
+      "verified": "Primary HTML fetched after web reader failure: Folding third row provides trunk depth up to1200mm; no seven-seat load claim."
+    },
+    {
+      "url": "https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats",
+      "verified": "Actual restraint/vehicle fit and both manuals; US advice not global legal approval."
+    },
+    {
+      "url": "https://www.gov.uk/vehicle-weights-explained",
+      "verified": "Maximum authorised mass includes vehicle and load; UK framework scoped."
+    },
+    {
+      "url": "https://academy.iccwbo.org/incoterms/article/incoterms-2020-cip-or-cif/",
+      "verified": "CIF sea/inland waterway; on-board risk transfer; freight/insurance destinationport; default ICC C cover; buyer import formalities."
+    },
+    {
+      "url": "https://www.mofcom.gov.cn/zfxxgk/fdzdgknr/ztfl/dwmygl/art/2025/art_bcd653aa3c5b41ecae19386c12d34cc3.html",
+      "verified": "Announcement2025No54 specified VIN pure-electric passenger vehicles reference8703801090 licence management from2026-01-01; not all vehicles or seller proof."
+    },
+    {
+      "url": "https://single-market-economy.ec.europa.eu/sectors/automotive-industry/technical-harmonisation/technical-harmonisation-eu_en",
+      "verified": "EU manufacturer CoC and type approval; no Chinese compliance equivalence."
+    }
+  ],
+  "editorialCorrection": "PHEV rounded23.3% threshold clarified as energy-cost break-even rather than cheaper to run. Source original kept unchanged.",
+  "originalCalculationsRecomputed": {
+    "HEVannual": 1497.6,
+    "PHEVannualAt75_40_10": [
+      1012.2,
+      1340.64,
+      1622.16
+    ],
+    "energyBreakEven": 0.2327365728900256,
+    "fourYearRecoveryShare": 0.8721227621483376,
+    "miniTruckBedDifference": 630,
+    "MPVluggageAllowance": 140,
+    "BYDquoteTotal": 116000,
+    "BYDsplitStorage": 2400
+  },
+  "catalogExamples": "Actual built Wuling Zhiguang/Rongguang/Rongguang New pages match cited selected version and length; BYD Seagull page includes both2026 305km Active/Freedom. No stock or independent specification certification asserted.",
+  "citationCorrection": "ICC old Incoterms2020 URL redirects to framework hub. Original URL retained and direct ICC Academy link added next to defaultCIF ICC(C) cover statement in both languages."
+}

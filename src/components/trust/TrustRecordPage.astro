@@ -1,33 +1,69 @@
 ---
 import TrustLayout from '../../layouts/TrustLayout.astro';
 import TrustFigure from './TrustFigure.astro';
+import TrustRecordPhotos from './TrustRecordPhotos.astro';
 import {companyEvents,eventHref,type CompanyEvent} from '../../data/companyNews';
 import {storyMedia,trustMedia} from '../../data/trustMedia';
 import '../../styles/news-record.css';
 interface Props { event:CompanyEvent; }
 const {event}=Astro.props;
-const key=storyMedia[event.slug];
+const key=event.coverMedia ?? storyMedia[event.slug];
 const cover=trustMedia(key);
 const photographs=event.images.filter(photo=>photo.src!==cover.src);
+const photographsBySource = new Map(photographs.map(photo => [photo.src, photo]));
 const related=companyEvents.filter(item=>item.slug!==event.slug&&item.type===event.type).slice(0,2);
-const sections=event.sections||[{title:event.stage,body:event.body}];
+const sections = event.sections.map(section => ({
+  ...section,
+  photos: (section.photoSources ?? [])
+    .map(src => photographsBySource.get(src))
+    .filter(photo => photo !== undefined),
+}));
+const placedSources = new Set(sections.flatMap(section => section.photos.map(photo => photo.src)));
+const hasSectionPhotos = sections.some(section => section.photos.length > 0 || section.locationViews?.length);
+const remainingPhotos = photographs.filter(photo => !placedSources.has(photo.src));
+const temporalCoverage=event.endDate ? `${event.date}/${event.endDate}` : event.date;
 ---
-<TrustLayout title={event.title} label={event.title} group="about" pageType="Article" modified="2026-10-28" article={{eventMonth:event.date,section:event.type,images:[trustMedia(key).src,...event.images.map(photo=>photo.src)]}} parents={[{name:'News & Events',url:'/about/news/'}]} description={event.summary} image={trustMedia(key).src}>
- <article class="news-record">
+<TrustLayout
+ title={event.title}
+ label={event.title}
+ group="about"
+ pageType="Article"
+ modified={event.modified ?? "2026-10-28"}
+ article={{
+   eventMonth: temporalCoverage,
+   section: event.type,
+   images: [cover.src, ...photographs.filter(photo => photo.kind !== 'document').map(photo => photo.src)],
+   citations: event.citations,
+ }}
+ parents={[{name:'News & Events',url:'/about/news/'}]}
+ description={event.summary}
+ image={cover.src}
+>
+ <article class:list={['news-record', { 'news-record--photo-story': hasSectionPhotos, 'news-record--panoramic-cover': event.panoramicCover }]}>
   <div class:list={['tc-wrap','tc-event-lead',{'tc-event-lead--portrait':cover.height>cover.width}]}>
    <header class="tc-event-heading" data-core-module data-module="record-opening">
-    <p class="tc-story-meta"><time datetime={event.date}>{event.dateLabel}</time><span>{event.location}</span><span>{event.type}</span></p>
+    <p class="tc-story-meta"><time datetime={event.date}>{event.dateLabel}</time><span>{event.location}</span></p>
     <h1>{event.title}</h1>
     <p class="news-record-summary">{event.summary}</p>
    </header>
-   <div class="tc-event-image"><TrustFigure media={key} href={event.images.find(photo=>photo.src===cover.src)?.src} natural priority sitemapImage/></div>
+   <div class="tc-event-image"><TrustFigure media={key} href={cover.original ?? cover.src} wide={hasSectionPhotos} natural priority sitemapImage/></div>
   </div>
-  <section class:list={['tc-wrap','tc-story-body',{'tc-story-body--paired':photographs.length===1,'tc-story-body--text':photographs.length===0}]} data-core-module data-module="record-report">
+  <section class:list={['tc-wrap','tc-story-body',{'tc-story-body--paired':!hasSectionPhotos&&photographs.length===1,'tc-story-body--text':!hasSectionPhotos&&photographs.length===0}]} data-core-module data-module="record-report">
    <div class="tc-story-copy">
-    {sections.map(section=><section class="tc-story-section"><h2>{section.title}</h2>{section.body.map(paragraph=><p>{paragraph}</p>)}</section>)}
+    {sections.map(section => (
+      <section class:list={['tc-story-section', { 'tc-story-section--with-photos': section.photos.length > 0 || section.locationViews?.length }]}>
+        <div class="tc-story-section-text">
+          <h2>{section.title}</h2>
+          {section.body.map(paragraph => <p>{paragraph}</p>)}
+        </div>
+        {(section.photos.length > 0 || Boolean(section.locationViews?.length)) && (
+          <TrustRecordPhotos photos={section.photos} locationViews={section.locationViews} sectionLayout />
+        )}
+      </section>
+    ))}
     {event.slug==='indonesia-exhibition-2024'&&<div class="tc-links"><a class="tc-text-link" href="/images/company/records/inapa-2024-original.jpg" target="_blank" rel="noopener noreferrer">Original INAPA participation record</a></div>}
    </div>
-   {photographs.length>0&&<div class="tc-story-source-gallery" data-count={photographs.length}>{photographs.map(photo=><figure><a href={photo.src} target="_blank" rel="noopener noreferrer"><img src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy" decoding="async" data-sitemap-image=""/></a></figure>)}</div>}
+   {remainingPhotos.length > 0 && <TrustRecordPhotos photos={remainingPhotos} />}
   </section>
   <section class="tc-block tc-related-records" data-core-module data-module="related-records">
    <div class="tc-wrap">

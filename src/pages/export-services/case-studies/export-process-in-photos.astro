@@ -1,0 +1,33 @@
+---
+import {ArrowLeft} from '@lucide/astro';
+import TrustLayout from '../../../layouts/TrustLayout.astro';
+import ExportCasePhoto from '../../../components/export/ExportCasePhoto.astro';
+import ExportCaseLightbox from '../../../components/export/ExportCaseLightbox.astro';
+import {caseStudiesLink, caseStudiesPath, workflow, workflowCover} from '../../../data/exportCaseStudies';
+import {localeFromPath} from '../../../i18n/locale';
+import '../../../styles/export-case-studies.css';
+const locale = localeFromPath(Astro.url.pathname);
+---
+<TrustLayout title={workflow.title} description={workflow.summary} label={workflow.title} group="export"
+  image={workflowCover.src} parents={[{name: caseStudiesLink.label, url: caseStudiesPath}]}>
+  <div class="tc-wrap export-case-page export-case-page--workflow">
+    <header class="export-case-heading">
+      <h1>{workflow.title}</h1>
+      <p>{workflow.intro}</p>
+    </header>
+
+    {workflow.groups.map(group => <section class="export-case-gallery-section" aria-labelledby={group.id}>
+      <h2 id={group.id}>{group.title}</h2>
+      <p class="export-case-process-copy">{group.notes[locale]}</p>
+      <div class="export-case-gallery">
+        {group.photos.map(photo => <ExportCasePhoto {photo}/>)}
+      </div>
+    </section>)}
+
+    <div class="export-case-next">
+      <a class="tc-text-link" href={caseStudiesPath}><ArrowLeft size={16} aria-hidden="true"/> All export case studies</a>
+      <a class="tc-button" href="/quote/?service=shipping-support">Request a quote</a>
+    </div>
+  </div>
+  <ExportCaseLightbox/>
+</TrustLayout>

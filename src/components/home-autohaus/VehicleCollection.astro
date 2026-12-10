@@ -12,7 +12,7 @@ import '../../styles/used-catalog.css';
  <div class="ah-container">
   <span id="used-models" class="ah-model-anchor" aria-hidden="true"></span>
   <div class="ah-intro ah-model-heading">
-   <h2 id="ah-models-title">Browse new and used cars</h2>
+   <h2 id="ah-models-title">Find Your Ideal Vehicle</h2>
    <nav class="ah-model-tabs" aria-label="Browse car catalogs">
     <a id="ah-new-tab" href="/new-cars/" data-model-kind="new" data-active="true" aria-current="true" aria-controls="ah-new-panel">New Cars</a>
     <a id="ah-used-tab" href="/used-cars/" data-model-kind="used" aria-controls="ah-used-panel">Used Cars</a>
@@ -22,7 +22,7 @@ import '../../styles/used-catalog.css';
    <div class="ah-vehicle-grid ah-model-grid ah-category-grid">
     {homeVehicleCategories.map(category=><a href={categoryHref('new',category.category)} class="ah-vehicle-card ah-category-card" aria-label={`Browse new ${category.label}`} data-category={category.category}>
       <div class="ah-photo-card-inner">
-       <img src={category.src} srcset={category.srcSet} width="960" height="720" sizes="(min-width:1400px) 320px, (min-width:1024px) 23vw, (min-width:900px) 46vw, calc((100vw - 56px) / 2)" alt={category.alt} loading="lazy" decoding="async" data-asset-kind="ai-edited-photograph"/>
+       <img src={category.src} srcset={category.srcSet} width="960" height="720" sizes="(min-width:1400px) 320px, (min-width:1024px) 23vw, (min-width:900px) 46vw, calc((100vw - 56px) / 2)" alt={category.alt} loading="lazy" decoding="async"/>
        <div class="ah-photo-caption"><h3>{category.label}</h3></div>
       </div>
      </a>)}
@@ -34,7 +34,7 @@ import '../../styles/used-catalog.css';
      const photo=vehicleCardPhoto(item.vehicle);
      return <a href={vehicleHref(item.vehicle)} class="ah-vehicle-card ah-used-card" aria-label={item.vehicle.name}>
       <div class="ah-photo-card-inner">
-       <img {...photo} width="960" height="720" sizes="(min-width:1400px) 320px, (min-width:1024px) 23vw, (min-width:600px) 46vw, calc(100vw - 60px - clamp(54px, 13vw, 72px))" alt={`${item.vehicle.name}, ${photo['data-ai-showroom']?'AI-generated showroom presentation':item.vehicle.presentationImage?'AI-edited presentation':'original supplied vehicle photograph'}`} loading="lazy" decoding="async"/>
+       <img src={photo.src} srcset={photo.srcSet} width="960" height="720" sizes="(min-width:1400px) 320px, (min-width:1024px) 23vw, (min-width:600px) 46vw, calc(100vw - 60px - clamp(54px, 13vw, 72px))" alt={photo.showroom?`${item.vehicle.name} shown from the front and side in a showroom`:item.vehicle.name} loading="lazy" decoding="async"/>
        <div class="ah-photo-caption">
         <h3 class="brand-title"><BrandLogo slug={item.vehicle.brandSlug} name={item.vehicle.brand}/><span>{item.vehicle.modelName || item.vehicle.name}</span></h3>
         <p>{item.vehicle.usedRecord?.mileageKm.toLocaleString('en-US')} km · {powertrainLabel(item.vehicle.powertrain)}</p>

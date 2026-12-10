@@ -1,0 +1,112 @@
+{
+  "verifiedAt": "2026-12-08T02:24:31.172Z",
+  "deployment": {
+    "id": "530bd403-021b-416c-8272-080c52431479",
+    "url": "https://530bd403.keeyakauto.pages.dev",
+    "status": "success",
+    "environment": "production",
+    "createdOn": "2026-12-08T02:23:53.204553Z",
+    "previous": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+    "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+    "unchangedRuntimeBindings": true
+  },
+  "sitemap": {
+    "status": 200,
+    "sha256": "f9c3b0c5d0aa09974acee16cbbeb5807e5d8a88ef7e989ff0ec63260e2beff4c",
+    "canonicalUrls": 602,
+    "en": 301,
+    "es": 301,
+    "removed": []
+  },
+  "pages": [
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/inspect-a-used-car-from-china/",
+      "status": 200,
+      "articleTextSha256": "52a18d284799f871d9dfe4fa72bb2fbe1b06c9e9e01d80630dc5d0523cad0fb7",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/inspect-a-used-car-from-china/",
+      "status": 200,
+      "articleTextSha256": "dc4bfdbf2cd919c5ba0d32f252cb4004553ae23496e9fb2a5b7da742341abb4d",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/pickup-payload-crew-cargo/",
+      "status": 200,
+      "articleTextSha256": "2c32697fdba0778ee5dc4f870067b54fe90023280b4c6867d98250469e54d1fe",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/pickup-payload-crew-cargo/",
+      "status": 200,
+      "articleTextSha256": "c04685590b1e8f1b938401a6c66720a9eb43e83b0e476d71aca037878d4f0e58",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+      "status": 200,
+      "articleTextSha256": "4faeb943badb1e18572875800d61ba119fbd2abb2e102ab4d8c02f555e02f91d",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+      "status": 200,
+      "articleTextSha256": "f79dde87abc3b94772c36b12026a3bfbfd389fe9c31e81d286dda496744fc3dc",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/geely-china-software-parts-warranty/",
+      "status": 200,
+      "articleTextSha256": "bd45896dace89f8dd3d3dbba9031b40beff34096dd8799f0657a27d0c7cecc50",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/geely-china-software-parts-warranty/",
+      "status": 200,
+      "articleTextSha256": "a852023bbfc5e44e5573b31d59d50b9413f4c3cd1e406bd2c647b10faa3c914b",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    }
+  ],
+  "collectionEntrances": "pass"
+}

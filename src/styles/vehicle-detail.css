@@ -466,7 +466,6 @@ body.inner-editorial.site-nest.site-volta main .vehicle-design .vd-subtitle{marg
  aspect-ratio:4/3;
  max-height:none;
  border-radius:var(--vd-radius);
- background:var(--vd-paper);
 }
 .vehicle-design .vd-main-photo:not(.vd-main-photo--focused) img{object-fit:contain}
 .vehicle-design .vd-summary{

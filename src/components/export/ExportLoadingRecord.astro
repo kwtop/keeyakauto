@@ -1,0 +1,65 @@
+---
+import {ArrowLeft, ArrowRight} from '@lucide/astro';
+import TrustLayout from '../../layouts/TrustLayout.astro';
+import ExportCasePhoto from './ExportCasePhoto.astro';
+import ExportCaseLightbox from './ExportCaseLightbox.astro';
+import {caseStudies, caseStudiesLink, caseStudiesPath, caseStudyUrl} from '../../data/exportCaseStudies';
+import {destinationCases} from '../../data/destinationCaseStudies';
+import {loadingStories} from '../../data/exportLoadingStories';
+import {localeFromPath, SPANISH} from '../../i18n/locale';
+import '../../styles/export-case-studies.css';
+
+interface Props {
+  study: (typeof caseStudies)[number];
+}
+const {study} = Astro.props;
+const locale = localeFromPath(Astro.url.pathname);
+const es = locale === SPANISH;
+const [cover, ...photos] = study.photos;
+const story = loadingStories[study.slug][locale];
+const destinations = destinationCases.filter(item => item.loadingRecord === study.slug);
+const article = {section: caseStudiesLink.label, collectionUrl: caseStudiesPath, images: study.photos.map(photo => photo.src)};
+---
+<TrustLayout title={study.title} description={study.summary} label={study.title} group="export" image={cover.src}
+  pageType="Article" parents={[{name: caseStudiesLink.label, url: caseStudiesPath}]} {article}>
+  <article class="tc-wrap export-case-page">
+    <header class="export-case-heading export-case-heading--split">
+      <div><h1>{study.title}</h1><p>{study.description}</p></div>
+      <ExportCasePhoto photo={cover} priority/>
+    </header>
+
+    <div class="export-case-story">
+      <div class="export-case-prose">
+        {story.map(section => <section>
+          <h2>{section.title}</h2>
+          <p>{section.body}</p>
+        </section>)}
+      </div>
+      <aside class="export-case-brief" aria-labelledby="related-destinations">
+        <h2 id="related-destinations">{es ? 'Pedidos de ejemplo' : 'Order examples'}</h2>
+        <ul class="export-case-related">
+          {destinations.map(destination => {
+            const copy = destination.text[locale];
+            return <li><a href={caseStudyUrl(destination.slug)}>
+              <span><strong>{copy.country}</strong><small>{copy.summary}</small></span>
+              <ArrowRight size={18} aria-hidden="true"/>
+            </a></li>;
+          })}
+        </ul>
+      </aside>
+    </div>
+
+    <section class="export-case-gallery-section" aria-labelledby="export-case-gallery-title">
+      <h2 id="export-case-gallery-title">Loading photos</h2>
+      <div class="export-case-gallery">
+        {photos.map(photo => <ExportCasePhoto {photo}/>)}
+      </div>
+    </section>
+
+    <div class="export-case-next">
+      <a class="tc-text-link" href={caseStudiesPath}><ArrowLeft size={16} aria-hidden="true"/> All export case studies</a>
+      <a class="tc-button" href="/quote/?service=shipping-support">Request a quote</a>
+    </div>
+  </article>
+  <ExportCaseLightbox/>
+</TrustLayout>

@@ -9,6 +9,7 @@ const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const source = JSON.parse(await readFile(resolve(root, 'src/data/vehicle-source-data.json'), 'utf8'));
 const commercial = JSON.parse(await readFile(resolve(root, 'src/data/commercial-vehicle-source.json'), 'utf8'));
 const supplied = JSON.parse(await readFile(resolve(root, 'src/data/supplied-vehicle-source.json'), 'utf8'));
+const gallerySupplements = JSON.parse(await readFile(resolve(root, 'src/data/vehicle-gallery-supplements.json'), 'utf8'));
 const suppliedKeys = new Set(supplied.records.map(record => `${record.brandSlug}/${record.slug}`));
 const {documentedRecords} = await import('./prepare-vehicle-details.mjs');
 const cjk = /[\u3400-\u9fff]/;
@@ -44,8 +45,19 @@ const records = [...source.records, ...commercial.records, ...supplied.records].
   const preferred = selectDefaultVariant(documented, reference);
   if (!preferred || preferred.technicalReference?.status !== 'documented') throw new Error(`Missing documented default for ${key}`);
   const {publishable, rawSource, internalIssues, sourceModelName, ...publicRecord} = record;
+  const supplement = gallerySupplements[key];
+  const gallery = supplement?.replaceExisting ? [] : [...record.gallery];
+  for (const {src, alt, original} of supplement?.photos ?? []) {
+    gallery.push({
+      src, alt, original, treatment: 'corrected', evidenceType: 'model-reference',
+      note: 'AI-edited model reference. Confirm the exterior and equipment of the vehicle offered.',
+    });
+  }
   return {
     ...publicRecord,
+    ...(supplement && {photoOrder: supplement.photoOrder}),
+    ...(supplement?.replaceExisting && {image: gallery[0].src}),
+    ...(supplement?.photoVersionNote && {photoVersionNote: supplement.photoVersionNote}),
     // Summary facts follow the same default as the detail page. Keep the original
     // variants intact for inbound links; full comparisons remain detail-only.
     defaultVariantId: preferred.id,
@@ -57,7 +69,7 @@ const records = [...source.records, ...commercial.records, ...supplied.records].
       engineDisplacementLitres(preferred.specs.find(spec => spec.field === 'engine')?.value) ??
       trimEngineDisplacementLitres(preferred.name),
     sourceLabel: 'Catalog specification reference',
-    gallery: record.gallery.map(({src, original, alt, treatment, evidenceType, note}) => ({src, ...(original ? {original} : {}), alt, treatment, evidenceType, note: isStandalone ? note : evidenceType==='model-reference' ? 'Model reference photo. Confirm the exact version; not a stock vehicle.' : note})),
+    gallery: gallery.map(({src, original, alt, treatment, evidenceType, note}) => ({src, ...(original ? {original} : {}), alt, treatment, evidenceType, note: isStandalone ? note : evidenceType==='model-reference' ? 'Model reference photo. Confirm the exact version; not a stock vehicle.' : note})),
     specs: publicSpecs(record.specs),
     variants: (isStandalone ? record.variants.filter(variant => variant.id === record.defaultVariantId) : record.variants).map(variant => ({
       ...variant,
@@ -73,7 +85,8 @@ const output = {records, summary: {...source.summary,
   publishedModels: records.length,
   brands: new Set(records.map(record => record.brandSlug)).size,
   variants: source.summary.variants + commercial.summary.variants + supplied.summary.variants,
-  images: source.summary.images + commercial.summary.photos + supplied.summary.photos,
+  images: source.summary.images + commercial.summary.photos + supplied.summary.photos
+    + Object.values(gallerySupplements).reduce((count, supplement) => count + supplement.photos.length, 0),
   publishedImages: records.reduce((count, record) => count + record.gallery.length, 0),
   emptyCategories: [],
 }};

@@ -8,7 +8,7 @@ const root=fileURLToPath(new URL('../',import.meta.url));
 const dist=path.join(root,'dist');
 const origin=new URL(SITE_URL).origin;
 const excludedRoots=new Set(['_qa','design','design-preview','admin','api']);
-const excludedPages=new Set(['/404.html','/quote/thank-you/']);
+const excludedPages=new Set(['/404.html','/quote/thank-you/','/es/quote/thank-you/']);
 const decode=value=>value.replaceAll('&amp;','&').replaceAll('&quot;','"').replaceAll('&#39;',"'");
 const attrs=tag=>Object.fromEntries([...tag.matchAll(/([\w:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g)].map(match=>[match[1].toLowerCase(),decode(match[2]??match[3]) ]));
 const publicUrl=file=>'/'+file.replaceAll(path.sep,'/').replace(/index\.html$/,'');
@@ -27,7 +27,7 @@ async function htmlFiles(directory,prefix=''){
 const files=await htmlFiles(dist);
 const knownPaths=new Set(files.map(publicUrl));
 const urls=new Set(),redirects=[],omitted=[];
-const pageImages=new Map(),checkedImages=new Set();
+const pageImages=new Map(),checkedImages=new Set(),modifiedDates=new Map();
 for(const file of files.sort()){
   const pathname=publicUrl(file);
   if(excludedPages.has(pathname)){omitted.push({path:pathname,reason:'error-or-inquiry-status'});continue;}
@@ -52,6 +52,13 @@ for(const file of files.sort()){
   if(canonical.origin!==origin||canonical.search||canonical.hash)throw new Error(`Invalid canonical: ${pathname}`);
   if(canonical.pathname!==pathname){omitted.push({path:pathname,reason:'canonical-alias'});continue;}
   urls.add(canonical.href);
+  // Use authored Article dates; never turn the build time into a content update.
+  for(const match of html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
+    const data=JSON.parse(match[1]);
+    const nodes=Array.isArray(data)?data:data['@graph']??[data];
+    const article=nodes.find(node=>[node['@type']].flat().includes('Article'));
+    if(article?.dateModified && /^\d{4}-\d{2}-\d{2}(?:T.*)?$/.test(article.dateModified))modifiedDates.set(canonical.href,article.dateModified);
+  }
   for(const [tag] of html.matchAll(/<img\b[^>]*\bdata-sitemap-image=[^>]*>/gi)){
     const {src: imageSrc, 'data-sitemap-image': sitemapSrc}=attrs(tag);
     // A thumbnail can nominate the corresponding full-size delivery image.
@@ -76,7 +83,7 @@ if(urls.size>50000)throw new Error('Split the sitemap before exceeding 50,000 UR
 const locations=[...urls].sort();
 const declaration='<?xml version="1.0" encoding="UTF-8"?>\n';
 const sitemapNamespace='http://www.sitemaps.org/schemas/sitemap/0.9';
-const xml=declaration+`<urlset xmlns="${sitemapNamespace}">\n`+locations.map(url=>`  <url><loc>${escapeXml(url)}</loc></url>`).join('\n')+'\n</urlset>\n';
+const xml=declaration+`<urlset xmlns="${sitemapNamespace}">\n`+locations.map(url=>`  <url><loc>${escapeXml(url)}</loc>${modifiedDates.has(url)?`<lastmod>${escapeXml(modifiedDates.get(url))}</lastmod>`:''}</url>`).join('\n')+'\n</urlset>\n';
 await writeFile(path.join(dist,'sitemap.xml'),xml);
 
 const imageEntries=locations.filter(url=>pageImages.has(url)).map(url=>[

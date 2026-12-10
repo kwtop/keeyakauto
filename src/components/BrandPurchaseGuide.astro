@@ -20,13 +20,13 @@ const replacementImages:Record<string,string>={
  'used:year-mileage':'/images/brand-detail-crops-20261030/used-seat-materials'
 };
 const topics=(isUsed?[
- {id:'year-mileage',title:'Model, year & mileage',icon:Gauge,description:'Name the model, acceptable year range and maximum mileage, in km or miles.',alt:'AI-generated illustration of passenger-seat upholstery, a seat belt and an adjustment lever'},
- {id:'condition-records',title:'Condition & equipment',icon:ClipboardCheck,description:'State condition limits and essential equipment. Request dated photos and vehicle-specific records'+(hasCharging?', including battery records for electrified cars.':'.'),alt:'AI-generated illustration of a paint inspection tool on a generic car panel'},
- {id:'budget-destination',title:'Budget & destination',icon:Wallet,description:'Include budget and currency, quantity, destination and any acceptable alternatives.',alt:'AI-generated illustration of a calculator, car key and route map'}
+ {id:'year-mileage',title:'Model, year & mileage',icon:Gauge,description:'Name the model, acceptable year range and maximum mileage, in km or miles.',alt:'Beige front seat with a seat belt and an adjustment lever'},
+ {id:'condition-records',title:'Condition & equipment',icon:ClipboardCheck,description:'State condition limits and essential equipment. Request dated photos and vehicle-specific records'+(hasCharging?', including battery records for electrified cars.':'.'),alt:'Paint thickness gauge and its probe resting on a car bonnet'},
+ {id:'budget-destination',title:'Budget & destination',icon:Wallet,description:'Include budget and currency, quantity, destination and any acceptable alternatives.',alt:'Calculator, car key and a paper map on a desk'}
 ]:[
- {id:'model-powertrain',title:'Model & powertrain',icon:CarFront,description:items.length?'Specify the exact model and powertrain: '+powerDescription+'.':'Tell us your preferred model and powertrain, including any alternatives you would consider.',alt:'AI-generated illustration of a silver passenger door handle and side-mirror detail'},
- {id:'version-equipment',title:'Version & equipment',icon:SlidersHorizontal,description:'Confirm the model year, trim and essential equipment.'+(hasCharging||!items.length?' For electrified versions, include battery and range requirements.':''),alt:'AI-generated illustration of passenger-seat upholstery and electric adjustment controls'},
- {id:'destination-fit',title:'Use in your market',icon:Globe,description:items.length?'Check steering side'+(hasCharging?', charging connector':'')+', software functions and support at your destination.':'Check steering side, software functions and support at your destination. Include charging compatibility where relevant.',alt:'AI-generated illustration of a car key, compass and route map'}
+ {id:'model-powertrain',title:'Model & powertrain',icon:CarFront,description:items.length?'Specify the exact model and powertrain: '+powerDescription+'.':'Tell us your preferred model and powertrain, including any alternatives you would consider.',alt:'Door handle and side mirror on a silver car'},
+ {id:'version-equipment',title:'Version & equipment',icon:SlidersHorizontal,description:'Confirm the model year, trim and essential equipment.'+(hasCharging||!items.length?' For electrified versions, include battery and range requirements.':''),alt:'Tan front seat with electric adjustment controls'},
+ {id:'destination-fit',title:'Use in your market',icon:Globe,description:items.length?'Check steering side'+(hasCharging?', charging connector':'')+', software functions and support at your destination.':'Check steering side, software functions and support at your destination. Include charging compatibility where relevant.',alt:'Car key and compass on a paper map'}
 ]).map(topic=>({...topic,imageBase:replacementImages[`${kind}:${topic.id}`]??`${imageRoot}/${topic.id}`}));
 ---
 

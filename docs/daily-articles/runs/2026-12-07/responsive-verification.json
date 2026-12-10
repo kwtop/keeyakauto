@@ -1,0 +1,74 @@
+{
+  "verifiedAt": "2026-12-07T02:17:11.573Z",
+  "viewports": [
+    1280,
+    390
+  ],
+  "pages": [
+    {
+      "href": "/guides/comparisons/sedan-size-space-clearance-safety/",
+      "tables": 2,
+      "bodyParagraphs": 42,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/es/guides/comparisons/sedan-size-space-clearance-safety/",
+      "tables": 2,
+      "bodyParagraphs": 42,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "tables": 2,
+      "bodyParagraphs": 33,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/es/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "tables": 2,
+      "bodyParagraphs": 33,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/export-services/buying-guide/changan-version-verification/",
+      "tables": 2,
+      "bodyParagraphs": 34,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/es/export-services/buying-guide/changan-version-verification/",
+      "tables": 2,
+      "bodyParagraphs": 34,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/export-services/buying-guide/chinese-ev-charging-standards/",
+      "tables": 1,
+      "bodyParagraphs": 36,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/es/export-services/buying-guide/chinese-ev-charging-standards/",
+      "tables": 1,
+      "bodyParagraphs": 36,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    }
+  ],
+  "spanishLabelsAndText": "reviewed",
+  "chargingLegacySourceAnchors": [
+    "source-gb-ac",
+    "source-gb-dc",
+    "source-ccs",
+    "source-charging-compatibility"
+  ],
+  "continuousCurrentTerminology": "corrected AC continuous rating wording; observed final rendered Spanish",
+  "viewportReset": true
+}

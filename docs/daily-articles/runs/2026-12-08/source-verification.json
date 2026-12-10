@@ -1,0 +1,135 @@
+{
+  "verifiedAt": "2026-12-08T02:19:00.283Z",
+  "sourceHashes": [
+    {
+      "sourceId": "02 Used Cars from China/02_used_car_inspection.md",
+      "sha256": "eb78e85d8f547a67c9f54d2a29e6676d3449a301a603ca1f75a75ac3f8fbb78b",
+      "unchanged": true
+    },
+    {
+      "sourceId": "12 Pickup Trucks from China/12_02_pickup_payload_crew_and_cargo.md",
+      "sha256": "418c513417526e159651bd77fc6cf3167cdb24f9e7996a1177a81ff521ac10a8",
+      "unchanged": true
+    },
+    {
+      "sourceId": "13 Passenger Vans from China/13_02_airport_transfer_configuration.md",
+      "sha256": "95f2e39c8a2ef32f2a8588c43a91d70d9656e40ee837ae6b8f16c2b0406de73e",
+      "unchanged": true
+    },
+    {
+      "sourceId": "21 Geely Cars/21_03_geely_software_parts_warranty.md",
+      "sha256": "2b710cdff153a332956157f21e47c121b4fd6009c264a2f5fa844ba51c9feeae",
+      "unchanged": true
+    }
+  ],
+  "checked": [
+    {
+      "claim": "VIN decoder identifies manufacturer-supplied data; mileage should be corroborated by dated records and wear; flood warning signs do not prove a clean history",
+      "sources": [
+        "https://www.nhtsa.gov/vin-decoder",
+        "https://www.nhtsa.gov/vehicle-safety/odometer-fraud",
+        "https://www.nhtsa.gov/hurricane-and-flood-damaged-vehicles"
+      ],
+      "evidence": "Current official pages read, including flood page lines88-92 after expanding the returned text. US databases are not presented as coverage of cars used in China."
+    },
+    {
+      "claim": "History report does not replace an independent mechanical inspection; physical condition and history are separate evidence",
+      "source": "https://consumer.ftc.gov/articles/buying-used-car-dealer",
+      "evidence": "Official FTC guidance; US legal requirements are not applied to Chinese exports."
+    },
+    {
+      "claim": "Third-party report for export licence, used passenger standard WM/T8-2022",
+      "source": "https://www.mofcom.gov.cn/zfxxgk/zc/xzgfxwj/art/2024/art_26f709ea06a548088ce4c1bac892ea80.html",
+      "evidence": "Official 2024 No6 notice, section5(4) line125. Extra purchase checks remain separately agreed."
+    },
+    {
+      "claim": "Example checklists separate fluid/structure/brake/steering/transmission and cold/hot operation",
+      "sources": [
+        "https://www.toyotacertified.com/content/dam/tcuv/sections/certifications/brochures/TCUV_Certified_Program_Brochure.pdf?_cl=Cez1xmxwCnEFi8Y75Qak4yt6",
+        "https://www.ford.com/acslibs/content/dam/na/ford/en_us/documents/fba/FBLU01046_FMCK2728000_1Q25_FBA_Gold_InspectionCheck_Dig.pdf",
+        "https://www.sgs.com/en-us/services/used-vehicle-inspection"
+      ],
+      "evidence": "Toyota brochure PDFp3 and Ford official checklist p0/p1 read. Programme scope is not KEEYAK certification; SGS identifies trim/accessories, keys, documents and photographs damage."
+    },
+    {
+      "claim": "Australian Cannon Premium single-cab2.0TD4x2 Auto:2630x1895x250mm,2 seats,1150kg; Premium dual-cab2.0TD4x4 Auto:1520x1520x540mm,5 seats,995kg",
+      "source": "https://a.storyblok.com/f/256395/x/026bc92e20/gwma0307-cannon-brochure-au-20261016.pdf",
+      "evidence": "Downloaded official PDF. Printed pp36-39, PDFpages20-21 extracted and rendered, both column alignments visually checked. Dimensions and masses limited to those Australian variants, different drivetrains/wheelbases acknowledged."
+    },
+    {
+      "claim": "JAC global T9 cargo box1520x1590x470mm; minimum ground clearance210mm",
+      "source": "https://jacen.jac.com.cn/spec-t9/",
+      "evidence": "Current official spec table read at lines87-120. Does not establish loaded clearance, width between wheel arches or T8 specs."
+    },
+    {
+      "claim": "People/accessories and nose load consume payload; total and individual axle ratings apply; anchorage must suit load",
+      "sources": [
+        "https://www.ford.com.au/support/how-tos/owner-resources/vehicle-specifications/what-do-the-different-vehicle-weights-mean",
+        "https://www.gov.uk/vehicle-weights-explained",
+        "https://www.gov.uk/towing-with-car/weight-and-width-limits",
+        "https://www.gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/2-load-securing-the-basics",
+        "https://www.gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/4-ways-to-secure-a-load-in-an-hgv-or-goods-vehicle",
+        "https://www.hse.gov.uk/workplacetransport/vehicles/securingloads.htm"
+      ],
+      "evidence": "Official Ford definitions and British guidance read; destination law remains separate. No universal nose-load proportion is recommended; all example masses hypothetical."
+    },
+    {
+      "claim": "15-passenger van US roof load guidance; 40HC sample internal height2700mm / door2597mm",
+      "sources": [
+        "https://www.nhtsa.gov/vehicle-safety/15-passenger-vans",
+        "https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container/40-standard-high-cube.html"
+      ],
+      "evidence": "Exact official class/market scope retained; carrier sample equipment varies, not a loading approval."
+    },
+    {
+      "claim": "Geely software/settings may change; service centre may requireVIN",
+      "source": "https://geelyprod-static2.oss-ap-southeast-5.aliyuncs.com/products/file/geely_starray_em_i_owner_manual.pdf",
+      "evidence": "September2025 overseas manual, PDFp8 andp240 read. Not evidence of domestic XingyueL English menus."
+    },
+    {
+      "claim": "Overseas app exists; connected-service market/VIN/account eligibility remains to be checked",
+      "sources": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.geely.global.em",
+        "https://www.geelychadstone.com.au/geely-connected-services"
+      ],
+      "evidence": "Official developer listing and Australian dealer own terms read, including embeddedSIM, provider and account-transfer conditions. No China VIN pairing guarantee."
+    },
+    {
+      "claim": "Genuine code checks authenticity not fitment; UAE parts contact is not stock confirmation; Europe provides repair-information resources",
+      "sources": [
+        "https://www.geely.com/en/genuine-spare-parts-verification",
+        "https://www.geely.ae/en/spare-parts",
+        "https://www.geelyauto.eu/service-maintenance"
+      ],
+      "evidence": "Manufacturer/market pages read; no cross-market parts interchange or repair access inferred."
+    },
+    {
+      "claim": "UK warranty applies withinUK and starts first registration, high-voltage capacity provisions separate; UAE policy official-dealer eligibility",
+      "sources": [
+        "https://www.geelyauto.co.uk/geely-auto-warranty-commitment",
+        "https://www.geely.ae/en/service-warranty"
+      ],
+      "evidence": "Exact policy sections read. No UK/UAE duration or threshold transferred to China-market cars; no China VIN warranty guaranteed."
+    }
+  ],
+  "editorialChanges": [
+    "Changed used-inspection H1 to distinguish the existing broader payment-verification page; canonical unchanged.",
+    "Ford checklist now links directly to the primary PDF; wording treats programme as a scope example.",
+    "NHTSA flood-page claim confirmed after reading lower-page content; retained.",
+    "Retained old passenger model references, equipment/photograph qualifications and route/fleet comparisons alongside the full new body.",
+    "Preserved used-inspection named anchors and source IDs; old pages had no datePublished, so no historic date was invented."
+  ],
+  "translation": {
+    "locale": "es-419",
+    "fullBodies": 4,
+    "sectionAndBlockParity": "pass",
+    "externalCitationUrlParity": "pass",
+    "uniqueNumericTokenParity": "pass"
+  },
+  "hypotheticalExamples": [
+    "36700-29100=7600km discrepancy",
+    "5*85+160+80+90+20=775kg;1000-775=225kg;225-120=105kg;105-180=-75kg",
+    "2630-1520=1110mm;1150-995=155kg;5520-5403=117mm",
+    "3500-2420=1080kg;80+75+8*80+8*20+8*7=1011kg;1080-1011=69kg;80+20+7=107kg;1011+107=1118kg;1118-1080=38kg"
+  ]
+}

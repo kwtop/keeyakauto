@@ -49,7 +49,7 @@ export function useInquirySubmission({draft,onSaved,enabled=true,defaultAccepted
   let disposed=false,script=document.querySelector<HTMLScriptElement>('script[data-keeyak-turnstile]');
   const render=()=>{
    if(disposed||!widget.current||!window.turnstile)return;
-   widgetId.current=window.turnstile.render(widget.current,{sitekey:config.siteKey,action:'inquiry',callback:(value:string)=>{setToken(value);setError(current=>current.startsWith('The security check')?'':current);},'expired-callback':()=>setToken(''),'error-callback':()=>{setToken('');setErrorKind('verification');setError('The security check did not load. Try again, or contact us by email or WhatsApp.');}});
+   widgetId.current=window.turnstile.render(widget.current,{sitekey:config.siteKey,action:'inquiry',language:document.documentElement.lang.startsWith('es')?'es':'auto',callback:(value:string)=>{setToken(value);setError(current=>current.startsWith('The security check')?'':current);},'expired-callback':()=>setToken(''),'error-callback':()=>{setToken('');setErrorKind('verification');setError('The security check did not load. Try again, or contact us by email or WhatsApp.');}});
   };
   const scriptError=()=>{if(!disposed){setErrorKind('verification');setError('The security check is unavailable. Try again, or contact us by email or WhatsApp.');}};
   if(window.turnstile)render();else{

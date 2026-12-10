@@ -1,15 +1,13 @@
 import type {APIRoute} from 'astro';
-import {companyEvents, eventHref} from '../data/companyNews';
+import {companyEventsByRecency, eventHref} from '../data/companyNews';
 import {escapeXml} from '../scripts/escape-xml.mjs';
 
 export const GET: APIRoute = ({site, url}) => {
   const base = site ?? url;
   const newsUrl = escapeXml(new URL('/about/news/', base).href);
   const feedUrl = escapeXml(new URL('/rss.xml', base).href);
-  const entries = [...companyEvents].sort((a, b) => b.date.localeCompare(a.date));
-
   // The archive records event dates, so the feed has no inferred publication dates.
-  const items = entries.map(event => {
+  const items = companyEventsByRecency.map(event => {
     const link = escapeXml(new URL(eventHref(event), base).href);
     return `    <item>
       <title>${escapeXml(event.title)}</title>

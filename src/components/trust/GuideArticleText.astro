@@ -1,0 +1,9 @@
+---
+import type {GuideText} from '../../data/vehicleBuyingArticles';
+
+interface Props { parts: GuideText; }
+const {parts} = Astro.props;
+---
+{parts.map(part => typeof part === 'string' ? part : 'href' in part
+  ? <a href={part.href}>{part.text}</a>
+  : <strong>{part.text}</strong>)}

@@ -3,11 +3,12 @@ import ProcurementReading from '../../components/export/ProcurementReading.astro
 import ExportFigure from '../../components/export/ExportFigure.astro';
 import ExportVehicleFigure from '../../components/export/ExportVehicleFigure.astro';
 import { recordsScene, shippingLandscape } from '../../components/export/exportStoryMedia';
+import {isWithdrawnGuideHref} from '../../data/guidePublication';
 const readings = [
   {title:'Plan your car purchase',body:'Choose a car, check the offer and plan the handover.',href:'/export-services/buying-guide/'},
   {title:'Compare models and specifications',body:'Compare versions and specifications, including the test conditions used to measure the figures.',href:'/guides/comparisons/'},
   {title:'Check destination requirements',body:'Check import and registration requirements with your supplier and a local advisor.',href:'/export-services/buying-guide/#country-guides'}
-];
+].filter(reading => !isWithdrawnGuideHref(reading.href));
 ---
 <ProcurementReading title="Car buying guides for importers" description="Guides to choosing a car, comparing quotes and checking import requirements." intro="What to check before choosing a car, accepting a quote or arranging an import." breadcrumb="Buyer Resources" pageClass="reading-resource-hub">
   <div class="reading-resource-index">{readings.map((reading,index)=><article data-core-module={['buying','comparing','destination'][index]} data-module={['buying','comparing','destination'][index]}>

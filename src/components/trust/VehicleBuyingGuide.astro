@@ -1,0 +1,105 @@
+---
+import TrustLayout from '../../layouts/TrustLayout.astro';
+import {buyingGuideInquiry, buyingGuidePath} from '../../data/buyingGuideLibrary';
+import {guideImageAlt, guideImageRoot} from '../../data/guideEditorial';
+import {vehicleBuyingArticleFor, vehicleBuyingArticlesFor, vehicleComparisonPath, type VehicleBuyingArticle} from '../../data/vehicleBuyingArticles';
+import {languageHref, localeFromPath} from '../../i18n/locale';
+import GuideArticleText from './GuideArticleText.astro';
+import LandedCostCalculator from './LandedCostCalculator.astro';
+import messages from '../../i18n/es.json';
+import {translate} from '../../i18n/translate';
+import '../../styles/procurement-guide.css';
+
+interface Props { guide: VehicleBuyingArticle; }
+const locale = localeFromPath(Astro.url.pathname);
+const t=(text:string)=>locale==='es-419'?translate(messages,text):text;
+const guide = vehicleBuyingArticleFor(Astro.props.guide, locale);
+const contentLanguage = guide === Astro.props.guide ? undefined : locale;
+const {title, seoTitle, description, reviewed, topic, intro, sections, sources} = guide;
+const comparison = guide.href.startsWith(vehicleComparisonPath);
+const parent = comparison ? {name: 'Vehicle comparisons', url: vehicleComparisonPath} : {name: 'Buying Guide', url: buyingGuidePath};
+const reviewedDate = new Intl.DateTimeFormat(locale, {dateStyle: 'long', timeZone: 'UTC'}).format(new Date(reviewed));
+const illustration = guideImageRoot + guide.image;
+const image = illustration + '-1440.webp';
+const peers = vehicleBuyingArticlesFor(locale).filter(article => article.topic === topic && article.slug !== guide.slug);
+const article = {section: topic, collectionUrl: parent.url, citations: sources.map(source => languageHref(source.href, locale))};
+const plainText = (parts: VehicleBuyingArticle['intro'][number]) => parts.map(part => typeof part === 'string' ? part : part.text).join('');
+const calculatorSection=guide.slug==='calculate-car-landed-cost'?Astro.props.guide.sections.findIndex(section=>section.heading==='What does a full per-car budget look like?'):-1;
+const chargingSourceId=(href:string)=>guide.slug!=='chinese-ev-charging-standards'?undefined:href.includes('1CABFC2874B7A9C7089442BF8A90CDDA')?'source-gb-ac':href.includes('5928F89DE3DB6FD3FDDC06E709FCC4A2')?'source-gb-dc':href.includes('charin_implementation_guide')?'source-ccs':href==='https://www.charin.global/faq-section/'?'source-charging-compatibility':undefined;
+const articleSourceId=(href:string)=>guide.slug==='inspect-a-used-car-from-china'?(href.includes('mofcom.gov.cn')?'source-used-export':href.includes('sgs.com')?'source-inspection-scope':undefined):chargingSourceId(href);
+---
+<TrustLayout {title} {seoTitle} {description} label={title} group={comparison ? 'guides' : 'export'} pageType="Article"
+  modified={reviewed} published={guide.published} {image} {article} parents={[parent]}>
+  <article class="tc-wrap procurement-guide vehicle-buying-article">
+    <header class="procurement-guide-header">
+      <div class="procurement-guide-intro">
+        <h1 lang={contentLanguage}>{title}</h1>
+        <p lang={contentLanguage}><GuideArticleText parts={intro[0]}/></p>
+        <p class="procurement-guide-meta">
+          <a href="#sources">Sources</a><span aria-hidden="true">·</span>
+          <span>Reviewed <time datetime={reviewed}>{reviewedDate}</time></span>
+        </p>
+      </div>
+      <figure class="procurement-guide-cover">
+        <img src={illustration + '-960.webp'} srcset={`${illustration}-640.webp 640w, ${illustration}-960.webp 960w, ${image} 1440w`}
+          sizes="(max-width: 899px) calc(100vw - 40px), (max-width: 1440px) 46vw, 640px"
+          alt={guideImageAlt[guide.image]} width="1440" height="960" decoding="async"
+          fetchpriority="high" data-sitemap-image={image}/>
+      </figure>
+    </header>
+    <div class="procurement-guide-copy">
+      <div class="vehicle-guide-opening" lang={contentLanguage}>
+        {intro.slice(1).map(parts => <p><GuideArticleText {parts}/></p>)}
+      </div>
+      {sections.map(({heading, blocks}, index) => (
+        <section id={guide.slug==='inspect-a-used-car-from-china'&&index===0?'used-car-checks':`section-${index + 1}`} aria-labelledby={`section-heading-${index + 1}`} lang={contentLanguage}>
+          <h2 id={`section-heading-${index + 1}`}>{heading}</h2>
+          {blocks.map(block => {
+            if (block.type === 'paragraph') return <p><GuideArticleText parts={block.text}/></p>;
+            if (block.type === 'heading') return <h3><GuideArticleText parts={block.text}/></h3>;
+            if (block.type === 'quote') return <blockquote class="procurement-guide-template">{block.paragraphs.map(parts=><p><GuideArticleText {parts}/></p>)}</blockquote>;
+            if (block.type === 'list') {
+              const List = block.ordered ? 'ol' : 'ul';
+              return <List>{block.items.map(parts => <li><GuideArticleText {parts}/></li>)}</List>;
+            }
+            return <div class="procurement-table">
+              <table aria-label={heading}>
+                <thead><tr>{block.headings.map(parts => <th scope="col"><GuideArticleText {parts}/></th>)}</tr></thead>
+                <tbody>{block.rows.map(([label, ...cells]) => (
+                  <tr>
+                    <th scope="row"><GuideArticleText parts={label}/></th>
+                    {cells.map((parts, cell) => <td data-label={plainText(block.headings[cell + 1])}><GuideArticleText {parts}/></td>)}
+                  </tr>
+                ))}</tbody>
+              </table>
+            </div>;
+          })}
+          {index===calculatorSection&&<>
+            <p>{t('Add amounts in one currency. Your broker supplies the tax estimate; the calculator adds the costs. The starting values follow the hypothetical example above.')}</p>
+            <LandedCostCalculator defaults={{quantity:1,unitPrice:12000,origin:150,freight:1000,insurance:100,tax:3471.5,handling:500,delivery:600,other:50}}/>
+          </>}
+        </section>
+      ))}
+      <section id="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources</h2>
+        <ol class="procurement-guide-sources" lang={contentLanguage}>{sources.map(source => <li id={articleSourceId(source.href)}><a href={source.href}>{source.label}</a></li>)}</ol>
+      </section>
+    </div>
+    <nav class="procurement-guide-related" aria-label="Related guides and vehicle inquiries">
+      {peers.map(peer => <a class="tc-text-link" href={peer.href} lang={contentLanguage}>{peer.title}</a>)}
+      <a class="tc-text-link" href={parent.url}>{comparison ? 'Back to vehicle comparisons' : 'Back to Buying Guide'}</a>
+    </nav>
+    <a class="tc-button vehicle-guide-inquiry" href={buyingGuideInquiry}>Request a quote</a>
+  </article>
+</TrustLayout>
+
+<style>
+.vehicle-guide-opening { margin-bottom: clamp(32px, 5vw, 56px); }
+.vehicle-buying-article :is(.procurement-guide-intro, .procurement-guide-copy) :global(a) {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+.vehicle-buying-article .procurement-guide-copy ul { margin-bottom: 15px; }
+.procurement-guide-related { margin-top: clamp(36px, 5vw, 60px); }
+.vehicle-guide-inquiry { margin-top: 20px; }
+</style>

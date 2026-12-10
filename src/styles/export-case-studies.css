@@ -1,0 +1,423 @@
+body.inner-autohaus #main .export-case-page {
+  padding-block: clamp(30px, 4vw, 60px) clamp(64px, 8vw, 112px);
+}
+
+body.inner-autohaus #main .export-case-heading {
+  margin-bottom: clamp(36px, 5vw, 66px);
+}
+
+body.inner-autohaus #main .export-case-heading h1 {
+  max-width: 22ch;
+  margin: 0;
+  font-size: clamp(36px, 4.7vw, 64px);
+  line-height: 1.04;
+}
+
+body.inner-autohaus #main .export-case-heading p {
+  max-width: 60ch;
+  margin: 18px 0 0;
+  color: var(--tc-muted);
+  font-size: clamp(16px, 1.7vw, 20px);
+  line-height: 1.65;
+}
+
+body.inner-autohaus #main .export-case-heading--split {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: clamp(26px, 5vw, 78px);
+  align-items: center;
+}
+
+.export-case-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.export-case-card {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--tc-line);
+  border-radius: 20px;
+  background: #f6f5f2;
+  text-decoration: none;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.export-case-card:hover {
+  border-color: #c5b886;
+  background: #f2efe6;
+}
+
+.export-case-card > img,
+.export-case-workflow-feature > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.export-case-card-copy {
+  position: relative;
+  padding: 20px 48px 24px 21px;
+}
+
+body.inner-autohaus #main .export-case-card h3,
+body.inner-autohaus #main .export-case-workflow-feature h2,
+body.inner-autohaus #main .export-case-next h2,
+body.inner-autohaus #main .export-case-gallery-section h2 {
+  margin: 0;
+  font-size: clamp(24px, 2.5vw, 36px);
+  line-height: 1.15;
+}
+
+body.inner-autohaus #main .export-case-card h3 { font-size: clamp(20px, 1.9vw, 26px); }
+
+body.inner-autohaus #main .export-case-card p,
+body.inner-autohaus #main .export-case-workflow-feature p,
+body.inner-autohaus #main .export-case-next p {
+  margin: 9px 0 0;
+  color: var(--tc-muted);
+  line-height: 1.6;
+}
+
+.export-case-card-copy > svg {
+  position: absolute;
+  top: 23px;
+  right: 18px;
+  transition: transform 180ms ease;
+}
+
+.export-case-card:hover .export-case-card-copy > svg { transform: translateX(3px); }
+
+.export-case-destinations,
+.export-case-records { margin-bottom: clamp(48px, 7vw, 94px); }
+
+body.inner-autohaus #main :is(.export-case-destinations, .export-case-records) > h2 {
+  margin: 0;
+  font-size: clamp(25px, 3vw, 38px);
+  line-height: 1.15;
+}
+
+body.inner-autohaus #main :is(.export-case-destinations, .export-case-records) > p {
+  margin: 10px 0 23px;
+  color: var(--tc-muted);
+  line-height: 1.6;
+}
+
+.export-destination-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 22px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.export-destination-card {
+  display: grid;
+  height: 100%;
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+  overflow: hidden;
+  border: 1px solid var(--tc-line);
+  border-radius: 18px;
+  background: #f6f5f2;
+  text-decoration: none;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.export-destination-card:hover { border-color: #c5b886; background: #f2efe6; }
+.export-destination-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: clamp(120px, 14vw, 178px);
+  object-fit: cover;
+}
+
+.export-destination-card > div {
+  position: relative;
+  align-self: center;
+  padding: clamp(13px, 2.1vw, 30px) clamp(30px, 3vw, 47px) clamp(13px, 2.1vw, 30px) clamp(13px, 2.1vw, 25px);
+}
+
+body.inner-autohaus #main .export-destination-card h3 {
+  margin: 0;
+  font-size: clamp(21px, 2.6vw, 33px);
+  line-height: 1.1;
+}
+
+body.inner-autohaus #main .export-destination-card p {
+  margin: 9px 0 0;
+  color: var(--tc-muted);
+  font-size: clamp(14px, 1.25vw, 16px);
+  line-height: 1.5;
+}
+
+.export-destination-card svg {
+  position: absolute;
+  top: 50%;
+  right: clamp(10px, 1.5vw, 20px);
+  translate: 0 -50%;
+  transition: transform 180ms ease;
+}
+
+.export-destination-card:hover svg { transform: translateX(3px); }
+
+.export-country-cover { min-width: 0; margin: 0; }
+.export-country-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.export-case-story {
+  display: grid;
+  grid-template-columns: minmax(0, 760px) minmax(245px, 335px);
+  justify-content: space-between;
+  align-items: start;
+  gap: clamp(24px, 5vw, 78px);
+  margin-block: clamp(36px, 6vw, 74px);
+}
+
+body.inner-autohaus #main .export-case-prose h2 {
+  margin: 0;
+  font-size: clamp(24px, 2.55vw, 34px);
+  line-height: 1.16;
+}
+
+.export-case-prose section + section {
+  padding-top: clamp(21px, 3.25vw, 39px);
+  margin-top: clamp(23px, 3.5vw, 42px);
+  border-top: 1px solid var(--tc-line);
+}
+
+body.inner-autohaus #main :is(.export-case-prose p, .export-case-process-copy) {
+  max-width: 68ch;
+  margin: 13px 0 0;
+  color: var(--tc-muted);
+  font-size: clamp(16px, 1.32vw, 18px);
+  line-height: 1.7;
+}
+
+.export-case-brief {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--tc-line);
+  border-radius: 18px;
+  background: #f6f5f2;
+}
+
+body.inner-autohaus #main .export-case-brief h2 {
+  margin: 0;
+  font-size: clamp(21px, 2vw, 26px);
+  line-height: 1.18;
+}
+
+.export-case-checklist,
+.export-case-related { margin: 17px 0 0; padding: 0; list-style: none; }
+.export-case-checklist { display: grid; gap: 13px; }
+.export-case-checklist li { display: flex; align-items: flex-start; gap: 9px; }
+.export-case-checklist svg { flex: none; margin-top: 3px; color: #826400; }
+.export-case-brief .tc-button { margin-top: 20px; }
+
+.export-case-brief-link,
+.export-case-related a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.export-case-brief-link { margin-top: 16px; padding-top: 13px; border-top: 1px solid var(--tc-line); }
+.export-case-related a { padding-block: 12px; }
+.export-case-brief-link svg, .export-case-related svg { flex: none; }
+.export-case-related li + li { border-top: 1px solid var(--tc-line); }
+.export-case-related strong { display: block; margin-bottom: 4px; }
+.export-case-related small { display: block; color: var(--tc-muted); }
+.export-case-brief-link:hover, .export-case-related a:hover strong { text-decoration: underline; text-underline-offset: .23em; }
+.export-case-return { margin: 24px 0 0; }
+
+.export-case-workflow-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  overflow: hidden;
+  margin-block: clamp(48px, 7vw, 92px);
+  background: #f3f2ee;
+  border-radius: 20px;
+}
+
+.export-case-workflow-feature > img { aspect-ratio: 16 / 10; }
+.export-case-workflow-feature > div { padding: clamp(24px, 4vw, 48px); }
+.export-case-workflow-feature a { margin-top: 18px; }
+
+.export-case-gallery-section { margin-block: clamp(40px, 6vw, 80px); }
+body.inner-autohaus #main .export-case-page .export-case-credit {
+  margin: 9px 0 0;
+  color: var(--tc-muted);
+  font-size: .88rem;
+  line-height: 1.5;
+}
+
+.export-case-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 30px clamp(14px, 2vw, 25px);
+  margin-top: 24px;
+}
+
+.export-case-photo { min-width: 0; margin: 0; }
+.export-case-photo-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.export-case-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.export-case-gallery .export-case-photo img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.export-case-page--workflow .export-case-gallery .export-case-photo img { aspect-ratio: 4 / 3; }
+
+.export-case-photo-expand {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 50%;
+  background: #242522df;
+  color: #fff;
+}
+
+.export-case-photo figcaption {
+  margin-top: 10px;
+  color: var(--tc-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.export-case-next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 36px;
+  padding-block: 28px 0;
+  border-top: 1px solid var(--tc-line);
+}
+
+.export-case-next .tc-text-link,
+.export-case-workflow-feature .tc-text-link {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.export-case-page :is(a, button):focus-visible,
+.export-case-lightbox button:focus-visible {
+  outline: 2px solid #7a6102;
+  outline-offset: 4px;
+}
+
+.export-case-lightbox {
+  width: min(1200px, calc(100% - 28px));
+  max-height: calc(100dvh - 28px);
+  padding: clamp(12px, 2vw, 24px);
+  border: 0;
+  border-radius: 18px;
+  background: #20211f;
+  color: #fff;
+}
+
+.export-case-lightbox::backdrop { background: #171916d9; }
+html:has(.export-case-lightbox[open]) { overflow: hidden; }
+.export-case-lightbox figure { margin: 10px 0 12px; text-align: center; }
+.export-case-lightbox img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: calc(100dvh - 170px);
+  margin: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.export-case-lightbox figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.export-case-lightbox-bar,
+.export-case-lightbox-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.export-case-lightbox-actions { justify-content: center; }
+.export-case-lightbox button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid #ffffff38;
+  border-radius: 50%;
+  background: #ffffff16;
+  color: inherit;
+  cursor: pointer;
+}
+.export-case-lightbox button:hover { background: #ffffff32; }
+.export-case-lightbox button:focus-visible { outline-color: #f5c400; }
+
+@media (max-width: 900px) {
+  .export-case-card-copy { padding-inline: 15px 36px; }
+  .export-case-card-copy > svg { right: 13px; width: 16px; }
+  body.inner-autohaus #main .export-case-heading--split { column-gap: 28px; }
+}
+
+@media (max-width: 700px) {
+  body.inner-autohaus #main .export-case-heading--split,
+  .export-case-cards,
+  .export-destination-cards,
+  .export-case-story,
+  .export-case-workflow-feature { grid-template-columns: minmax(0, 1fr); }
+  .export-case-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 22px; }
+  .export-case-card-copy { padding: 17px 42px 20px 17px; }
+  .export-case-photo-link { border-radius: 12px; }
+}
+
+@media (max-width: 380px) {
+  .export-case-gallery { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .export-case-card,
+  .export-case-card-copy > svg,
+  .export-destination-card,
+  .export-destination-card svg { transition: none; }
+}

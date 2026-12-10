@@ -1,5 +1,5 @@
 import type {Vehicle,VehicleSpecification,VehicleVariant} from '../../data/catalog';
-import {bodyGroupLabel} from '../../data/catalogLabels';
+import {bodyGroupLabel, mileageNumber, registrationMonthLabel} from '../../data/catalogLabels';
 import {specificationNote} from '../../data/keySpecifications';
 
 export type NewMetricField='engine'|'power'|'fuelConsumption'|'depletedFuel'|'seats'|'electricRange'|'batteryEnergy'|'fastCharging'|'transmission'|'powertrain'|'year';
@@ -24,14 +24,15 @@ function usedPowertrainMetric(vehicle:Vehicle):DetailMetric{
  }
  return {label:hasPlug?'Range':'Engine displacement',value:'Not provided'};
 }
-export function usedSummaryMetrics(vehicle:Vehicle):DetailMetric[]{
+export function usedSummaryMetrics(vehicle:Vehicle, spanish = false):DetailMetric[]{
  const record=vehicle.usedRecord;
+ const bodyStyle=findSpec(vehicle.specs??[],'body')?.value;
  return [
   {label:record?'Model year':'Year in past listing',value:vehicle.year||'To confirm'},
-  {label:'First registration',value:record?.registrationMonth||'Not provided'},
-  {label:'Recorded mileage',value:record?record.mileageKm.toLocaleString('en-US')+' km':'Not provided'},
+  {label:'First registration',value:record?.registrationMonth?registrationMonthLabel(record.registrationMonth,spanish):'Not provided'},
+  {label:'Recorded mileage',value:record?mileageNumber(record.mileageKm,spanish)+' km':'Not provided'},
   {label:'Powertrain',value:vehicle.powertrain||'To confirm'},
-  {label:'Body style',value:bodyGroupLabel(vehicle.body,'used')||'To confirm'},
+  {label:bodyStyle?'Body style':'Catalog category',value:bodyStyle||bodyGroupLabel(vehicle.body,'used')||'To confirm'},
   usedPowertrainMetric(vehicle),
  ];
 }
@@ -53,10 +54,19 @@ export function findSpec(specs:VehicleSpecification[],field:string){
  const found=specs.filter(s=>specField(s)===field);
  return found.find(s=>s.testCycle==='WLTC')??found[0];
 }
+export function indexSpecifications(specs:VehicleSpecification[]){
+ const occurrences=new Map<string,number>();
+ return new Map(specs.map(spec=>{
+  const reference=[specField(spec),spec.testCycle??'',spec.chargeRange??''].join('|');
+  const occurrence=occurrences.get(reference)??0;
+  occurrences.set(reference,occurrence+1);
+  return [reference+'|'+occurrence,spec] as const;
+ }));
+}
 export function groupSpecifications(specs:VehicleSpecification[]){
  const definitions=[
   {id:'general',label:'General information',fields:['modelYear','powertrain','body','seats','dimensions','wheelbase']},
-  {id:'performance',label:'Power & performance',fields:['engine','transmission','power','torque','motorOutput','maxSpeed','acceleration','acceleration50','drive']},
+  {id:'performance',label:'Power & performance',fields:['engine','transmission','power','torque','motorOutput','maxSpeed','acceleration','acceleration50','brakingDistance','drive']},
   {id:'battery',label:'Battery & charging',fields:['electricRange','batteryEnergy','batteryType','fastCharging','slowCharging']},
   {id:'consumption',label:'Consumption & emissions',fields:['fuelConsumption','depletedFuel','equivalentFuel','oilElectricFuel','emissions']},
   {id:'additional',label:'Additional specifications',fields:[]},

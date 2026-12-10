@@ -1,0 +1,57 @@
+{
+  "verifiedAt": "2026-12-09T02:27:54.881Z",
+  "root": "D:/keeyak/keeyakauto/checkpoints/cloudflare-keeyakauto-20261209-daily-articles",
+  "files": [
+    {
+      "file": "sitemap.xml",
+      "sha256": "9d23dc33f3274e798b6a3cb0f2e0eb748aab871da5d5fd4b7a38bff67f0a72d1"
+    },
+    {
+      "file": "_headers",
+      "sha256": "e12b7d7e0c8162cf9e3771095b41c7b5d11a87600d4ef60a0812d58b7ca358d9"
+    },
+    {
+      "file": "_redirects",
+      "sha256": "8f4696faf7b967468cebd0bd8d8b5cbfcb6fd49a14c56979b05c59e0b23493a4"
+    },
+    {
+      "file": "_routes.json",
+      "sha256": "fc57483e1fd808a933ea5e16e613bb5c834ef699bc1ec28afe235294bb8f20fe"
+    },
+    {
+      "file": "export-services/buying-guide/phev-fleet-running-costs/index.html",
+      "sha256": "f99bb784e3555fb3a67bcbc8f4beb925d1f6161fa98c73e14dafea2b5f6a78c2"
+    },
+    {
+      "file": "es/export-services/buying-guide/phev-fleet-running-costs/index.html",
+      "sha256": "93d225b9a23fc5b965b429e80b482f3d6280517afe3ef3748c3c7967bfeb681c"
+    },
+    {
+      "file": "export-services/buying-guide/choose-mini-truck-cab-bed-delivery/index.html",
+      "sha256": "8cb0a6cccef4cb2917eba7c8275a2b936d2398281eb1c09c2eb515fa0cfe7593"
+    },
+    {
+      "file": "es/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/index.html",
+      "sha256": "25f174327e0e3082d2677e9467cd084e40fc6fe0a876ff752a8c8bafba4870cc"
+    },
+    {
+      "file": "guides/comparisons/family-mpv-vs-seven-seat-suv/index.html",
+      "sha256": "9be2dfa878e2885586d69e831a677031a533d89ed7de3c374024b1cca0968559"
+    },
+    {
+      "file": "es/guides/comparisons/family-mpv-vs-seven-seat-suv/index.html",
+      "sha256": "664aa77d3391298a69d96a07943819b54a6b72980dc053e9508e04cfe7640769"
+    },
+    {
+      "file": "export-services/buying-guide/byd-export-supplier/index.html",
+      "sha256": "cdd2a7aed1fd5c5eed73519a570b23ba37eb1361fd6bf8d5bce1ecbaa0a56009"
+    },
+    {
+      "file": "es/export-services/buying-guide/byd-export-supplier/index.html",
+      "sha256": "9ab093e5416cc3b80c3757761483c3c313c4564777c093fe8faaa2d10065fcf4"
+    }
+  ],
+  "functionsFormat": "Advanced-mode directory Worker index.js, built from current Functions",
+  "routes": "all public paths through middleware",
+  "nonpublicDirectories": "moved to excluded-nonpublic archive outside upload assets"
+}

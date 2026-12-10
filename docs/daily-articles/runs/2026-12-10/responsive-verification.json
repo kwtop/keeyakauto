@@ -1,0 +1,22 @@
+{
+  "verifiedAt": "2026-12-10T02:22:24.710764+00:00",
+  "viewports": [
+    1280,
+    390
+  ],
+  "locales": [
+    "en",
+    "es-419"
+  ],
+  "allFourArticles": true,
+  "paragraphCountsBySlug": {
+    "electric-car-fleet-range-battery-selection": 47,
+    "volkswagen-cars-china-procurement": 33,
+    "wuling-passenger-car-selection": 42,
+    "verify-chinese-used-car-before-payment": 57
+  },
+  "tablesPerPage": 2,
+  "horizontalOverflow": false,
+  "allArticleImagesLoaded": true,
+  "visualReview": "Desktop hero and mobile table cards observed; all eight localized titles and alt text checked; temporary viewport reset and owned tab closed."
+}

@@ -1,0 +1,13 @@
+---
+import VehicleBuyingGuide from '../../../components/trust/VehicleBuyingGuide.astro';
+import {vehicleBuyingArticles, vehicleComparisonPath, type VehicleBuyingArticle} from '../../../data/vehicleBuyingArticles';
+
+export function getStaticPaths() {
+  return vehicleBuyingArticles.filter(article => article.href.startsWith(vehicleComparisonPath))
+    .map(guide => ({params: {article: guide.slug}, props: {guide}}));
+}
+
+interface Props { guide: VehicleBuyingArticle; }
+const {guide} = Astro.props;
+---
+<VehicleBuyingGuide {guide}/>

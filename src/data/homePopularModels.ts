@@ -22,7 +22,7 @@ function catalogModel(key:string):PopularModel {
     category:category==='MPV'?'Van':category,
     href:vehicleHref(vehicle),
     linkLabel:`View ${vehicle.name} details`,
-    image:{...vehicleCardPhoto(vehicle),alt:`${vehicle.name} model reference`}
+    image:{...vehicleCardPhoto(vehicle),alt:`${vehicle.name}, front three-quarter view`}
   };
 }
 

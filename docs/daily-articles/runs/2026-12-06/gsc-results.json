@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-06",
+  "account": "keeyaktech@gmail.com",
+  "property": "sc-domain:keeyakauto.com",
+  "dailyLimit": 10,
+  "confirmedRequests": [
+    "https://keeyakauto.com/export-services/buying-guide/choose-car-sourcing-agent-china/",
+    "https://keeyakauto.com/es/export-services/buying-guide/choose-car-sourcing-agent-china/",
+    "https://keeyakauto.com/es/export-services/buying-guide/container-vs-roro-car-shipping/",
+    "https://keeyakauto.com/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+    "https://keeyakauto.com/es/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+    "https://keeyakauto.com/es/export-services/buying-guide/request-wholesale-car-quote/",
+    "https://keeyakauto.com/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+    "https://keeyakauto.com/es/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+    "https://keeyakauto.com/guides/comparisons/seven-seat-suv-third-row-space/",
+    "https://keeyakauto.com/es/guides/comparisons/seven-seat-suv-third-row-space/"
+  ],
+  "sitemap": {
+    "url": "https://keeyakauto.com/sitemap.xml",
+    "receipt": "Sitemap submitted successfully",
+    "submittedAt": "2026-12-06T02:37:40.031Z",
+    "submittedDate": "Dec 6, 2026",
+    "status": "Success",
+    "lastRead": "Dec 6, 2026",
+    "discoveredPages": 592,
+    "liveSitemapCanonicalUrls": 592,
+    "note": "Visible GSC report now confirms Dec 6 read and all 592 canonical pages.",
+    "verifiedAt": "2026-12-06T02:42:37.000Z"
+  },
+  "urls": [
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "date": "2026-12-05",
+      "status": "requested",
+      "sourceId": "04 Car Sourcing Services/04_01_choose_car_sourcing_agent_china.md",
+      "events": [
+        {
+          "at": "2026-12-05T02:27:16.069Z",
+          "status": "blocked",
+          "evidence": "Inspection: Discovered - currently not indexed. Fresh Live Test Dec5 10:26AM: URL is available to Google; Page can be indexed. Request indexing returned visible Quota Exceeded: daily quota exceeded, try tomorrow. No successful receipt; stopped further requests."
+        },
+        {
+          "at": "2026-12-06T02:03:26.256Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: Discovered - currently not indexed. Live Test Dec6 10:03AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog. Resolved Dec5 carryover."
+        }
+      ],
+      "priorStatus": "blocked",
+      "priorDate": "2026-12-05"
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "date": "2026-12-05",
+      "status": "requested",
+      "sourceId": "04 Car Sourcing Services/04_01_choose_car_sourcing_agent_china.md",
+      "pendingReason": "Not attempted after Google daily request quota was exceeded.",
+      "priorStatus": "pending",
+      "priorDate": "2026-12-05",
+      "events": [
+        {
+          "at": "2026-12-06T02:04:13.224Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: Discovered - currently not indexed. Live Test Dec6 10:03AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog. Resolved Dec5 carryover."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "date": "2026-12-05",
+      "status": "indexed",
+      "sourceId": "29 Car Shipping from China/29_02_roro_container_loading_ev.md",
+      "pendingReason": "Not attempted after Google daily request quota was exceeded.",
+      "priorStatus": "pending",
+      "priorDate": "2026-12-05",
+      "events": [
+        {
+          "at": "2026-12-06T02:04:34.339Z",
+          "status": "indexed",
+          "evidence": "Current URL Inspection Dec6: URL is on Google; Page is indexed. Skipped Live Test and Request indexing as required for indexed URL. Current indexing does not establish recrawl of Dec5 revised body."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "date": "2026-12-05",
+      "status": "requested",
+      "sourceId": "29 Car Shipping from China/29_02_roro_container_loading_ev.md",
+      "pendingReason": "Not attempted after Google daily request quota was exceeded.",
+      "priorStatus": "pending",
+      "priorDate": "2026-12-05",
+      "events": [
+        {
+          "at": "2026-12-06T02:05:26.784Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: Discovered - currently not indexed. Live Test Dec6 10:05AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog. English pair already indexed and skipped."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "date": "2026-12-05",
+      "status": "requested",
+      "sourceId": "33 Imported Car After-Sales Support/33_02_diagnostics_parts_software_support.md",
+      "pendingReason": "Not attempted after Google daily request quota was exceeded.",
+      "priorStatus": "pending",
+      "priorDate": "2026-12-05",
+      "events": [
+        {
+          "at": "2026-12-06T02:06:26.270Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: Discovered - currently not indexed. Live Test Dec6 10:06AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog. Resolved Dec5 carryover."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "date": "2026-12-05",
+      "status": "requested",
+      "sourceId": "33 Imported Car After-Sales Support/33_02_diagnostics_parts_software_support.md",
+      "pendingReason": "Not attempted after Google daily request quota was exceeded.",
+      "priorStatus": "pending",
+      "priorDate": "2026-12-05",
+      "events": [
+        {
+          "at": "2026-12-06T02:07:09.022Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: Discovered - currently not indexed. Live Test Dec6 10:06AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog. Last Dec5 carryover resolved."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/request-wholesale-car-quote/",
+      "date": "2026-12-06",
+      "status": "indexed",
+      "sourceId": "03 Wholesale Car Procurement/03_01_wholesale_car_supplier_rfq.md",
+      "pendingReason": "Published and production-verified; awaiting current GSC Inspection.",
+      "events": [
+        {
+          "at": "2026-12-06T02:36:12.274Z",
+          "status": "pending",
+          "evidence": "Production verified; waiting for current Inspection after deploying 47ec067b."
+        },
+        {
+          "at": "2026-12-06T02:37:40.074Z",
+          "status": "indexed",
+          "evidence": "Current Inspection for exact English URL: URL is on Google; Page is indexed. Skipped Request indexing. Existing index status does not prove the newly revised text has been recrawled."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/request-wholesale-car-quote/",
+      "date": "2026-12-06",
+      "status": "requested",
+      "sourceId": "03 Wholesale Car Procurement/03_01_wholesale_car_supplier_rfq.md",
+      "pendingReason": "Published and production-verified; awaiting current GSC Inspection.",
+      "events": [
+        {
+          "at": "2026-12-06T02:38:34.590Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec 6 10:38 AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+      "date": "2026-12-06",
+      "status": "requested",
+      "sourceId": "07 Hybrid Cars from China/07_02_Full_Hybrid_vs_Mild_Hybrid.md",
+      "pendingReason": "Published and production-verified; awaiting current GSC Inspection.",
+      "events": [
+        {
+          "at": "2026-12-06T02:39:23.106Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec 6 10:39 AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+      "date": "2026-12-06",
+      "status": "requested",
+      "sourceId": "07 Hybrid Cars from China/07_02_Full_Hybrid_vs_Mild_Hybrid.md",
+      "pendingReason": "Published and production-verified; awaiting current GSC Inspection.",
+      "events": [
+        {
+          "at": "2026-12-06T02:40:05.819Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec 6 10:39 AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/seven-seat-suv-third-row-space/",
+      "date": "2026-12-06",
+      "status": "requested",
+      "sourceId": "11 Seven-Seater SUVs from China/11_02_third_row_space_and_layout.md",
+      "pendingReason": "Published and production-verified; awaiting current GSC Inspection.",
+      "events": [
+        {
+          "at": "2026-12-06T02:40:46.425Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec 6 10:40 AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/seven-seat-suv-third-row-space/",
+      "date": "2026-12-06",
+      "status": "requested",
+      "sourceId": "11 Seven-Seater SUVs from China/11_02_third_row_space_and_layout.md",
+      "pendingReason": "Published and production-verified; awaiting current GSC Inspection.",
+      "events": [
+        {
+          "at": "2026-12-06T02:41:30.403Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec 6 10:41 AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog. Tenth distinct confirmed request for this site today; stop further requests at the shared daily cap."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/calculate-car-landed-cost/",
+      "date": "2026-12-06",
+      "status": "indexed",
+      "sourceId": "30 Car Import Costs/30_01_car_import_costs.md",
+      "pendingReason": "Published and production-verified; awaiting current GSC Inspection.",
+      "events": [
+        {
+          "at": "2026-12-06T02:41:54.968Z",
+          "status": "indexed",
+          "evidence": "Current exact-URL Inspection: URL is on Google; Page is indexed. Skipped Request indexing. Existing index status does not prove the revised Dec 6 text has been recrawled."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/calculate-car-landed-cost/",
+      "date": "2026-12-06",
+      "status": "pending",
+      "sourceId": "30 Car Import Costs/30_01_car_import_costs.md",
+      "pendingReason": "Shared daily cap of 10 distinct confirmed requests reached; not a Google Quota Exceeded error. Current Inspection says URL is unknown to Google. Resume with fresh Inspection and Live Test on next eligible day.",
+      "events": [
+        {
+          "at": "2026-12-06T02:42:37.042Z",
+          "status": "pending",
+          "evidence": "Current Inspection for exact Spanish URL: URL is not on Google; Page is not indexed: URL is unknown to Google. No Live Test or Request indexing performed because shared daily cap is already 10/10. Retain one URL for next eligible day; no Google quota error was observed today."
+        }
+      ]
+    }
+  ]
+}

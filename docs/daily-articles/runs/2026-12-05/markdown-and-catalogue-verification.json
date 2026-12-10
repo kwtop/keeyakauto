@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "toyota/corolla",
+    "terms": [
+      {
+        "term": "6.09",
+        "found": true
+      },
+      {
+        "term": "4.13",
+        "found": true
+      },
+      {
+        "term": "WLTC",
+        "found": true
+      }
+    ]
+  },
+  {
+    "slug": "byd/seal-05-dm-i",
+    "terms": [
+      {
+        "term": "100",
+        "found": true
+      },
+      {
+        "term": "128",
+        "found": true
+      },
+      {
+        "term": "WLTC",
+        "found": true
+      },
+      {
+        "term": "CLTC",
+        "found": true
+      }
+    ]
+  },
+  {
+    "slug": "mg/mg4",
+    "terms": [
+      {
+        "term": "437",
+        "found": true
+      },
+      {
+        "term": "CLTC",
+        "found": true
+      }
+    ]
+  },
+  {
+    "route": "/guides/comparisons/new-cars-for-company-fleets/",
+    "markdownWords": 3168,
+    "sha256": "1ab7c507aed08a2ece5f679359387e0d8e2689d829a6e4ccf779f0ae5b0b4155"
+  },
+  {
+    "route": "/es/guides/comparisons/new-cars-for-company-fleets/",
+    "markdownWords": 3238,
+    "sha256": "c9d1fbd06c6c32e408043797ee06dd75d9c52c69316c8a8a3d9810539587b25a"
+  },
+  {
+    "route": "/export-services/buying-guide/choose-car-sourcing-agent-china/",
+    "markdownWords": 3112,
+    "sha256": "f47ce276dbd59f61b9b12eda6e1ea51bff1ae4b6bead10d0f6c141bc6481a170"
+  },
+  {
+    "route": "/es/export-services/buying-guide/choose-car-sourcing-agent-china/",
+    "markdownWords": 2952,
+    "sha256": "7ab3a4632f8376991b453b5b435ff619be60e8ad5cacf511611daea9605d3e17"
+  },
+  {
+    "route": "/export-services/buying-guide/container-vs-roro-car-shipping/",
+    "markdownWords": 3088,
+    "sha256": "26ba7f353f3b135259db5c4ccbbd616ec7c92621feac779d93ddb0413ccbc0a6"
+  },
+  {
+    "route": "/es/export-services/buying-guide/container-vs-roro-car-shipping/",
+    "markdownWords": 2822,
+    "sha256": "18c7fe0e9d7231d7e3118ce16c8f5f8524270a3da070194ee6bdbcf87837c93e"
+  },
+  {
+    "route": "/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+    "markdownWords": 3107,
+    "sha256": "b974741c7c994d9e4fda3f6b7c7f5a1e616562841d2f4cbce0b76ab5fe6a0a1a"
+  },
+  {
+    "route": "/es/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+    "markdownWords": 2787,
+    "sha256": "f893eaa04a1d65a0cb3f3f76a8f18afc051bf5dff70e94ecca9bb7cee4f7cea5"
+  }
+]

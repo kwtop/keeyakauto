@@ -16,7 +16,7 @@ const modelList={
 ---
 <section class="ah-popular" id="popular-models" data-ah-section="Best-selling models" aria-labelledby="ah-popular-title">
  <div class="ah-container">
-  <header class="ah-intro ah-popular-heading"><h2 id="ah-popular-title">Best-selling models</h2></header>
+  <header class="ah-intro ah-popular-heading"><h2 id="ah-popular-title">Best sellers</h2></header>
   <div class="ah-popular-grid ah-model-carousel" tabindex="0" role="group" aria-label="Browse best-selling models">
    {homePopularModels.map(model=><a class="ah-popular-card" href={model.href} aria-label={model.linkLabel} data-popular-model={model.key}>
     <div class="ah-popular-photo"><img src={model.image.src} srcset={model.image.srcSet} alt={model.image.alt} width="1448" height="1086" sizes={cardSizes} loading="lazy" decoding="async"/></div>

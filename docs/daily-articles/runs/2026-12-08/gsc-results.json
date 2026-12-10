@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-08",
+  "account": "keeyaktech@gmail.com",
+  "property": "sc-domain:keeyakauto.com",
+  "dailyLimit": 10,
+  "confirmedRequests": [
+    "https://keeyakauto.com/export-services/buying-guide/cargo-van-payload-dimensions/",
+    "https://keeyakauto.com/es/export-services/buying-guide/cargo-van-payload-dimensions/",
+    "https://keeyakauto.com/export-services/buying-guide/changan-version-verification/",
+    "https://keeyakauto.com/es/export-services/buying-guide/changan-version-verification/",
+    "https://keeyakauto.com/es/export-services/buying-guide/chinese-ev-charging-standards/",
+    "https://keeyakauto.com/es/export-services/buying-guide/inspect-a-used-car-from-china/",
+    "https://keeyakauto.com/guides/comparisons/pickup-payload-crew-cargo/",
+    "https://keeyakauto.com/es/guides/comparisons/pickup-payload-crew-cargo/",
+    "https://keeyakauto.com/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+    "https://keeyakauto.com/es/guides/comparisons/passenger-vans-china-airport-hotel-transfers/"
+  ],
+  "sitemap": {
+    "url": "https://keeyakauto.com/sitemap.xml",
+    "status": "success",
+    "verifiedAt": "2026-12-08T02:25:28.115Z",
+    "submittedDate": "Dec 8, 2026",
+    "lastRead": "Dec 8, 2026",
+    "discoveredPages": 602,
+    "discoveredVideos": 0,
+    "evidence": "Visible Sitemap submitted successfully dialog; table: Submitted Dec8, Last read Dec8, Success, 602 discovered pages, 0 videos. Submitted current build once."
+  },
+  "urls": [
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "date": "2026-12-07",
+      "status": "requested",
+      "sourceId": "14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+      "pendingReason": "Resume prior-day Google quota hold; fresh Inspection and Live Test required.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:12.957Z",
+          "status": "blocked",
+          "evidence": "Exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec 7 10:28 AM: URL available to Google; Page can be indexed. Request indexing returned visible Quota Exceeded alertdialog; no success receipt. Stop all further Auto requests today."
+        },
+        {
+          "at": "2026-12-08T02:00:29.049Z",
+          "status": "requested",
+          "evidence": "Current Inspection: Discovered - currently not indexed. Fresh Live Test Dec 8 10:00 AM: URL available to Google; Page can be indexed. Visible Indexing requested dialog. Dec7 Google quota hold resolved for this URL."
+        }
+      ],
+      "priorDate": "2026-12-07",
+      "priorStatus": "blocked"
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "date": "2026-12-07",
+      "status": "requested",
+      "sourceId": "14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+      "pendingReason": "Resume prior-day Google quota hold; fresh Inspection and Live Test required.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:13.002Z",
+          "status": "pending",
+          "evidence": "Not inspected or requested in this run after Google returned Quota Exceeded on the English cargo van URL. Keep pending for fresh Inspection and Live Test on or after Dec 8 Beijing date; no claim about current indexing status."
+        },
+        {
+          "at": "2026-12-08T02:03:03.516Z",
+          "status": "requested",
+          "evidence": "Fresh exact-URL Inspection: unknown to Google. Live Test Dec 8 10:02 AM available to Google and can be indexed; visible Indexing requested."
+        }
+      ],
+      "priorDate": "2026-12-07",
+      "priorStatus": "pending"
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/changan-version-verification/",
+      "date": "2026-12-07",
+      "status": "requested",
+      "sourceId": "22 Changan Cars/22_03_changan_version_verification.md",
+      "pendingReason": "Resume prior-day Google quota hold; fresh Inspection and Live Test required.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:13.045Z",
+          "status": "pending",
+          "evidence": "Not inspected or requested in this run after Google returned Quota Exceeded on the English cargo van URL. Keep pending for fresh Inspection and Live Test on or after Dec 8 Beijing date; no claim about current indexing status."
+        },
+        {
+          "at": "2026-12-08T02:04:27.888Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: unknown to Google. Fresh Live Test Dec 8 10:04 AM available to Google, can be indexed. Visible Indexing requested."
+        }
+      ],
+      "priorDate": "2026-12-07",
+      "priorStatus": "pending"
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/changan-version-verification/",
+      "date": "2026-12-07",
+      "status": "requested",
+      "sourceId": "22 Changan Cars/22_03_changan_version_verification.md",
+      "pendingReason": "Resume prior-day Google quota hold; fresh Inspection and Live Test required.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:13.088Z",
+          "status": "pending",
+          "evidence": "Not inspected or requested in this run after Google returned Quota Exceeded on the English cargo van URL. Keep pending for fresh Inspection and Live Test on or after Dec 8 Beijing date; no claim about current indexing status."
+        },
+        {
+          "at": "2026-12-08T02:05:33.215Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec 8 10:05 AM available to Google; can be indexed. Visible Indexing requested."
+        }
+      ],
+      "priorDate": "2026-12-07",
+      "priorStatus": "pending"
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/chinese-ev-charging-standards/",
+      "date": "2026-12-07",
+      "status": "indexed",
+      "sourceId": "32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+      "pendingReason": "Resume prior-day Google quota hold; fresh Inspection and Live Test required.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:13.131Z",
+          "status": "pending",
+          "evidence": "Not inspected or requested in this run after Google returned Quota Exceeded on the English cargo van URL. Keep pending for fresh Inspection and Live Test on or after Dec 8 Beijing date; no claim about current indexing status."
+        },
+        {
+          "at": "2026-12-08T02:06:02.788Z",
+          "status": "indexed",
+          "evidence": "Current exact-URL Inspection Dec 8: URL is on Google; Page is indexed. Skipped request. This does not prove the Dec7 revised body has been recrawled."
+        }
+      ],
+      "priorDate": "2026-12-07",
+      "priorStatus": "pending"
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/chinese-ev-charging-standards/",
+      "date": "2026-12-07",
+      "status": "requested",
+      "sourceId": "32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+      "pendingReason": "Resume prior-day Google quota hold; fresh Inspection and Live Test required.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:13.175Z",
+          "status": "pending",
+          "evidence": "Not inspected or requested in this run after Google returned Quota Exceeded on the English cargo van URL. Keep pending for fresh Inspection and Live Test on or after Dec 8 Beijing date; no claim about current indexing status."
+        },
+        {
+          "at": "2026-12-08T02:07:09.562Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: unknown to Google. Fresh Live Test Dec 8 10:06 AM available to Google and can be indexed. Visible Indexing requested. All six Dec7 carryovers now resolved: five requests and one indexed skip."
+        }
+      ],
+      "priorDate": "2026-12-07",
+      "priorStatus": "pending"
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/inspect-a-used-car-from-china/",
+      "date": "2026-12-08",
+      "sourceId": "02 Used Cars from China/02_used_car_inspection.md",
+      "status": "indexed",
+      "pendingReason": "Published and verified; waiting for current Inspection.",
+      "events": [
+        {
+          "at": "2026-12-08T02:25:00.105Z",
+          "status": "pending",
+          "evidence": "Eight new-batch EN/ES pages production-verified; current Inspection and eligible Live Test to follow."
+        },
+        {
+          "at": "2026-12-08T02:25:28.159Z",
+          "status": "pending",
+          "evidence": "Current production build sitemap received successfully and read Dec8: Success / 602. New-batch URL Inspection to follow."
+        },
+        {
+          "at": "2026-12-08T02:25:47.350Z",
+          "status": "indexed",
+          "evidence": "Current exact-URL Inspection: URL is on Google; Page is indexed. Skipped indexing request; this is not proof of recrawling the new revision."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/inspect-a-used-car-from-china/",
+      "date": "2026-12-08",
+      "sourceId": "02 Used Cars from China/02_used_car_inspection.md",
+      "status": "requested",
+      "pendingReason": "Published and verified; waiting for current Inspection.",
+      "events": [
+        {
+          "at": "2026-12-08T02:26:29.424Z",
+          "status": "requested",
+          "evidence": "Current Inspection: Discovered - currently not indexed. Fresh Live Test Dec8 10:26 AM available to Google and can be indexed. Visible Indexing requested."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/pickup-payload-crew-cargo/",
+      "date": "2026-12-08",
+      "sourceId": "12 Pickup Trucks from China/12_02_pickup_payload_crew_and_cargo.md",
+      "status": "requested",
+      "pendingReason": "Published and verified; waiting for current Inspection.",
+      "events": [
+        {
+          "at": "2026-12-08T02:27:09.643Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: Discovered - currently not indexed. Live Test Dec8 10:26 AM available to Google; Page can be indexed. Visible Indexing requested."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/pickup-payload-crew-cargo/",
+      "date": "2026-12-08",
+      "sourceId": "12 Pickup Trucks from China/12_02_pickup_payload_crew_and_cargo.md",
+      "status": "requested",
+      "pendingReason": "Published and verified; waiting for current Inspection.",
+      "events": [
+        {
+          "at": "2026-12-08T02:27:58.525Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec8 10:27 AM available to Google; Page can be indexed. Visible Indexing requested."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+      "date": "2026-12-08",
+      "sourceId": "13 Passenger Vans from China/13_02_airport_transfer_configuration.md",
+      "status": "requested",
+      "pendingReason": "Published and verified; waiting for current Inspection.",
+      "events": [
+        {
+          "at": "2026-12-08T02:28:44.920Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec8 10:28 AM available to Google; Page can be indexed. Visible Indexing requested."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+      "date": "2026-12-08",
+      "sourceId": "13 Passenger Vans from China/13_02_airport_transfer_configuration.md",
+      "status": "requested",
+      "pendingReason": "Published and verified; waiting for current Inspection.",
+      "events": [
+        {
+          "at": "2026-12-08T02:29:30.353Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec8 10:29 AM available to Google; Page can be indexed. Visible Indexing requested. Tenth distinct confirmed Auto request today; shared site cap now reached."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/geely-china-software-parts-warranty/",
+      "date": "2026-12-08",
+      "sourceId": "21 Geely Cars/21_03_geely_software_parts_warranty.md",
+      "status": "pending",
+      "pendingReason": "Shared site daily limit of 10 distinct confirmed requests reached. No Google quota error observed today. New-batch Geely EN/ES not inspected or requested; resume with fresh Inspection and Live Test on or after Dec9 Beijing date.",
+      "events": [
+        {
+          "at": "2026-12-08T02:29:53.252Z",
+          "status": "pending",
+          "evidence": "Shared site daily limit of 10 distinct confirmed requests reached. No Google quota error observed today. New-batch Geely EN/ES not inspected or requested; resume with fresh Inspection and Live Test on or after Dec9 Beijing date."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/geely-china-software-parts-warranty/",
+      "date": "2026-12-08",
+      "sourceId": "21 Geely Cars/21_03_geely_software_parts_warranty.md",
+      "status": "pending",
+      "pendingReason": "Shared site daily limit of 10 distinct confirmed requests reached. No Google quota error observed today. New-batch Geely EN/ES not inspected or requested; resume with fresh Inspection and Live Test on or after Dec9 Beijing date.",
+      "events": [
+        {
+          "at": "2026-12-08T02:29:53.299Z",
+          "status": "pending",
+          "evidence": "Shared site daily limit of 10 distinct confirmed requests reached. No Google quota error observed today. New-batch Geely EN/ES not inspected or requested; resume with fresh Inspection and Live Test on or after Dec9 Beijing date."
+        }
+      ]
+    }
+  ],
+  "quotaExhausted": false,
+  "dailyLimitReached": true,
+  "stop": {
+    "type": "shared_daily_limit_reached",
+    "at": "2026-12-08T02:29:53.215Z",
+    "confirmedRequests": 10,
+    "dailyLimit": 10,
+    "googleQuotaErrorObserved": false,
+    "nextUrl": "https://keeyakauto.com/export-services/buying-guide/geely-china-software-parts-warranty/",
+    "resumeOnOrAfterBeijingDate": "2026-12-09"
+  }
+}

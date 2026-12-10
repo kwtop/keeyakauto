@@ -1,0 +1,51 @@
+---
+import type { CompanyEventPhoto } from '../../data/companyNews';
+
+interface Props {
+  photos: CompanyEventPhoto[];
+  locationViews?: CompanyEventPhoto[];
+  sectionLayout?: boolean;
+}
+
+const { photos, locationViews = [], sectionLayout = false } = Astro.props;
+const gallery = [...photos, ...locationViews];
+const captions = [...new Set(locationViews.map(photo => photo.caption).filter(Boolean))];
+const isPortrait = (photo: CompanyEventPhoto) => photo.height > photo.width;
+const leadPortrait = gallery.length > 0 && isPortrait(gallery[0]);
+const mixedPair = gallery.length === 2 && leadPortrait !== isPortrait(gallery[1]);
+---
+
+<figure class="tc-story-photo-group">
+  <div
+    class:list={['tc-story-source-gallery', { 'tc-story-source-gallery--section': sectionLayout }]}
+    data-count={gallery.length}
+    data-lead-portrait={leadPortrait ? '' : undefined}
+    data-mixed-pair={mixedPair ? '' : undefined}
+  >
+    {gallery.map(photo => {
+      const isLocationView = locationViews.includes(photo);
+      return (
+        <figure class:list={{ 'tc-figure': sectionLayout }} data-portrait={isPortrait(photo) ? '' : undefined}>
+          <a
+            class:list={{ 'tc-image-link': sectionLayout }}
+            href={photo.original ?? photo.src}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src={photo.src}
+              width={photo.width}
+              height={photo.height}
+              alt={photo.alt}
+              loading="lazy"
+              decoding="async"
+              data-asset-kind={photo.kind === 'document' ? 'document' : undefined}
+              data-sitemap-image={isLocationView || photo.kind === 'document' ? undefined : ''}
+            />
+          </a>
+        </figure>
+      );
+    })}
+  </div>
+  {captions.length > 0 && <figcaption class="tc-story-gallery-caption">{captions.map(caption => <span>{caption}</span>)}</figcaption>}
+</figure>

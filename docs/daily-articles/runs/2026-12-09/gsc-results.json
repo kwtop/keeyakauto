@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-09",
+  "account": "keeyaktech@gmail.com",
+  "property": "sc-domain:keeyakauto.com",
+  "dailyLimit": 10,
+  "confirmedRequests": [
+    "https://keeyakauto.com/export-services/buying-guide/geely-china-software-parts-warranty/",
+    "https://keeyakauto.com/es/export-services/buying-guide/geely-china-software-parts-warranty/",
+    "https://keeyakauto.com/export-services/buying-guide/phev-fleet-running-costs/",
+    "https://keeyakauto.com/es/export-services/buying-guide/phev-fleet-running-costs/",
+    "https://keeyakauto.com/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+    "https://keeyakauto.com/es/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+    "https://keeyakauto.com/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+    "https://keeyakauto.com/es/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+    "https://keeyakauto.com/export-services/buying-guide/byd-export-supplier/",
+    "https://keeyakauto.com/es/export-services/buying-guide/byd-export-supplier/"
+  ],
+  "sitemap": {
+    "url": "https://keeyakauto.com/sitemap.xml",
+    "submittedAt": "2026-12-09T02:30:38.770566+00:00",
+    "status": "Sitemap submitted successfully",
+    "tableStatus": "Success",
+    "submittedDate": "Dec 9, 2026",
+    "lastRead": "Dec 9, 2026",
+    "discoveredPages": 610,
+    "discoveredVideos": 0,
+    "sitemapSha256": "9d23dc33f3274e798b6a3cb0f2e0eb748aab871da5d5fd4b7a38bff67f0a72d1",
+    "evidence": "Wang Chrome3 accountkeeyaktech@gmail.com resourceAuto; visible success dialog then updated table row610pages."
+  },
+  "urls": [
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/geely-china-software-parts-warranty/",
+      "date": "2026-12-08",
+      "sourceId": "21 Geely Cars/21_03_geely_software_parts_warranty.md",
+      "status": "requested",
+      "pendingReason": "Resume prior daily-limit hold with fresh Inspection and Live Test.",
+      "events": [
+        {
+          "at": "2026-12-08T02:29:53.252Z",
+          "status": "pending",
+          "evidence": "Shared site daily limit of 10 distinct confirmed requests reached. No Google quota error observed today. New-batch Geely EN/ES not inspected or requested; resume with fresh Inspection and Live Test on or after Dec9 Beijing date."
+        },
+        {
+          "at": "2026-12-09T02:09:18.730Z",
+          "status": "requested",
+          "evidence": "Wang keeyaktech Auto: current Inspection unknown to Google; fresh Live Test Dec 9 10:08 AM available, Page can be indexed; visible Indexing requested receipt."
+        }
+      ],
+      "priorDate": "2026-12-08",
+      "priorStatus": "pending"
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/geely-china-software-parts-warranty/",
+      "date": "2026-12-08",
+      "sourceId": "21 Geely Cars/21_03_geely_software_parts_warranty.md",
+      "status": "requested",
+      "pendingReason": "Resume prior daily-limit hold with fresh Inspection and Live Test.",
+      "events": [
+        {
+          "at": "2026-12-08T02:29:53.299Z",
+          "status": "pending",
+          "evidence": "Shared site daily limit of 10 distinct confirmed requests reached. No Google quota error observed today. New-batch Geely EN/ES not inspected or requested; resume with fresh Inspection and Live Test on or after Dec9 Beijing date."
+        },
+        {
+          "at": "2026-12-09T02:10:34.774Z",
+          "status": "requested",
+          "evidence": "Wang keeyaktech Auto: current Inspection discovered not indexed; fresh Live Test Dec 9 10:09 AM available, Page can be indexed; visible Indexing requested receipt."
+        }
+      ],
+      "priorDate": "2026-12-08",
+      "priorStatus": "pending"
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/phev-fleet-running-costs/",
+      "date": "2026-12-09",
+      "sourceId": "06 Plug-in Hybrid Cars from China/06_01_phev_fleet_costs_and_powertrain_choice.md",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-09T02:31:37.172Z",
+          "status": "requested",
+          "evidence": "Current Inspection discovered not indexed; fresh Live Test Dec9 10:31AM URL available and Page can be indexed; visible Indexing requested dialog confirmed."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/phev-fleet-running-costs/",
+      "date": "2026-12-09",
+      "sourceId": "06 Plug-in Hybrid Cars from China/06_01_phev_fleet_costs_and_powertrain_choice.md",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-09T02:32:17.329Z",
+          "status": "requested",
+          "evidence": "Current Inspection discovered not indexed; fresh Live Test Dec9 10:31AM URL available and Page can be indexed; visible Indexing requested dialog confirmed."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+      "date": "2026-12-09",
+      "sourceId": "15 Mini Trucks from China/15_02_mini_truck_cab_bed_route_selection.md",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-09T02:33:01.282Z",
+          "status": "requested",
+          "evidence": "Current Inspection URL unknown to Google; fresh Live Test Dec9 10:32AM URL available and Page can be indexed; visible Indexing requested dialog confirmed."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+      "date": "2026-12-09",
+      "sourceId": "15 Mini Trucks from China/15_02_mini_truck_cab_bed_route_selection.md",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-09T02:33:45.031Z",
+          "status": "requested",
+          "evidence": "Current Inspection discovered not indexed; fresh Live Test Dec9 10:33AM URL available and Page can be indexed; visible Indexing requested dialog confirmed."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+      "date": "2026-12-09",
+      "sourceId": "17 MPVs from China/17_02_family_mpv_space_seating.md",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-09T02:34:30.298Z",
+          "status": "requested",
+          "evidence": "Current Inspection discovered not indexed; fresh Live Test Dec9 10:34AM URL available and Page can be indexed; visible Indexing requested dialog confirmed."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+      "date": "2026-12-09",
+      "sourceId": "17 MPVs from China/17_02_family_mpv_space_seating.md",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-09T02:35:13.263Z",
+          "status": "requested",
+          "evidence": "Current Inspection discovered not indexed; fresh Live Test Dec9 10:34AM URL available and Page can be indexed; visible Indexing requested dialog confirmed."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/byd-export-supplier/",
+      "date": "2026-12-09",
+      "sourceId": "18 BYD Cars/18_01_byd_export_supplier.md",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-09T02:35:57.053Z",
+          "status": "requested",
+          "evidence": "Current Inspection discovered not indexed; fresh Live Test Dec9 10:35AM URL available and Page can be indexed; visible Indexing requested dialog confirmed."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/byd-export-supplier/",
+      "date": "2026-12-09",
+      "sourceId": "18 BYD Cars/18_01_byd_export_supplier.md",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-09T02:36:40.555Z",
+          "status": "requested",
+          "evidence": "Current Inspection URL unknown to Google; fresh Live Test Dec9 10:36AM URL available and Page can be indexed; visible Indexing requested dialog confirmed."
+        }
+      ]
+    }
+  ]
+}

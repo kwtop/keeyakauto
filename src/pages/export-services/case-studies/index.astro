@@ -1,0 +1,87 @@
+---
+import {ArrowRight} from '@lucide/astro';
+import TrustLayout from '../../../layouts/TrustLayout.astro';
+import {caseStudies, caseStudiesLink, caseStudyUrl, workflow, workflowCover} from '../../../data/exportCaseStudies';
+import {destinationCases} from '../../../data/destinationCaseStudies';
+import {localeFromPath, SPANISH} from '../../../i18n/locale';
+import '../../../styles/export-case-studies.css';
+
+const locale = localeFromPath(Astro.url.pathname);
+const es = locale === SPANISH;
+const intro = es
+  ? 'Cuatro pedidos de ejemplo cuentan qué confirmaron los compradores antes de comprar en China. Las fotos de carga muestran los vehículos en el patio y dentro de los contenedores.'
+  : 'These order examples show what buyers asked us to confirm before they bought a vehicle in China. The loading photos show the cars in the yard and inside the containers.';
+const description = es
+  ? 'Pedidos de vehículos de ejemplo para Argelia, Panamá, Bolivia y Perú, con fotos de carga de SUV, pickups y sedanes.'
+  : 'Example vehicle orders for Algeria, Panama, Bolivia and Peru, with container loading photos for SUVs, pickups and sedans.';
+const collection = [
+  ...destinationCases.map(item => ({name: item.text[locale].title, url: caseStudyUrl(item.slug)})),
+  ...[...caseStudies, workflow].map(item => ({name: item.title, url: caseStudyUrl(item.slug)})),
+];
+---
+<TrustLayout title={caseStudiesLink.label} {description} label={caseStudiesLink.label} group="export"
+  image={caseStudies[0].photos[0].src} pageType="CollectionPage" {collection}>
+  <div class="tc-wrap export-case-page">
+    <header class="export-case-heading">
+      <h1>Vehicle export case studies</h1>
+      <p>{intro}</p>
+    </header>
+
+    <section class="export-case-destinations" aria-labelledby="destinations-title">
+      <h2 id="destinations-title">{es ? 'Pedidos por destino' : 'Order stories by destination'}</h2>
+      <p>{es ? 'Un comprador comparó los precios hasta su dirección. Otro quería saber a quién llamar después de pagar.' : 'One buyer compared the cost to their door. Another wanted a contact after the sale.'}</p>
+      <ul class="export-destination-cards">
+        {destinationCases.map(study => {
+          const {cover} = study;
+          const copy = study.text[locale];
+          return <li><a class="export-destination-card" href={caseStudyUrl(study.slug)}>
+            <img src={cover.src} width={cover.width} height={cover.height} alt="" decoding="async" data-sitemap-image={cover.src}/>
+            <div>
+              <h3>{copy.country}</h3>
+              <p>{copy.summary}</p>
+              <ArrowRight size={19} aria-hidden="true"/>
+            </div>
+          </a></li>;
+        })}
+      </ul>
+    </section>
+
+    <section class="export-case-records" aria-labelledby="loading-records-title">
+      <h2 id="loading-records-title">{es ? 'Fotos de carga en contenedor' : 'Container loading photos'}</h2>
+      <p>{es ? 'Cada serie incluye fotos del patio de carga y tomas de cerca dentro del contenedor.' : 'Each set has yard photos and close-ups inside the container.'}</p>
+      <ul class="export-case-cards">
+        {caseStudies.map(study => {
+          const cover = study.photos[0];
+          return <li>
+            <a class="export-case-card" href={caseStudyUrl(study.slug)}>
+              <img src={cover.src} width={cover.width} height={cover.height} alt="" loading="lazy" decoding="async" data-sitemap-image={cover.src}/>
+              <div class="export-case-card-copy">
+                <h3>{study.title}</h3>
+                <p>{study.summary}</p>
+                <ArrowRight size={20} aria-hidden="true"/>
+              </div>
+            </a>
+          </li>;
+        })}
+      </ul>
+    </section>
+
+    <section class="export-case-workflow-feature" aria-labelledby="export-case-workflow-title">
+      <img src={workflowCover.src} width={workflowCover.width} height={workflowCover.height} alt={workflowCover.caption}
+        loading="lazy" decoding="async" data-sitemap-image={workflowCover.src}/>
+      <div>
+        <h2 id="export-case-workflow-title">{workflow.title}</h2>
+        <p>{workflow.summary}</p>
+        <a class="tc-text-link" href={caseStudyUrl(workflow.slug)}>{es ? 'Ver las fotos' : 'View photos'} <ArrowRight size={16} aria-hidden="true"/></a>
+      </div>
+    </section>
+
+    <section class="export-case-next" aria-labelledby="export-case-next-title">
+      <div>
+        <h2 id="export-case-next-title">{es ? 'Cuéntenos qué quiere enviar' : 'Tell us what you’re shipping'}</h2>
+        <p>{es ? 'Díganos el modelo, cuántos vehículos necesita y dónde quiere recibirlos.' : 'Send us the model, how many vehicles you need and where you want them delivered.'}</p>
+      </div>
+      <a class="tc-button" href="/quote/?service=shipping-support">Request a quote</a>
+    </section>
+  </div>
+</TrustLayout>

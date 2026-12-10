@@ -1,0 +1,68 @@
+{
+  "verifiedAt": "2026-12-06T02:28:51.838Z",
+  "originalSourceFiles": "read-only; selected SHA256 unchanged",
+  "checked": [
+    {
+      "claim": "Used car export applications within 180 days of registration from 2026-01-01 require manufacturer after-sales confirmation",
+      "source": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2025/art_543d1fcc6a1048d5bf301a8d59ed723e.html",
+      "method": "Official notice opened and text checked"
+    },
+    {
+      "claim": "Chinese company registration details",
+      "source": "https://dj.samr.gov.cn/djfww/zczl/index.html",
+      "method": "Official registration guidance; attribution changed to listed registration fields rather than claiming this page performs credit lookup"
+    },
+    {
+      "claim": "MHEV plus limited electrical manoeuvring and 48V exception",
+      "source": "https://www.audi.com/en/media-releases/mhev-plus-the-next-generation-of-hybridization-at-audi-16470",
+      "method": "Official manufacturer text"
+    },
+    {
+      "claim": "Toyota power split, Honda two-motor architecture and GWM two-speed DHT",
+      "method": "Official Toyota, Honda and GWM pages opened"
+    },
+    {
+      "claim": "2026 China Camry 2.0 engine 112 kW, motor 83 kW, system 145 kW; petrol 127 kW; 1550/1585 kg",
+      "source": "camry-source.pdf, page 24",
+      "method": "Downloaded official specification PDF; image-only table visually inspected via readable render"
+    },
+    {
+      "claim": "ROX 2+2+3 and 2+2+2; BYD Spain Tang cargo 235/940/1655 L; Chery SA rear AC",
+      "method": "Official market-specific manufacturer pages or brochures; country and version retained"
+    },
+    {
+      "claim": "WTO customs value and FX framework; ICC EXW/FOB/CIF and 110% insured sum distinction",
+      "method": "WTO agreement and ICC official rules opened; no destination tax rates asserted"
+    },
+    {
+      "claim": "SUNAT import perception changes from 2026-03-02",
+      "source": "https://www.sunat.gob.pe/operatividadaduanera/novedades/aduanas/comunicados/2026/marzo/co030326.pdf",
+      "method": "Official one-page notice read"
+    },
+    {
+      "claim": "Algeria personal recent-used vehicle route differs from dealer commercial batch",
+      "source": "https://www.joradp.dz/FTP/JO-francais/2023/F2023011.pdf?znjo=11",
+      "method": "Official decree opened"
+    }
+  ],
+  "limitations": [
+    {
+      "source": "https://www.joradp.dz/FTP/JO-FRANCAIS/2025/F2025088.pdf#page=40",
+      "finding": "Could not reliably reopen the exact Article 49 payment wording this run; removed the specific timing assertion in both languages and asked local adviser to establish applicable stamp tax and due date. Link retained as finance-law context."
+    }
+  ],
+  "examples": {
+    "status": "Hypothetical, not quotations or country tax schedules",
+    "checked": [
+      "(84000-12000)/18000=4",
+      "112+83=195 does not equal system output 145",
+      "470-320-100=50 kg",
+      "3*23=69 cm; cases 69x35x50 fit assumed 108x36x60 space",
+      "13100*0.1=1310; (13100+1310)*0.15=2161.5",
+      "Full one-car sum=17871.5; four cars=71486",
+      "Freight +400 and consequential taxes +106 yield total +506",
+      "Customs valuation alone +400 raises taxes by 106",
+      "8400*(5.2-5)=1680 local currency units"
+    ]
+  }
+}

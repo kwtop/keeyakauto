@@ -143,7 +143,8 @@ if (headerElement) {
     header.classList.toggle('ah-menu-is-open', open);
     document.documentElement.classList.toggle('ah-nav-lock', open);
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    const spanish = document.documentElement.lang.startsWith('es');
+    toggle.setAttribute('aria-label', open ? (spanish ? 'Cerrar menú' : 'Close navigation') : (spanish ? 'Abrir menú' : 'Open navigation'));
     nav.inert = !desktop.matches && !open;
     if (open) {
       header.setAttribute('role', 'dialog');

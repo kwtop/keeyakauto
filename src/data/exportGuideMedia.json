@@ -5,7 +5,7 @@
     "height": 600,
     "srcset": "/images/export-guide-20261103/order-documents-480.webp 480w, /images/export-guide-20261103/order-documents-800.webp 800w, /images/export-guide-20261103/order-documents-1200.webp 1200w",
     "kind": "concept",
-    "alt": "AI-generated illustration: Two people checking vehicle and order records side by side"
+    "alt": "Two people comparing vehicle paperwork"
   },
   "guide-inspection-follow-up": {
     "src": "/images/export-guide-20261103/inspection-follow-up-800.webp",
@@ -13,7 +13,7 @@
     "height": 600,
     "srcset": "/images/export-guide-20261103/inspection-follow-up-480.webp 480w, /images/export-guide-20261103/inspection-follow-up-800.webp 800w, /images/export-guide-20261103/inspection-follow-up-1200.webp 1200w",
     "kind": "concept",
-    "alt": "AI-generated illustration: An inspector points to a small door scratch while a colleague photographs it"
+    "alt": "One person points at a car door while another takes a photo"
   },
   "guide-arrival-check": {
     "src": "/images/export-guide-20261103/arrival-check-800.webp",
@@ -21,7 +21,7 @@
     "height": 600,
     "srcset": "/images/export-guide-20261103/arrival-check-480.webp 480w, /images/export-guide-20261103/arrival-check-800.webp 800w, /images/export-guide-20261103/arrival-check-1200.webp 1200w",
     "kind": "concept",
-    "alt": "AI-generated illustration: Receiving staff compare a front bumper with its departure photograph"
+    "alt": "Two people with a tablet and camera beside a silver car’s front bumper"
   },
   "guide-repair-approval": {
     "src": "/images/export-guide-20261103/repair-approval-800.webp",
@@ -29,6 +29,6 @@
     "height": 600,
     "srcset": "/images/export-guide-20261103/repair-approval-480.webp 480w, /images/export-guide-20261103/repair-approval-800.webp 800w, /images/export-guide-20261103/repair-approval-1200.webp 1200w",
     "kind": "concept",
-    "alt": "AI-generated illustration: A technician reviews diagnostic findings with customers before work begins"
+    "alt": "Three people looking at a tablet beside a car with the bonnet open"
   }
 }

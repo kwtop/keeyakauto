@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-07",
+  "account": "keeyaktech@gmail.com",
+  "property": "sc-domain:keeyakauto.com",
+  "dailyLimit": 10,
+  "confirmedRequests": [
+    "https://keeyakauto.com/es/export-services/buying-guide/calculate-car-landed-cost/",
+    "https://keeyakauto.com/guides/comparisons/sedan-size-space-clearance-safety/",
+    "https://keeyakauto.com/es/guides/comparisons/sedan-size-space-clearance-safety/"
+  ],
+  "sitemap": {
+    "url": "https://keeyakauto.com/sitemap.xml",
+    "status": "success",
+    "submittedAt": "2026-12-07T02:24:00+00:00",
+    "submissionTimePrecision": "approximate; between production verification and 10:26 live test",
+    "evidence": "Visible Sitemap submitted successfully dialog; Submitted sitemaps table: Dec 7, 2026 / Dec 7, 2026 / Success / 598 pages / 0 videos.",
+    "expectedCanonicalUrls": 598,
+    "submittedDate": "Dec 7, 2026",
+    "lastRead": "Dec 7, 2026",
+    "discoveredPages": 598,
+    "discoveredVideos": 0,
+    "verifiedAt": "2026-12-07T02:30:12.921Z"
+  },
+  "urls": [
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/calculate-car-landed-cost/",
+      "date": "2026-12-06",
+      "status": "requested",
+      "sourceId": "30 Car Import Costs/30_01_car_import_costs.md",
+      "pendingReason": "Shared daily cap of 10 distinct confirmed requests reached; not a Google Quota Exceeded error. Current Inspection says URL is unknown to Google. Resume with fresh Inspection and Live Test on next eligible day.",
+      "events": [
+        {
+          "at": "2026-12-06T02:42:37.042Z",
+          "status": "pending",
+          "evidence": "Current Inspection for exact Spanish URL: URL is not on Google; Page is not indexed: URL is unknown to Google. No Live Test or Request indexing performed because shared daily cap is already 10/10. Retain one URL for next eligible day; no Google quota error was observed today."
+        },
+        {
+          "at": "2026-12-07T01:59:31.256Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: URL is unknown to Google. Fresh Live Test Dec7 9:58AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog. Resolved Dec6 shared-cap carryover."
+        }
+      ],
+      "priorDate": "2026-12-06",
+      "priorStatus": "pending"
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/sedan-size-space-clearance-safety/",
+      "date": "2026-12-07",
+      "status": "requested",
+      "sourceId": "09 Sedans from China/09_02_sedan_space_comfort_safety.md",
+      "pendingReason": "Published and production verified; awaiting fresh Inspection.",
+      "events": [
+        {
+          "at": "2026-12-07T02:23:16.287Z",
+          "status": "pending",
+          "evidence": "Production body and metadata verified; await fresh URL Inspection."
+        },
+        {
+          "at": "2026-12-07T02:27:17.125Z",
+          "status": "requested",
+          "evidence": "Exact-URL current Inspection: Discovered - currently not indexed. Fresh Live Test Dec 7 10:26 AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/sedan-size-space-clearance-safety/",
+      "date": "2026-12-07",
+      "status": "requested",
+      "sourceId": "09 Sedans from China/09_02_sedan_space_comfort_safety.md",
+      "pendingReason": "Published and production verified; awaiting fresh Inspection.",
+      "events": [
+        {
+          "at": "2026-12-07T02:28:10.615Z",
+          "status": "requested",
+          "evidence": "Current exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec 7 10:27 AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "date": "2026-12-07",
+      "status": "blocked",
+      "sourceId": "14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+      "pendingReason": "Google Request indexing Quota Exceeded observed Dec 7; remaining requests stopped. Resume next eligible Beijing day with fresh Inspection and Live Test.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:12.957Z",
+          "status": "blocked",
+          "evidence": "Exact-URL Inspection: Discovered - currently not indexed. Fresh Live Test Dec 7 10:28 AM: URL available to Google; Page can be indexed. Request indexing returned visible Quota Exceeded alertdialog; no success receipt. Stop all further Auto requests today."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "date": "2026-12-07",
+      "status": "pending",
+      "sourceId": "14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+      "pendingReason": "Google Request indexing Quota Exceeded observed Dec 7; remaining requests stopped. Resume next eligible Beijing day with fresh Inspection and Live Test.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:13.002Z",
+          "status": "pending",
+          "evidence": "Not inspected or requested in this run after Google returned Quota Exceeded on the English cargo van URL. Keep pending for fresh Inspection and Live Test on or after Dec 8 Beijing date; no claim about current indexing status."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/changan-version-verification/",
+      "date": "2026-12-07",
+      "status": "pending",
+      "sourceId": "22 Changan Cars/22_03_changan_version_verification.md",
+      "pendingReason": "Google Request indexing Quota Exceeded observed Dec 7; remaining requests stopped. Resume next eligible Beijing day with fresh Inspection and Live Test.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:13.045Z",
+          "status": "pending",
+          "evidence": "Not inspected or requested in this run after Google returned Quota Exceeded on the English cargo van URL. Keep pending for fresh Inspection and Live Test on or after Dec 8 Beijing date; no claim about current indexing status."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/changan-version-verification/",
+      "date": "2026-12-07",
+      "status": "pending",
+      "sourceId": "22 Changan Cars/22_03_changan_version_verification.md",
+      "pendingReason": "Google Request indexing Quota Exceeded observed Dec 7; remaining requests stopped. Resume next eligible Beijing day with fresh Inspection and Live Test.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:13.088Z",
+          "status": "pending",
+          "evidence": "Not inspected or requested in this run after Google returned Quota Exceeded on the English cargo van URL. Keep pending for fresh Inspection and Live Test on or after Dec 8 Beijing date; no claim about current indexing status."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/chinese-ev-charging-standards/",
+      "date": "2026-12-07",
+      "status": "pending",
+      "sourceId": "32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+      "pendingReason": "Google Request indexing Quota Exceeded observed Dec 7; remaining requests stopped. Resume next eligible Beijing day with fresh Inspection and Live Test.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:13.131Z",
+          "status": "pending",
+          "evidence": "Not inspected or requested in this run after Google returned Quota Exceeded on the English cargo van URL. Keep pending for fresh Inspection and Live Test on or after Dec 8 Beijing date; no claim about current indexing status."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/chinese-ev-charging-standards/",
+      "date": "2026-12-07",
+      "status": "pending",
+      "sourceId": "32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+      "pendingReason": "Google Request indexing Quota Exceeded observed Dec 7; remaining requests stopped. Resume next eligible Beijing day with fresh Inspection and Live Test.",
+      "events": [
+        {
+          "at": "2026-12-07T02:30:13.175Z",
+          "status": "pending",
+          "evidence": "Not inspected or requested in this run after Google returned Quota Exceeded on the English cargo van URL. Keep pending for fresh Inspection and Live Test on or after Dec 8 Beijing date; no claim about current indexing status."
+        }
+      ]
+    }
+  ],
+  "quotaExhausted": true,
+  "quota": {
+    "type": "google_request_indexing_daily_quota",
+    "observedAt": "2026-12-07T02:30:12.921Z",
+    "url": "https://keeyakauto.com/export-services/buying-guide/cargo-van-payload-dimensions/",
+    "confirmedRequestsBeforeStop": 3,
+    "message": "Quota Exceeded. Sorry--we couldn't process this request because you've exceeded your daily quota. Please try submitting this again tomorrow.",
+    "resumeOnOrAfterBeijingDate": "2026-12-08",
+    "instruction": "Do not retry Auto requests on Dec 7. Resume earliest pending URL with a new Inspection and Live Test on the next eligible day."
+  }
+}

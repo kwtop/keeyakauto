@@ -30,9 +30,9 @@ export const purchaseGuidePath = (slug: string) => '/export-services/buying-guid
 export const guideImageRoot = '/images/procurement-guides-20261105/';
 export const guideImageAlt: Record<GuideImage, string> = {
   quote: 'Quotation sheets, a calculator and a car key on a desk',
-  inspection: 'A technician checking the driver-side door opening of a car',
-  battery: 'A technician using a diagnostic tablet beside a car',
-  charging: 'A vehicle charging flap and a separate cable',
-  ports: 'Passenger cars seen from the side at a freight terminal',
-  documents: 'Vehicle documents and a car key on a desk',
+  inspection: 'A person holding a tablet beside an open car door',
+  battery: 'A person holding a diagnostic tablet beside an open car door',
+  charging: 'A charging-port flap and a coiled cable beside a car',
+  ports: 'A silver sedan in side profile at a freight terminal',
+  documents: 'A hand turning paperwork beside a car key',
 };

@@ -3,10 +3,12 @@ import TrustLayout from '../../../layouts/TrustLayout.astro';
 import TrustModuleContent from '../../../components/trust/TrustModuleContent.astro';
 import TrustIcon from '../../../components/trust/TrustIcon.astro';
 import GuideEditorial from '../../../components/trust/GuideEditorial.astro';
+import VehicleBuyingGuide from '../../../components/trust/VehicleBuyingGuide.astro';
 import {trustMedia} from '../../../data/trustMedia';
 import {exportIllustrations} from '../../../data/exportIllustrations';
 import {buyingGuideArticles, buyingGuideInquiry, buyingGuidePath, guideEntryHref} from '../../../data/buyingGuideLibrary';
 import {guideImageRoot} from '../../../data/guideEditorial';
+import {vehicleBuyingArticles} from '../../../data/vehicleBuyingArticles';
 import '../../../styles/buying-guide-library.css';
 
 export function getStaticPaths() {
@@ -16,12 +18,13 @@ export function getStaticPaths() {
 interface Props { entry: typeof buyingGuideArticles[number]; }
 const {entry} = Astro.props;
 const {title, description, block, category, editorial} = entry;
+const revision = vehicleBuyingArticles.find(article => article.slug === entry.slug);
 const related = category.entries.filter(item => item.slug !== entry.slug);
 const illustration = block ? exportIllustrations['buying-guide']?.[block.id]?.image ?? block.image : undefined;
 const image = editorial ? guideImageRoot + editorial.image + '-1440.webp' : trustMedia(illustration ?? 'buying-guide-multibrand').src;
 const article = {section: category.name, collectionUrl: buyingGuidePath, subject:{'@type':'Thing' as const,name:title}, citations: editorial?.sources?.map(source => source.href)};
 ---
-<TrustLayout {title} {description} label={title} group="export" pageType="Article" modified={editorial?.reviewed ?? '2026-11-04'} {image}
+{revision ? <VehicleBuyingGuide guide={revision}/> : <TrustLayout {title} {description} label={title} group="export" pageType="Article" modified={editorial?.reviewed ?? '2026-11-04'} {image}
   parents={[{name: 'Buying Guide', url: buyingGuidePath}]} {article}>
   {editorial ? <GuideEditorial guide={editorial} back={{label:'Back to Buying Guide',href:buyingGuidePath}} inquiry={buyingGuideInquiry} firstId={block?.id}/>
   : block && <article class="tc-wrap guide-article">
@@ -48,4 +51,4 @@ const article = {section: category.name, collectionUrl: buyingGuidePath, subject
     </nav>
     <a class="tc-button" href={buyingGuideInquiry}>Request a quote</a>
   </article>}
-</TrustLayout>
+</TrustLayout>}

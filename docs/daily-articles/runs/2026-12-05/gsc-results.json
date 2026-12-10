@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-05",
+  "account": "keeyaktech@gmail.com",
+  "property": "sc-domain:keeyakauto.com",
+  "browserProfile": "Wang",
+  "verifiedAt": "2026-12-05T02:23:07.333Z",
+  "dailyLimit": 10,
+  "confirmedRequests": [
+    "https://keeyakauto.com/guides/comparisons/new-cars-for-company-fleets/",
+    "https://keeyakauto.com/es/guides/comparisons/new-cars-for-company-fleets/"
+  ],
+  "sitemap": {
+    "url": "https://keeyakauto.com/sitemap.xml",
+    "status": "Success",
+    "receipt": "Sitemap submitted successfully",
+    "submittedAt": "2026-12-05T02:23:49.333Z",
+    "lastRead": "Dec 5, 2026",
+    "submittedDate": "Dec 5, 2026",
+    "discoveredPages": 588
+  },
+  "urls": [
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/new-cars-for-company-fleets/",
+      "date": "2026-12-05",
+      "status": "requested",
+      "sourceId": "01 New Cars from China/03_company_fleet_car_selection.md",
+      "events": [
+        {
+          "at": "2026-12-05T02:24:58.039Z",
+          "status": "requested",
+          "evidence": "Current Inspection: Discovered - currently not indexed. Fresh Live Test Dec5 10:24AM: URL is available to Google, Page can be indexed. Visible Indexing requested dialog: added to priority crawl queue."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/new-cars-for-company-fleets/",
+      "date": "2026-12-05",
+      "status": "requested",
+      "sourceId": "01 New Cars from China/03_company_fleet_car_selection.md",
+      "events": [
+        {
+          "at": "2026-12-05T02:25:52.813Z",
+          "status": "requested",
+          "evidence": "Inspection: Discovered - currently not indexed. Fresh Live Test Dec5 10:25AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "date": "2026-12-05",
+      "status": "blocked",
+      "sourceId": "04 Car Sourcing Services/04_01_choose_car_sourcing_agent_china.md",
+      "events": [
+        {
+          "at": "2026-12-05T02:27:16.069Z",
+          "status": "blocked",
+          "evidence": "Inspection: Discovered - currently not indexed. Fresh Live Test Dec5 10:26AM: URL is available to Google; Page can be indexed. Request indexing returned visible Quota Exceeded: daily quota exceeded, try tomorrow. No successful receipt; stopped further requests."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "date": "2026-12-05",
+      "status": "pending",
+      "sourceId": "04 Car Sourcing Services/04_01_choose_car_sourcing_agent_china.md",
+      "pendingReason": "Not attempted after Google daily request quota was exceeded."
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "date": "2026-12-05",
+      "status": "pending",
+      "sourceId": "29 Car Shipping from China/29_02_roro_container_loading_ev.md",
+      "pendingReason": "Not attempted after Google daily request quota was exceeded."
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "date": "2026-12-05",
+      "status": "pending",
+      "sourceId": "29 Car Shipping from China/29_02_roro_container_loading_ev.md",
+      "pendingReason": "Not attempted after Google daily request quota was exceeded."
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "date": "2026-12-05",
+      "status": "pending",
+      "sourceId": "33 Imported Car After-Sales Support/33_02_diagnostics_parts_software_support.md",
+      "pendingReason": "Not attempted after Google daily request quota was exceeded."
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "date": "2026-12-05",
+      "status": "pending",
+      "sourceId": "33 Imported Car After-Sales Support/33_02_diagnostics_parts_software_support.md",
+      "pendingReason": "Not attempted after Google daily request quota was exceeded."
+    }
+  ],
+  "stoppedAt": "2026-12-05T02:28:36.692Z",
+  "blocker": {
+    "type": "GOOGLE_DAILY_REQUEST_QUOTA",
+    "url": "https://keeyakauto.com/export-services/buying-guide/choose-car-sourcing-agent-china/",
+    "visibleTitle": "Quota Exceeded",
+    "visibleMessage": "Sorry--we couldn't process this request because you've exceeded your daily quota. Please try submitting this again tomorrow.",
+    "action": "Stopped further indexing requests. Preserve six pending URLs and resume with fresh Inspection/Live Test next run."
+  }
+}

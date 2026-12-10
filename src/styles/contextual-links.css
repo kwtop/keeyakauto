@@ -5,7 +5,7 @@
 }
 
 /* Links use their labels and interaction states without decorative arrows. */
-body a>svg:is(.lucide-arrow-right,.lucide-arrow-up-right){display:none}
+body a>svg.lucide-arrow-right{display:none}
 
 /* 1. Wrap standalone internal actions. Inline prose and source links keep their underlines. */
 body #main :is(

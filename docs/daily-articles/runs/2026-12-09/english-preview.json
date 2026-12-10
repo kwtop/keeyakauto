@@ -1,0 +1,38 @@
+{
+  "verifiedAt": "2026-12-09T02:21:42.587231+00:00",
+  "viewports": [
+    1280,
+    390
+  ],
+  "pages": [
+    {
+      "href": "/export-services/buying-guide/phev-fleet-running-costs/",
+      "desktop": "pass",
+      "mobile": "pass",
+      "horizontalOverflow": false,
+      "imageLoaded": true
+    },
+    {
+      "href": "/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+      "desktop": "pass",
+      "mobile": "pass",
+      "horizontalOverflow": false,
+      "imageLoaded": true
+    },
+    {
+      "href": "/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+      "desktop": "pass",
+      "mobile": "pass",
+      "horizontalOverflow": false,
+      "imageLoaded": true
+    },
+    {
+      "href": "/export-services/buying-guide/byd-export-supplier/",
+      "desktop": "pass",
+      "mobile": "pass",
+      "horizontalOverflow": false,
+      "imageLoaded": true
+    }
+  ],
+  "note": "Full English source preview completed before Spanish translation. Final build applies PHEV energy break-even wording correction and removes transient duplicate MPV buying-guide route; MPV canonical remains comparison route."
+}

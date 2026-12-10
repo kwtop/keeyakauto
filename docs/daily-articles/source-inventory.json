@@ -1,0 +1,1717 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T23:57:51+08:00",
+  "sourceRoot": "D:/关键词研究汇总/keeyakauto/文章",
+  "topicCount": 33,
+  "articleCount": 92,
+  "excludedCount": 98,
+  "topics": [
+    {
+      "topic": "01 New Cars from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "01 New Cars from China/01_buy_new_cars_from_china.md",
+        "01 New Cars from China/02_new_car_import_eligibility.md",
+        "01 New Cars from China/03_company_fleet_car_selection.md"
+      ]
+    },
+    {
+      "topic": "02 Used Cars from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "02 Used Cars from China/01_buy_used_cars_from_china.md",
+        "02 Used Cars from China/02_used_car_inspection.md",
+        "02 Used Cars from China/03_new_vs_used_battery_decision.md"
+      ]
+    },
+    {
+      "topic": "03 Wholesale Car Procurement",
+      "articleCount": 3,
+      "sourceIds": [
+        "03 Wholesale Car Procurement/03_01_wholesale_car_supplier_rfq.md",
+        "03 Wholesale Car Procurement/03_02_wholesale_car_quotes_comparison.md",
+        "03 Wholesale Car Procurement/03_03_bulk_car_inspection_batch_delivery.md"
+      ]
+    },
+    {
+      "topic": "04 Car Sourcing Services",
+      "articleCount": 3,
+      "sourceIds": [
+        "04 Car Sourcing Services/04_01_choose_car_sourcing_agent_china.md",
+        "04 Car Sourcing Services/04_02_car_sourcing_requirements_checklist.md",
+        "04 Car Sourcing Services/04_03_car_sourcing_timeline_inspection_payment.md"
+      ]
+    },
+    {
+      "topic": "05 Electric Cars from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "05 Electric Cars from China/05_01_ev_sourcing_costs_support.md",
+        "05 Electric Cars from China/05_02_ev_fleet_range_battery_selection.md",
+        "05 Electric Cars from China/05_03_china_ev_charging_inspection.md"
+      ]
+    },
+    {
+      "topic": "06 Plug-in Hybrid Cars from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "06 Plug-in Hybrid Cars from China/06_01_phev_fleet_costs_and_powertrain_choice.md",
+        "06 Plug-in Hybrid Cars from China/06_02_phev_range_charging_and_performance.md",
+        "06 Plug-in Hybrid Cars from China/06_03_buying_phev_inspection_and_support.md"
+      ]
+    },
+    {
+      "topic": "07 Hybrid Cars from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "07 Hybrid Cars from China/07_01_Non_Plug_In_Hybrid_Buying_Guide.md",
+        "07 Hybrid Cars from China/07_02_Full_Hybrid_vs_Mild_Hybrid.md",
+        "07 Hybrid Cars from China/07_03_Used_Hybrid_Inspection_and_Support.md"
+      ]
+    },
+    {
+      "topic": "08 Range-Extended Electric Vehicles",
+      "articleCount": 3,
+      "sourceIds": [
+        "08 Range-Extended Electric Vehicles/08_01_erev_sourcing_cost_inspection.md",
+        "08 Range-Extended Electric Vehicles/08_02_erev_architecture_long_trips.md",
+        "08 Range-Extended Electric Vehicles/08_03_erev_range_charging_drive.md"
+      ]
+    },
+    {
+      "topic": "09 Sedans from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "09 Sedans from China/09_01_buying_sedans_from_china.md",
+        "09 Sedans from China/09_02_sedan_space_comfort_safety.md",
+        "09 Sedans from China/09_03_fleet_sedan_powertrains_transmissions.md"
+      ]
+    },
+    {
+      "topic": "10 SUVs from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "10 SUVs from China/10_01_suv_export_quotes_and_fleet_costs.md",
+        "10 SUVs from China/10_02_compact_vs_midsize_suv.md",
+        "10 SUVs from China/10_03_suv_powertrain_road_fit_and_inspection.md"
+      ]
+    },
+    {
+      "topic": "11 Seven-Seater SUVs from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "11 Seven-Seater SUVs from China/11_01_buying_seven_seater_suvs_from_china.md",
+        "11 Seven-Seater SUVs from China/11_02_third_row_space_and_layout.md",
+        "11 Seven-Seater SUVs from China/11_03_payload_safety_and_used_inspection.md"
+      ]
+    },
+    {
+      "topic": "12 Pickup Trucks from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "12 Pickup Trucks from China/12_01_pickup_fleet_buying_and_inspection.md",
+        "12 Pickup Trucks from China/12_02_pickup_payload_crew_and_cargo.md",
+        "12 Pickup Trucks from China/12_03_pickup_drivetrain_and_towing.md"
+      ]
+    },
+    {
+      "topic": "13 Passenger Vans from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "13 Passenger Vans from China/13_01_sourcing_configuration_and_inspection.md",
+        "13 Passenger Vans from China/13_02_airport_transfer_configuration.md",
+        "13 Passenger Vans from China/13_03_running_costs_and_support.md"
+      ]
+    },
+    {
+      "topic": "14 Cargo Vans from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "14 Cargo Vans from China/14_01_cargo_vans_sourcing_import_inspection.md",
+        "14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+        "14 Cargo Vans from China/14_03_delivery_van_powertrain_tco.md"
+      ]
+    },
+    {
+      "topic": "15 Mini Trucks from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "15 Mini Trucks from China/15_01_buy_mini_trucks_china_costs_registration.md",
+        "15 Mini Trucks from China/15_02_mini_truck_cab_bed_route_selection.md",
+        "15 Mini Trucks from China/15_03_mini_truck_payload_powertrain_inspection.md"
+      ]
+    },
+    {
+      "topic": "16 Electric Hatchbacks from China",
+      "articleCount": 2,
+      "sourceIds": [
+        "16 Electric Hatchbacks from China/16_01_buying_guide.md",
+        "16 Electric Hatchbacks from China/16_02_range_and_charging.md"
+      ]
+    },
+    {
+      "topic": "17 MPVs from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "17 MPVs from China/17_01_used_mpv_procurement_inspection.md",
+        "17 MPVs from China/17_02_family_mpv_space_seating.md",
+        "17 MPVs from China/17_03_executive_mpv_powertrain_equipment.md"
+      ]
+    },
+    {
+      "topic": "18 BYD Cars",
+      "articleCount": 3,
+      "sourceIds": [
+        "18 BYD Cars/18_01_byd_export_supplier.md",
+        "18 BYD Cars/18_02_byd_overseas_readiness.md",
+        "18 BYD Cars/18_03_byd_model_comparison.md"
+      ]
+    },
+    {
+      "topic": "19 Toyota Cars from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "19 Toyota Cars from China/19_01_buying_toyota_cars_from_china.md",
+        "19 Toyota Cars from China/19_02_toyota_model_comparison.md",
+        "19 Toyota Cars from China/19_03_toyota_overseas_support_draft.md"
+      ]
+    },
+    {
+      "topic": "20 Volkswagen Cars from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "20 Volkswagen Cars from China/20_01_volkswagen_china_procurement.md",
+        "20 Volkswagen Cars from China/20_02_volkswagen_id3_export_buying_guide.md",
+        "20 Volkswagen Cars from China/20_03_volkswagen_suv_sedan_selection.md"
+      ]
+    },
+    {
+      "topic": "21 Geely Cars",
+      "articleCount": 3,
+      "sourceIds": [
+        "21 Geely Cars/21_01_geely_models_and_powertrains.md",
+        "21 Geely Cars/21_02_geely_export_quotes_and_fleet_orders.md",
+        "21 Geely Cars/21_03_geely_software_parts_warranty.md"
+      ]
+    },
+    {
+      "topic": "22 Changan Cars",
+      "articleCount": 3,
+      "sourceIds": [
+        "22 Changan Cars/22_01_changan_dealer_procurement.md",
+        "22 Changan Cars/22_02_changan_model_selection.md",
+        "22 Changan Cars/22_03_changan_version_verification.md"
+      ]
+    },
+    {
+      "topic": "23 Chery Cars",
+      "articleCount": 3,
+      "sourceIds": [
+        "23 Chery Cars/23_01_chery_export_procurement.md",
+        "23 Chery Cars/23_02_chery_tiggo_size_seats_equipment.md",
+        "23 Chery Cars/23_03_chery_powertrain_parts_warranty.md"
+      ]
+    },
+    {
+      "topic": "24 Jetour SUVs",
+      "articleCount": 3,
+      "sourceIds": [
+        "24 Jetour SUVs/24_01_jetour_suv_export_procurement.md",
+        "24 Jetour SUVs/24_02_jetour_x_series_dashing_selection.md",
+        "24 Jetour SUVs/24_03_jetour_traveler_t2_configuration.md"
+      ]
+    },
+    {
+      "topic": "25 GWM Pickups",
+      "articleCount": 3,
+      "sourceIds": [
+        "25 GWM Pickups/25_01_gwm_pickup_export_supplier_fleet_orders.md",
+        "25 GWM Pickups/25_02_gwm_pickup_models_powertrains.md",
+        "25 GWM Pickups/25_03_gwm_pickup_payload_towing_shipping.md"
+      ]
+    },
+    {
+      "topic": "26 Wuling Cars",
+      "articleCount": 3,
+      "sourceIds": [
+        "26 Wuling Cars/26_01_wuling_export_procurement.md",
+        "26 Wuling Cars/26_02_wuling_passenger_ev_selection.md",
+        "26 Wuling Cars/26_03_wuling_commercial_vehicle_selection.md"
+      ]
+    },
+    {
+      "topic": "27 MG Cars",
+      "articleCount": 3,
+      "sourceIds": [
+        "27 MG Cars/27_01_mg_cars_china_export.md",
+        "27 MG Cars/27_02_mg4_china_version_charging_range.md",
+        "27 MG Cars/27_03_mg5_vs_mg7_china_specs.md"
+      ]
+    },
+    {
+      "topic": "28 Pre-Purchase Car Inspection",
+      "articleCount": 1,
+      "sourceIds": [
+        "28 Pre-Purchase Car Inspection/28_01_pre_purchase_car_inspection_china.md"
+      ]
+    },
+    {
+      "topic": "29 Car Shipping from China",
+      "articleCount": 3,
+      "sourceIds": [
+        "29 Car Shipping from China/29_01_shipping_quotes_routes_tracking.md",
+        "29 Car Shipping from China/29_02_roro_container_loading_ev.md",
+        "29 Car Shipping from China/29_03_documents_insurance_handover.md"
+      ]
+    },
+    {
+      "topic": "30 Car Import Costs",
+      "articleCount": 1,
+      "sourceIds": [
+        "30 Car Import Costs/30_01_car_import_costs.md"
+      ]
+    },
+    {
+      "topic": "31 Car Import Requirements",
+      "articleCount": 3,
+      "sourceIds": [
+        "31 Car Import Requirements/31_01_peru_car_import_requirements.md",
+        "31 Car Import Requirements/31_02_algeria_car_import_requirements.md",
+        "31 Car Import Requirements/31_03_china_vehicle_export_documents.md"
+      ]
+    },
+    {
+      "topic": "32 Chinese EV Charging Compatibility",
+      "articleCount": 2,
+      "sourceIds": [
+        "32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+        "32 Chinese EV Charging Compatibility/32_02_charging_readiness_and_acceptance.md"
+      ]
+    },
+    {
+      "topic": "33 Imported Car After-Sales Support",
+      "articleCount": 2,
+      "sourceIds": [
+        "33 Imported Car After-Sales Support/33_01_imported_car_warranty_responsibilities.md",
+        "33 Imported Car After-Sales Support/33_02_diagnostics_parts_software_support.md"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "sourceId": "01 New Cars from China/01_buy_new_cars_from_china.md",
+      "topic": "01 New Cars from China",
+      "title": "How to Buy New Cars from China: Prices, Stock and Supplier Checks",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/01 New Cars from China/01_buy_new_cars_from_china.md",
+      "sourceSha256": "0bd614c2d6844270c32579b07087e4c2fd57b048779241bbef662bcd85b54808",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "01 New Cars from China/02_new_car_import_eligibility.md",
+      "topic": "01 New Cars from China",
+      "title": "Car Import Eligibility: New-Car Status, Specs and Peru Checks",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/01 New Cars from China/02_new_car_import_eligibility.md",
+      "sourceSha256": "0a2db2904268115ded5629eff42ca9ef64b2a48f03a39bbf54492de822c239e4",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "01 New Cars from China/03_company_fleet_car_selection.md",
+      "topic": "01 New Cars from China",
+      "title": "New Cars for Company Fleets: Petrol, Hybrid or Electric?",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/01 New Cars from China/03_company_fleet_car_selection.md",
+      "sourceSha256": "f4450213225e2ff607381992603fc2803ce85152749a7668b68e01b1f6ad0d2e",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-05",
+      "href": "/guides/comparisons/new-cars-for-company-fleets/",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/new-cars-for-company-fleets/",
+        "https://keeyakauto.com/es/guides/comparisons/new-cars-for-company-fleets/"
+      ],
+      "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+      "publishedSourceSha256": "f4450213225e2ff607381992603fc2803ce85152749a7668b68e01b1f6ad0d2e"
+    },
+    {
+      "sourceId": "02 Used Cars from China/01_buy_used_cars_from_china.md",
+      "topic": "02 Used Cars from China",
+      "title": "Buy Used Cars from China: Quotes, Availability and Seller Checks",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/02 Used Cars from China/01_buy_used_cars_from_china.md",
+      "sourceSha256": "d9300f43215b89b0e01b15104a8dda638b319a82de456d5b3adadbcfeac07b66",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "02 Used Cars from China/02_used_car_inspection.md",
+      "topic": "02 Used Cars from China",
+      "title": "Used Car Inspection in China Before Payment and Shipment",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/02 Used Cars from China/02_used_car_inspection.md",
+      "sourceSha256": "eb78e85d8f547a67c9f54d2a29e6676d3449a301a603ca1f75a75ac3f8fbb78b",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-08",
+      "href": "/export-services/buying-guide/inspect-a-used-car-from-china/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/inspect-a-used-car-from-china/",
+        "https://keeyakauto.com/es/export-services/buying-guide/inspect-a-used-car-from-china/"
+      ],
+      "deploymentId": "530bd403-021b-416c-8272-080c52431479",
+      "publishedSourceSha256": "eb78e85d8f547a67c9f54d2a29e6676d3449a301a603ca1f75a75ac3f8fbb78b"
+    },
+    {
+      "sourceId": "02 Used Cars from China/03_new_vs_used_battery_decision.md",
+      "topic": "02 Used Cars from China",
+      "title": "New vs Used Cars from China: Costs and Battery Checks",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/02 Used Cars from China/03_new_vs_used_battery_decision.md",
+      "sourceSha256": "9b9058961c26a603dd24e20c8406cddd09fa74c2d9283679914cbb58727392c9",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "03 Wholesale Car Procurement/03_01_wholesale_car_supplier_rfq.md",
+      "topic": "03 Wholesale Car Procurement",
+      "title": "Wholesale Cars from China: Supplier Checks and RFQ Guide",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/03 Wholesale Car Procurement/03_01_wholesale_car_supplier_rfq.md",
+      "sourceSha256": "be95948d13ab6d6de29879d91dab3eb7eff1c0527cd3017a813c10e74ca61688",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedSourceSha256": "be95948d13ab6d6de29879d91dab3eb7eff1c0527cd3017a813c10e74ca61688",
+      "publishedOn": "2026-12-06",
+      "href": "/export-services/buying-guide/request-wholesale-car-quote/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/request-wholesale-car-quote/",
+        "https://keeyakauto.com/es/export-services/buying-guide/request-wholesale-car-quote/"
+      ],
+      "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1"
+    },
+    {
+      "sourceId": "03 Wholesale Car Procurement/03_02_wholesale_car_quotes_comparison.md",
+      "topic": "03 Wholesale Car Procurement",
+      "title": "How to Compare Wholesale Car Quotes from China",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/03 Wholesale Car Procurement/03_02_wholesale_car_quotes_comparison.md",
+      "sourceSha256": "2c68f01428d59e078a10050907e614438b59cea5e1bbccc4551e3818021121bd",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "03 Wholesale Car Procurement/03_03_bulk_car_inspection_batch_delivery.md",
+      "topic": "03 Wholesale Car Procurement",
+      "title": "Bulk Car Orders from China: Inspection and Batch Delivery",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/03 Wholesale Car Procurement/03_03_bulk_car_inspection_batch_delivery.md",
+      "sourceSha256": "f5b305c578f53fc7860942e1eeaaf662dd4735e936fe566703cc1e2055edec0e",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "04 Car Sourcing Services/04_01_choose_car_sourcing_agent_china.md",
+      "topic": "04 Car Sourcing Services",
+      "title": "How to Choose a Car Sourcing Agent in China",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/04 Car Sourcing Services/04_01_choose_car_sourcing_agent_china.md",
+      "sourceSha256": "290d19a8a1798c83a88e4e4bff1a3223dd027ad98a64219d340fc9ed9be435e9",
+      "bodyStartMarker": "ARTICLE_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-05",
+      "href": "/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/choose-car-sourcing-agent-china/",
+        "https://keeyakauto.com/es/export-services/buying-guide/choose-car-sourcing-agent-china/"
+      ],
+      "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+      "publishedSourceSha256": "290d19a8a1798c83a88e4e4bff1a3223dd027ad98a64219d340fc9ed9be435e9"
+    },
+    {
+      "sourceId": "04 Car Sourcing Services/04_02_car_sourcing_requirements_checklist.md",
+      "topic": "04 Car Sourcing Services",
+      "title": "China Car Sourcing Requirements Checklist: Model, Trim and VIN",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/04 Car Sourcing Services/04_02_car_sourcing_requirements_checklist.md",
+      "sourceSha256": "712c88cbdf2dbea374b8acd6992209af25fccc3ec58f40dcc9896169843d7c46",
+      "bodyStartMarker": "ARTICLE_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "04 Car Sourcing Services/04_03_car_sourcing_timeline_inspection_payment.md",
+      "topic": "04 Car Sourcing Services",
+      "title": "Car Sourcing in China: From Availability Check to Release",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/04 Car Sourcing Services/04_03_car_sourcing_timeline_inspection_payment.md",
+      "sourceSha256": "bd9a47dc73b9c71a0fdb640576c5d12616211905bc14de57ed46625117c46f75",
+      "bodyStartMarker": "ARTICLE_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "05 Electric Cars from China/05_01_ev_sourcing_costs_support.md",
+      "topic": "05 Electric Cars from China",
+      "title": "Electric Cars from China: Sourcing, Costs and Support",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/05 Electric Cars from China/05_01_ev_sourcing_costs_support.md",
+      "sourceSha256": "0f76a7a72bae7dbff4af4faabf8795e080557bc162b0be8a602d8e2339886ea5",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "05 Electric Cars from China/05_02_ev_fleet_range_battery_selection.md",
+      "topic": "05 Electric Cars from China",
+      "title": "Electric Cars for Fleet Use: Choosing Models from China",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/05 Electric Cars from China/05_02_ev_fleet_range_battery_selection.md",
+      "sourceSha256": "db29002faf1703b7c45a31b1e3ecac645baa7b83d2fb5fdec4a04a794627f50d",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-10",
+      "href": "/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+        "https://keeyakauto.com/es/export-services/buying-guide/electric-car-fleet-range-battery-selection/"
+      ],
+      "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+      "publishedSourceSha256": "db29002faf1703b7c45a31b1e3ecac645baa7b83d2fb5fdec4a04a794627f50d"
+    },
+    {
+      "sourceId": "05 Electric Cars from China/05_03_china_ev_charging_inspection.md",
+      "topic": "05 Electric Cars from China",
+      "title": "China-Market EV Charging Compatibility and Pre-Shipment Checks",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/05 Electric Cars from China/05_03_china_ev_charging_inspection.md",
+      "sourceSha256": "b836128a5344714675a3837cc47790f1ec3c088c06ab12a9d411211070d45970",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "06 Plug-in Hybrid Cars from China/06_01_phev_fleet_costs_and_powertrain_choice.md",
+      "topic": "06 Plug-in Hybrid Cars from China",
+      "title": "Is a Plug-in Hybrid from China Worth It for Your Fleet?",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/06 Plug-in Hybrid Cars from China/06_01_phev_fleet_costs_and_powertrain_choice.md",
+      "sourceSha256": "f17629e4cd09aa05d6913f87efcbb5dcb80029e6033216623ddd546f74b59969",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-09",
+      "href": "/export-services/buying-guide/phev-fleet-running-costs/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/phev-fleet-running-costs/",
+        "https://keeyakauto.com/es/export-services/buying-guide/phev-fleet-running-costs/"
+      ],
+      "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+      "publishedSourceSha256": "f17629e4cd09aa05d6913f87efcbb5dcb80029e6033216623ddd546f74b59969"
+    },
+    {
+      "sourceId": "06 Plug-in Hybrid Cars from China/06_02_phev_range_charging_and_performance.md",
+      "topic": "06 Plug-in Hybrid Cars from China",
+      "title": "How to Compare Chinese PHEV Range, Charging and Performance",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/06 Plug-in Hybrid Cars from China/06_02_phev_range_charging_and_performance.md",
+      "sourceSha256": "b66757be8c14ded5aaef15473847231692ba96b34d85264313176e7e6fd57ad7",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "06 Plug-in Hybrid Cars from China/06_03_buying_phev_inspection_and_support.md",
+      "topic": "06 Plug-in Hybrid Cars from China",
+      "title": "Buying Plug-in Hybrid Cars from China: Inspection and Support",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/06 Plug-in Hybrid Cars from China/06_03_buying_phev_inspection_and_support.md",
+      "sourceSha256": "0aca32775aebfbf47413788ea67c766de0826ba965b4dc9b099ca5d0a6717435",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "07 Hybrid Cars from China/07_01_Non_Plug_In_Hybrid_Buying_Guide.md",
+      "topic": "07 Hybrid Cars from China",
+      "title": "Hybrid Cars from China: A Non-Plug-In Buying and Cost Guide",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/07 Hybrid Cars from China/07_01_Non_Plug_In_Hybrid_Buying_Guide.md",
+      "sourceSha256": "fcdb9d29be0b0a653169cb8ce3fad86c65b80c2d3a0247f4128ed614037030f1",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "07 Hybrid Cars from China/07_02_Full_Hybrid_vs_Mild_Hybrid.md",
+      "topic": "07 Hybrid Cars from China",
+      "title": "Full Hybrid vs Mild Hybrid: Comparing HEV Specifications",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/07 Hybrid Cars from China/07_02_Full_Hybrid_vs_Mild_Hybrid.md",
+      "sourceSha256": "2fb6f270b03b1fbb09c67138bbbd9f06b8a384913a722765b87cbda029904366",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedSourceSha256": "2fb6f270b03b1fbb09c67138bbbd9f06b8a384913a722765b87cbda029904366",
+      "publishedOn": "2026-12-06",
+      "href": "/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+        "https://keeyakauto.com/es/guides/comparisons/full-hybrid-vs-mild-hybrid/"
+      ],
+      "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1"
+    },
+    {
+      "sourceId": "07 Hybrid Cars from China/07_03_Used_Hybrid_Inspection_and_Support.md",
+      "topic": "07 Hybrid Cars from China",
+      "title": "Used Hybrid Inspection: Battery Condition and Overseas Support",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/07 Hybrid Cars from China/07_03_Used_Hybrid_Inspection_and_Support.md",
+      "sourceSha256": "bd00b230769160929f29ad49d7969020288a8dd21f3374d12cc857621112271e",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "08 Range-Extended Electric Vehicles/08_01_erev_sourcing_cost_inspection.md",
+      "topic": "08 Range-Extended Electric Vehicles",
+      "title": "Buying Range-Extended Electric Vehicles from China",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/08 Range-Extended Electric Vehicles/08_01_erev_sourcing_cost_inspection.md",
+      "sourceSha256": "dd1c5e2f44190cafe006ab0bdedbe4fc23a10726f73a8d73feb61ad54f147299",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "08 Range-Extended Electric Vehicles/08_02_erev_architecture_long_trips.md",
+      "topic": "08 Range-Extended Electric Vehicles",
+      "title": "EREV vs PHEV: Long Trips and Low-Battery Performance",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/08 Range-Extended Electric Vehicles/08_02_erev_architecture_long_trips.md",
+      "sourceSha256": "f50d47246073fe3bf9047c3ecf95826384d98244464670f5bca8f2f1be355abf",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "08 Range-Extended Electric Vehicles/08_03_erev_range_charging_drive.md",
+      "topic": "08 Range-Extended Electric Vehicles",
+      "title": "EREV Battery Capacity, Range and Charging: A Buying Guide",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/08 Range-Extended Electric Vehicles/08_03_erev_range_charging_drive.md",
+      "sourceSha256": "ffe95f7625e43e4b2444a575047dcd7ea289131be811d5bf278f6b67e0df7490",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "09 Sedans from China/09_01_buying_sedans_from_china.md",
+      "topic": "09 Sedans from China",
+      "title": "Sedans from China: A Dealer's Buying and Export Guide",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/09 Sedans from China/09_01_buying_sedans_from_china.md",
+      "sourceSha256": "97bc8ff905e27e1e53c4e2bf3763479fed6c44859cc5ddaf5b093a26d7594faf",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "09 Sedans from China/09_02_sedan_space_comfort_safety.md",
+      "topic": "09 Sedans from China",
+      "title": "Compact vs Midsize Sedans: Space, Luggage and Safety",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/09 Sedans from China/09_02_sedan_space_comfort_safety.md",
+      "sourceSha256": "23fcdaec5dd47d41a4295372b7f2b5913eafb3325931aa3b3a5daa5b470e426d",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedSourceSha256": "23fcdaec5dd47d41a4295372b7f2b5913eafb3325931aa3b3a5daa5b470e426d",
+      "publishedOn": "2026-12-07",
+      "href": "/guides/comparisons/sedan-size-space-clearance-safety/",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/sedan-size-space-clearance-safety/",
+        "https://keeyakauto.com/es/guides/comparisons/sedan-size-space-clearance-safety/"
+      ],
+      "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0"
+    },
+    {
+      "sourceId": "09 Sedans from China/09_03_fleet_sedan_powertrains_transmissions.md",
+      "topic": "09 Sedans from China",
+      "title": "Sedans for Company Fleets: Powertrain and Transmission Choices",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/09 Sedans from China/09_03_fleet_sedan_powertrains_transmissions.md",
+      "sourceSha256": "fdd6c731e08380b581c54b140ea8db8832890666ef00d83fea88f952bfd0423f",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "10 SUVs from China/10_01_suv_export_quotes_and_fleet_costs.md",
+      "topic": "10 SUVs from China",
+      "title": "SUVs from China: Export Quotes, Budgets and Fleet Costs",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/10 SUVs from China/10_01_suv_export_quotes_and_fleet_costs.md",
+      "sourceSha256": "a65c0c9b3c928f3ded23f328cd95458bccad1ba621bcc1d34a8937965267ec16",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "10 SUVs from China/10_02_compact_vs_midsize_suv.md",
+      "topic": "10 SUVs from China",
+      "title": "Choosing Five and Seven Seat SUVs from China for Family Stock",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/10 SUVs from China/10_02_compact_vs_midsize_suv.md",
+      "sourceSha256": "9e975c049da2f4a35e6b2b97e3c8ba7e7effa222a20d4b79a997299c5f88c461",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "10 SUVs from China/10_03_suv_powertrain_road_fit_and_inspection.md",
+      "topic": "10 SUVs from China",
+      "title": "Hybrid vs Electric SUVs from China: Road Fit and Inspection",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/10 SUVs from China/10_03_suv_powertrain_road_fit_and_inspection.md",
+      "sourceSha256": "74c980b60c3103b78f240d5eb78a24fa9e30f8f7f1eeeb6168a146d405922254",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "11 Seven-Seater SUVs from China/11_01_buying_seven_seater_suvs_from_china.md",
+      "topic": "11 Seven-Seater SUVs from China",
+      "title": "Seven-Seater SUVs from China: A Family Import Guide",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/11 Seven-Seater SUVs from China/11_01_buying_seven_seater_suvs_from_china.md",
+      "sourceSha256": "3c6f0d19de51d75b033c483ef699c9cae875217181b707ccd8fecb995e90a466",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "11 Seven-Seater SUVs from China/11_02_third_row_space_and_layout.md",
+      "topic": "11 Seven-Seater SUVs from China",
+      "title": "Choosing a Seven-Seater SUV for Adults and Family Use",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/11 Seven-Seater SUVs from China/11_02_third_row_space_and_layout.md",
+      "sourceSha256": "e9dff15c63b5db02bd3980374ad28ebc407369276fa48677d8aa33098e8b6bfe",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedSourceSha256": "e9dff15c63b5db02bd3980374ad28ebc407369276fa48677d8aa33098e8b6bfe",
+      "publishedOn": "2026-12-06",
+      "href": "/guides/comparisons/seven-seat-suv-third-row-space/",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/seven-seat-suv-third-row-space/",
+        "https://keeyakauto.com/es/guides/comparisons/seven-seat-suv-third-row-space/"
+      ],
+      "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1"
+    },
+    {
+      "sourceId": "11 Seven-Seater SUVs from China/11_03_payload_safety_and_used_inspection.md",
+      "topic": "11 Seven-Seater SUVs from China",
+      "title": "Used Seven-Seater SUV Inspection: Payload and Family Safety",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/11 Seven-Seater SUVs from China/11_03_payload_safety_and_used_inspection.md",
+      "sourceSha256": "2fe73297d56142de1edd928d527253e1f726470be602efbb0b972204185d2900",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "12 Pickup Trucks from China/12_01_pickup_fleet_buying_and_inspection.md",
+      "topic": "12 Pickup Trucks from China",
+      "title": "Pickup Trucks from China: Fleet Buying and Inspection",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/12 Pickup Trucks from China/12_01_pickup_fleet_buying_and_inspection.md",
+      "sourceSha256": "eb7d365a8e2abb150e053a012b2c034ccba8cbba8160d7286db4191a38c97fed",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "12 Pickup Trucks from China/12_02_pickup_payload_crew_and_cargo.md",
+      "topic": "12 Pickup Trucks from China",
+      "title": "Pickup Trucks for Work Crews: Payload, Cab and Cargo Fit",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/12 Pickup Trucks from China/12_02_pickup_payload_crew_and_cargo.md",
+      "sourceSha256": "418c513417526e159651bd77fc6cf3167cdb24f9e7996a1177a81ff521ac10a8",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-08",
+      "href": "/guides/comparisons/pickup-payload-crew-cargo/",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/pickup-payload-crew-cargo/",
+        "https://keeyakauto.com/es/guides/comparisons/pickup-payload-crew-cargo/"
+      ],
+      "deploymentId": "530bd403-021b-416c-8272-080c52431479",
+      "publishedSourceSha256": "418c513417526e159651bd77fc6cf3167cdb24f9e7996a1177a81ff521ac10a8"
+    },
+    {
+      "sourceId": "12 Pickup Trucks from China/12_03_pickup_drivetrain_and_towing.md",
+      "topic": "12 Pickup Trucks from China",
+      "title": "Pickup 4x4 vs 4x2: Engines, Transmissions and Towing",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/12 Pickup Trucks from China/12_03_pickup_drivetrain_and_towing.md",
+      "sourceSha256": "efd0aaca035f4b3f8bdffd335907143ea13664cc9584afe2672fe3ff4c646910",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "13 Passenger Vans from China/13_01_sourcing_configuration_and_inspection.md",
+      "topic": "13 Passenger Vans from China",
+      "title": "Passenger Vans from China: Sourcing, Seating and Inspection",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/13 Passenger Vans from China/13_01_sourcing_configuration_and_inspection.md",
+      "sourceSha256": "47a505b91ef48b380cda1a5898428482bc75387059c9f9115b443891995b6170",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "13 Passenger Vans from China/13_02_airport_transfer_configuration.md",
+      "topic": "13 Passenger Vans from China",
+      "title": "Choosing Passenger Vans from China for Airport and Hotel Transfers",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/13 Passenger Vans from China/13_02_airport_transfer_configuration.md",
+      "sourceSha256": "95f2e39c8a2ef32f2a8588c43a91d70d9656e40ee837ae6b8f16c2b0406de73e",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-08",
+      "href": "/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+        "https://keeyakauto.com/es/guides/comparisons/passenger-vans-china-airport-hotel-transfers/"
+      ],
+      "deploymentId": "530bd403-021b-416c-8272-080c52431479",
+      "publishedSourceSha256": "95f2e39c8a2ef32f2a8588c43a91d70d9656e40ee837ae6b8f16c2b0406de73e"
+    },
+    {
+      "sourceId": "13 Passenger Vans from China/13_03_running_costs_and_support.md",
+      "topic": "13 Passenger Vans from China",
+      "title": "Passenger Van Running Costs: Diesel, Petrol and Maintenance Support",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/13 Passenger Vans from China/13_03_running_costs_and_support.md",
+      "sourceSha256": "19b6ce5bb6955be92c8c02c9bce2fcc162fa2b897dde155e690a8d1773eee4a8",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "14 Cargo Vans from China/14_01_cargo_vans_sourcing_import_inspection.md",
+      "topic": "14 Cargo Vans from China",
+      "title": "Cargo Vans from China: Sourcing, Import Checks and Inspection",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/14 Cargo Vans from China/14_01_cargo_vans_sourcing_import_inspection.md",
+      "sourceSha256": "2d55685e049e804311994b1a026aefb4b57f103fae6d09e238b8fd84a59a0ef8",
+      "bodyStartMarker": null,
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+      "topic": "14 Cargo Vans from China",
+      "title": "Cargo Van Payload and Dimensions for Urban Deliveries",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+      "sourceSha256": "d98d9530926e038ffe53f875d5a7b00d922dcfd880ce6f723e5756298746e787",
+      "bodyStartMarker": null,
+      "publicationStatus": "published",
+      "publishedSourceSha256": "d98d9530926e038ffe53f875d5a7b00d922dcfd880ce6f723e5756298746e787",
+      "publishedOn": "2026-12-07",
+      "href": "/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/cargo-van-payload-dimensions/",
+        "https://keeyakauto.com/es/export-services/buying-guide/cargo-van-payload-dimensions/"
+      ],
+      "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0"
+    },
+    {
+      "sourceId": "14 Cargo Vans from China/14_03_delivery_van_powertrain_tco.md",
+      "topic": "14 Cargo Vans from China",
+      "title": "Electric vs Diesel Cargo Vans: Match Range, Charging and Cost",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/14 Cargo Vans from China/14_03_delivery_van_powertrain_tco.md",
+      "sourceSha256": "b77e84d78b834f7ad783bfa70386fb19fffffcd16fe02c62273a421bab9f4f69",
+      "bodyStartMarker": null,
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "15 Mini Trucks from China/15_01_buy_mini_trucks_china_costs_registration.md",
+      "topic": "15 Mini Trucks from China",
+      "title": "Buying Mini Trucks from China: Costs and Road Use",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/15 Mini Trucks from China/15_01_buy_mini_trucks_china_costs_registration.md",
+      "sourceSha256": "fb2dd47bb44420e8c419c12fca88e152bea3377379c3c9b5efc5a46c2b74484d",
+      "bodyStartMarker": null,
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "15 Mini Trucks from China/15_02_mini_truck_cab_bed_route_selection.md",
+      "topic": "15 Mini Trucks from China",
+      "title": "Choose a Mini Truck for Delivery: Cab, Cargo Bed and Access",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/15 Mini Trucks from China/15_02_mini_truck_cab_bed_route_selection.md",
+      "sourceSha256": "1789609b663b40e6520ad8c0f6feccc8ce9c5174bd61a52127591dea87a3f8d5",
+      "bodyStartMarker": null,
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-09",
+      "href": "/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+        "https://keeyakauto.com/es/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/"
+      ],
+      "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+      "publishedSourceSha256": "1789609b663b40e6520ad8c0f6feccc8ce9c5174bd61a52127591dea87a3f8d5"
+    },
+    {
+      "sourceId": "15 Mini Trucks from China/15_03_mini_truck_payload_powertrain_inspection.md",
+      "topic": "15 Mini Trucks from China",
+      "title": "Mini Truck Payload, Powertrain and Inspection Checks",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/15 Mini Trucks from China/15_03_mini_truck_payload_powertrain_inspection.md",
+      "sourceSha256": "22dd72f8d1b22ea8991db42776ac65187e8770043118cde29e60036264b8e0cd",
+      "bodyStartMarker": null,
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "16 Electric Hatchbacks from China/16_01_buying_guide.md",
+      "topic": "16 Electric Hatchbacks from China",
+      "title": "Electric Hatchbacks from China: Seats, Space and Buying Checks",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/16 Electric Hatchbacks from China/16_01_buying_guide.md",
+      "sourceSha256": "e4d1370181df1983ab3e2cb067977bb8abfe0ebab1d1d44f4065dd18ac437e6a",
+      "bodyStartMarker": "ARTICLE_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "16 Electric Hatchbacks from China/16_02_range_and_charging.md",
+      "topic": "16 Electric Hatchbacks from China",
+      "title": "Small Electric Car Home Charging and Range for Buyers",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/16 Electric Hatchbacks from China/16_02_range_and_charging.md",
+      "sourceSha256": "7e7937f76b437470d690d95dc4d5d27b32e2d9f890e8cbccd5bf76f76595c136",
+      "bodyStartMarker": "ARTICLE_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "17 MPVs from China/17_01_used_mpv_procurement_inspection.md",
+      "topic": "17 MPVs from China",
+      "title": "Buying Used MPVs from China for Reliable Fleet Service",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/17 MPVs from China/17_01_used_mpv_procurement_inspection.md",
+      "sourceSha256": "30762acd0580fd1d391bbea777d4a24c69df10c963f7205e19a8b56afea45891",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "17 MPVs from China/17_02_family_mpv_space_seating.md",
+      "topic": "17 MPVs from China",
+      "title": "Family MPVs from China: Seating, Access and Luggage",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/17 MPVs from China/17_02_family_mpv_space_seating.md",
+      "sourceSha256": "73086da77a629a4407646dfaed6ccb8f950f4a7588c480e2d56c7becf76c49b3",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-09",
+      "href": "/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+        "https://keeyakauto.com/es/guides/comparisons/family-mpv-vs-seven-seat-suv/"
+      ],
+      "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+      "publishedSourceSha256": "73086da77a629a4407646dfaed6ccb8f950f4a7588c480e2d56c7becf76c49b3"
+    },
+    {
+      "sourceId": "17 MPVs from China/17_03_executive_mpv_powertrain_equipment.md",
+      "topic": "17 MPVs from China",
+      "title": "Executive MPVs from China: Choosing Powertrain and Equipment",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/17 MPVs from China/17_03_executive_mpv_powertrain_equipment.md",
+      "sourceSha256": "7f03b8440155f6b9a58bd92a8274a37c41c00437a2d26d413344ea8e7dd9fc38",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "18 BYD Cars/18_01_byd_export_supplier.md",
+      "topic": "18 BYD Cars",
+      "title": "How to Choose a BYD Export Supplier and Structure an Order",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/18 BYD Cars/18_01_byd_export_supplier.md",
+      "sourceSha256": "07b8e6af653a8c318cf6cec08b645c8b0c0f3b7b5747be3309f51ee3faad0989",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-09",
+      "href": "/export-services/buying-guide/byd-export-supplier/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/byd-export-supplier/",
+        "https://keeyakauto.com/es/export-services/buying-guide/byd-export-supplier/"
+      ],
+      "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+      "publishedSourceSha256": "07b8e6af653a8c318cf6cec08b645c8b0c0f3b7b5747be3309f51ee3faad0989"
+    },
+    {
+      "sourceId": "18 BYD Cars/18_02_byd_overseas_readiness.md",
+      "topic": "18 BYD Cars",
+      "title": "China-Market BYD: Charging, Software, Safety and Warranty Checks",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/18 BYD Cars/18_02_byd_overseas_readiness.md",
+      "sourceSha256": "25bfe9635b781a2c350b833925172fc15fdb99bec2f44c492e698c93974f4af0",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "18 BYD Cars/18_03_byd_model_comparison.md",
+      "topic": "18 BYD Cars",
+      "title": "BYD Electric vs Plug-in Hybrid: A Dealer Selection Guide",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/18 BYD Cars/18_03_byd_model_comparison.md",
+      "sourceSha256": "a693daf52e728f317e924a242e45b434852f3c769a72322789c55c45726cbf6b",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "19 Toyota Cars from China/19_01_buying_toyota_cars_from_china.md",
+      "topic": "19 Toyota Cars from China",
+      "title": "Buying Toyota Cars from China: Quotes and Dealer Orders",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/19 Toyota Cars from China/19_01_buying_toyota_cars_from_china.md",
+      "sourceSha256": "4659682f3709058176b6c6ed36c3eead4e0c1478ab896adf50eb21ed5323eac1",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "19 Toyota Cars from China/19_02_toyota_model_comparison.md",
+      "topic": "19 Toyota Cars from China",
+      "title": "Toyota China Model Comparison: Choosing Powertrains, Space and Trims",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/19 Toyota Cars from China/19_02_toyota_model_comparison.md",
+      "sourceSha256": "a1ca144a1864f1011113b992aa7ec9b29e5aa091ec2329c06b033d307365949e",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "19 Toyota Cars from China/19_03_toyota_overseas_support_draft.md",
+      "topic": "19 Toyota Cars from China",
+      "title": "Toyota Cars from China: Overseas Parts, Warranty and Charging",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/19 Toyota Cars from China/19_03_toyota_overseas_support_draft.md",
+      "sourceSha256": "95e45e14268280360c73451ec89e6b1ff0756d5a6c1cc04ce3240b560f95ac4d",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "20 Volkswagen Cars from China/20_01_volkswagen_china_procurement.md",
+      "topic": "20 Volkswagen Cars from China",
+      "title": "Volkswagen Cars from China: A Procurement Guide for Importers",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/20 Volkswagen Cars from China/20_01_volkswagen_china_procurement.md",
+      "sourceSha256": "225fc3f67607ad5cc8783e13ad12a98bdc2b71f2bc7c973673c2b49b510e9540",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-10",
+      "href": "/export-services/buying-guide/volkswagen-cars-china-procurement/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/volkswagen-cars-china-procurement/",
+        "https://keeyakauto.com/es/export-services/buying-guide/volkswagen-cars-china-procurement/"
+      ],
+      "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+      "publishedSourceSha256": "225fc3f67607ad5cc8783e13ad12a98bdc2b71f2bc7c973673c2b49b510e9540"
+    },
+    {
+      "sourceId": "20 Volkswagen Cars from China/20_02_volkswagen_id3_export_buying_guide.md",
+      "topic": "20 Volkswagen Cars from China",
+      "title": "Volkswagen ID.3 from China: Export Price, Battery and Charging",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/20 Volkswagen Cars from China/20_02_volkswagen_id3_export_buying_guide.md",
+      "sourceSha256": "0a37a35013aa8a14e625ebdc29f7e0921275298c0b5df4c78fdfa1b9b6f4acf1",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "20 Volkswagen Cars from China/20_03_volkswagen_suv_sedan_selection.md",
+      "topic": "20 Volkswagen Cars from China",
+      "title": "Volkswagen SUVs and Sedans from China: Choosing Your Fleet",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/20 Volkswagen Cars from China/20_03_volkswagen_suv_sedan_selection.md",
+      "sourceSha256": "6c9c754baf44f0e8c38b25219ab6071e291e200f909a1166b1159d8a04218708",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "21 Geely Cars/21_01_geely_models_and_powertrains.md",
+      "topic": "21 Geely Cars",
+      "title": "Geely SUV Models: Xingyue L, Monjaro, Binyue and Boyue",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/21 Geely Cars/21_01_geely_models_and_powertrains.md",
+      "sourceSha256": "d2711585406002e90a55775be6634133a6572585831121a61aec8a108958b623",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "21 Geely Cars/21_02_geely_export_quotes_and_fleet_orders.md",
+      "topic": "21 Geely Cars",
+      "title": "Geely Export Quotes: Matching Versions, Costs and Fleet Delivery",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/21 Geely Cars/21_02_geely_export_quotes_and_fleet_orders.md",
+      "sourceSha256": "ad21f63a0b15c9e4596e5bc63a372379a6fae25784d55f4021f07d8ed2d1d3e9",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "21 Geely Cars/21_03_geely_software_parts_warranty.md",
+      "topic": "21 Geely Cars",
+      "title": "Geely China Imports: English Software, Parts and Warranty",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/21 Geely Cars/21_03_geely_software_parts_warranty.md",
+      "sourceSha256": "2b710cdff153a332956157f21e47c121b4fd6009c264a2f5fa844ba51c9feeae",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-08",
+      "href": "/export-services/buying-guide/geely-china-software-parts-warranty/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/geely-china-software-parts-warranty/",
+        "https://keeyakauto.com/es/export-services/buying-guide/geely-china-software-parts-warranty/"
+      ],
+      "deploymentId": "530bd403-021b-416c-8272-080c52431479",
+      "publishedSourceSha256": "2b710cdff153a332956157f21e47c121b4fd6009c264a2f5fa844ba51c9feeae"
+    },
+    {
+      "sourceId": "22 Changan Cars/22_01_changan_dealer_procurement.md",
+      "topic": "22 Changan Cars",
+      "title": "Changan Cars from China: A Dealer Procurement Guide",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/22 Changan Cars/22_01_changan_dealer_procurement.md",
+      "sourceSha256": "37103ac13e3194cdd57a94cfef27005a3f63bd4c6e6e829c2393ed3ecd8d86a6",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "22 Changan Cars/22_02_changan_model_selection.md",
+      "topic": "22 Changan Cars",
+      "title": "Changan Cars Compared: Choosing CS, UNI and Qiyuan Models for Dealer Stock",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/22 Changan Cars/22_02_changan_model_selection.md",
+      "sourceSha256": "8656c3f538de6a52fbdd4096dba8dac530ec366eb2e5a98994092aae34babe37",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "22 Changan Cars/22_03_changan_version_verification.md",
+      "topic": "22 Changan Cars",
+      "title": "Changan CS75 PLUS Version Check: Generation, Gearbox and Overseas Features",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/22 Changan Cars/22_03_changan_version_verification.md",
+      "sourceSha256": "d5068f43ec361ae4e230cf91a063c0b572a9769e431efe5700662e7a243df120",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedSourceSha256": "d5068f43ec361ae4e230cf91a063c0b572a9769e431efe5700662e7a243df120",
+      "publishedOn": "2026-12-07",
+      "href": "/export-services/buying-guide/changan-version-verification/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/changan-version-verification/",
+        "https://keeyakauto.com/es/export-services/buying-guide/changan-version-verification/"
+      ],
+      "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0"
+    },
+    {
+      "sourceId": "23 Chery Cars/23_01_chery_export_procurement.md",
+      "topic": "23 Chery Cars",
+      "title": "Chery Cars from China: Suppliers, Export Quotes and Fleet Orders",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/23 Chery Cars/23_01_chery_export_procurement.md",
+      "sourceSha256": "07302c7797d0c12215f1dbcb5284584c2341f25a99a9a215830ac19044a002b1",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "23 Chery Cars/23_02_chery_tiggo_size_seats_equipment.md",
+      "topic": "23 Chery Cars",
+      "title": "Chery Tiggo SUV Comparison: Size, Seats and Equipment",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/23 Chery Cars/23_02_chery_tiggo_size_seats_equipment.md",
+      "sourceSha256": "323e0c1e6ebb84733aeaba1205fa405cce61257e15652e56c2bc479e4a07bb8c",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "23 Chery Cars/23_03_chery_powertrain_parts_warranty.md",
+      "topic": "23 Chery Cars",
+      "title": "Chery Tiggo 7 Engines, Gearboxes and Overseas Support",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/23 Chery Cars/23_03_chery_powertrain_parts_warranty.md",
+      "sourceSha256": "1a175ef0000b1dfe84d0fd8fcbf72ec12282251b4dfe56b5fbd21c2cba35a234",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "24 Jetour SUVs/24_01_jetour_suv_export_procurement.md",
+      "topic": "24 Jetour SUVs",
+      "title": "How to Source Jetour SUVs from China for a Dealer Order",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/24 Jetour SUVs/24_01_jetour_suv_export_procurement.md",
+      "sourceSha256": "67908c2b896dc2a19c3cadfa15efdfbfd2322676e6ad7ef3dedef4d45e669d2e",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "24 Jetour SUVs/24_02_jetour_x_series_dashing_selection.md",
+      "topic": "24 Jetour SUVs",
+      "title": "Jetour X70 PLUS vs X90 PLUS: Where X70L and Dashing Fit",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/24 Jetour SUVs/24_02_jetour_x_series_dashing_selection.md",
+      "sourceSha256": "e56205badd8540e3dd0da0227b86150d148d5b6d61f32ca198ac9c7c15624c3f",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "24 Jetour SUVs/24_03_jetour_traveler_t2_configuration.md",
+      "topic": "24 Jetour SUVs",
+      "title": "Jetour Traveler vs T2: Choosing 2WD, 4WD or a Used C-DM",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/24 Jetour SUVs/24_03_jetour_traveler_t2_configuration.md",
+      "sourceSha256": "069c2293c5b073fea0a48f372990808b24f36fb3f8b9a39ecaf7db80adc3e6f2",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "25 GWM Pickups/25_01_gwm_pickup_export_supplier_fleet_orders.md",
+      "topic": "25 GWM Pickups",
+      "title": "How to Choose a GWM Pickup Export Supplier and Order a Fleet",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/25 GWM Pickups/25_01_gwm_pickup_export_supplier_fleet_orders.md",
+      "sourceSha256": "4f22816717a3d0c440a2dfd72d797198366fb8080b94263bad29528aecd1a1dc",
+      "bodyStartMarker": "ARTICLE_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "25 GWM Pickups/25_02_gwm_pickup_models_powertrains.md",
+      "topic": "25 GWM Pickups",
+      "title": "GWM Poer vs Wingle 5: Engines, Gearboxes and 4WD for Fleet Work",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/25 GWM Pickups/25_02_gwm_pickup_models_powertrains.md",
+      "sourceSha256": "314910ffe9723616990491377f9249feb6a0ff9472b87b8a940a69516de22834",
+      "bodyStartMarker": "ARTICLE_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "25 GWM Pickups/25_03_gwm_pickup_payload_towing_shipping.md",
+      "topic": "25 GWM Pickups",
+      "title": "GWM Pickup Payload, Towing and Shipping Measurements",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/25 GWM Pickups/25_03_gwm_pickup_payload_towing_shipping.md",
+      "sourceSha256": "2615a0ba89ec7b4236fbbc98b54b06b6ce72da0482b6acb8002195be8e9e4e64",
+      "bodyStartMarker": "ARTICLE_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "26 Wuling Cars/26_01_wuling_export_procurement.md",
+      "topic": "26 Wuling Cars",
+      "title": "Wuling Car Export Supplier: Quotes, Orders and Support",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/26 Wuling Cars/26_01_wuling_export_procurement.md",
+      "sourceSha256": "da7078aaaddf5cbeb136ead5f6644324fb6b343ae5745455e5682a01459a1d70",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "26 Wuling Cars/26_02_wuling_passenger_ev_selection.md",
+      "topic": "26 Wuling Cars",
+      "title": "Choosing Wuling Passenger Cars: Bingo, MINI EV and Xingguang",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/26 Wuling Cars/26_02_wuling_passenger_ev_selection.md",
+      "sourceSha256": "e1a11951b67cd376bb0daa7cd370e895d62e3057c79dd5f29d0847c33b4cd40a",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-10",
+      "href": "/export-services/buying-guide/wuling-passenger-car-selection/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/wuling-passenger-car-selection/",
+        "https://keeyakauto.com/es/export-services/buying-guide/wuling-passenger-car-selection/"
+      ],
+      "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+      "publishedSourceSha256": "e1a11951b67cd376bb0daa7cd370e895d62e3057c79dd5f29d0847c33b4cd40a"
+    },
+    {
+      "sourceId": "26 Wuling Cars/26_03_wuling_commercial_vehicle_selection.md",
+      "topic": "26 Wuling Cars",
+      "title": "Wuling Vans and Mini Trucks: Match Seats, Cargo Space and Payload",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/26 Wuling Cars/26_03_wuling_commercial_vehicle_selection.md",
+      "sourceSha256": "8348ce88a051f8e4f3e132c7daf8f44504d9b26ede120188144f278fa822ecb1",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "27 MG Cars/27_01_mg_cars_china_export.md",
+      "topic": "27 MG Cars",
+      "title": "MG Cars from China: Dealer Sourcing, Quotes and Support",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/27 MG Cars/27_01_mg_cars_china_export.md",
+      "sourceSha256": "2db3e648114a727f0e082dc27b293a82fa4d4e9385a748fa7b29f2cc2e804482",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "27 MG Cars/27_02_mg4_china_version_charging_range.md",
+      "topic": "27 MG Cars",
+      "title": "MG4 China vs Export Version: Match the Car, Charger and Range",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/27 MG Cars/27_02_mg4_china_version_charging_range.md",
+      "sourceSha256": "54e00fd423629c9f1c1fd1157c6deaed2fe7db7c4d107904ec5bb35b169b2d31",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "27 MG Cars/27_03_mg5_vs_mg7_china_specs.md",
+      "topic": "27 MG Cars",
+      "title": "MG5 vs MG7: Space, Powertrains and China Trim Checks",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/27 MG Cars/27_03_mg5_vs_mg7_china_specs.md",
+      "sourceSha256": "071544ce3a055565c5d8b7c6062452b46bc2feb4b567c5f0bb29dea91064e660",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "28 Pre-Purchase Car Inspection/28_01_pre_purchase_car_inspection_china.md",
+      "topic": "28 Pre-Purchase Car Inspection",
+      "title": "Pre-Purchase Car Inspection in China: Booking and Evidence",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/28 Pre-Purchase Car Inspection/28_01_pre_purchase_car_inspection_china.md",
+      "sourceSha256": "46c1b9901daaf7b41e461f14e67d3428924e5e8cb47855c1b1e2945f623e132f",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-10",
+      "href": "/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+        "https://keeyakauto.com/es/export-services/buying-guide/verify-chinese-used-car-before-payment/"
+      ],
+      "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+      "publishedSourceSha256": "46c1b9901daaf7b41e461f14e67d3428924e5e8cb47855c1b1e2945f623e132f"
+    },
+    {
+      "sourceId": "29 Car Shipping from China/29_01_shipping_quotes_routes_tracking.md",
+      "topic": "29 Car Shipping from China",
+      "title": "Car Shipping from China: Quotes, Routes and Tracking",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/29 Car Shipping from China/29_01_shipping_quotes_routes_tracking.md",
+      "sourceSha256": "a452e5907b4aac3ff18584731596d1fd533a9eeb16f597dac688677fb5c3ee37",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "29 Car Shipping from China/29_02_roro_container_loading_ev.md",
+      "topic": "29 Car Shipping from China",
+      "title": "RoRo vs Container Car Shipping from China",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/29 Car Shipping from China/29_02_roro_container_loading_ev.md",
+      "sourceSha256": "6e5fbc04d1c25bbb9ab3af5728b00937b05167b0d717ed1d6bb320c68a86eb3b",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-05",
+      "href": "/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/container-vs-roro-car-shipping/",
+        "https://keeyakauto.com/es/export-services/buying-guide/container-vs-roro-car-shipping/"
+      ],
+      "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+      "publishedSourceSha256": "6e5fbc04d1c25bbb9ab3af5728b00937b05167b0d717ed1d6bb320c68a86eb3b"
+    },
+    {
+      "sourceId": "29 Car Shipping from China/29_03_documents_insurance_handover.md",
+      "topic": "29 Car Shipping from China",
+      "title": "Car Delivery Checklist: Documents, Insurance and Damage Claims",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/29 Car Shipping from China/29_03_documents_insurance_handover.md",
+      "sourceSha256": "1d0966786ab15215d6bdebd513b65d562fefc0cb68e22032634c420d62583d34",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "30 Car Import Costs/30_01_car_import_costs.md",
+      "topic": "30 Car Import Costs",
+      "title": "Car Import Cost Calculator: Landed Cost from China",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/30 Car Import Costs/30_01_car_import_costs.md",
+      "sourceSha256": "ab2530ea59cb9df652da1a4adcab0d67832df8cfe0c1c612fa6d26326eb54c02",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedSourceSha256": "ab2530ea59cb9df652da1a4adcab0d67832df8cfe0c1c612fa6d26326eb54c02",
+      "publishedOn": "2026-12-06",
+      "href": "/export-services/buying-guide/calculate-car-landed-cost/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/calculate-car-landed-cost/",
+        "https://keeyakauto.com/es/export-services/buying-guide/calculate-car-landed-cost/"
+      ],
+      "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1"
+    },
+    {
+      "sourceId": "31 Car Import Requirements/31_01_peru_car_import_requirements.md",
+      "topic": "31 Car Import Requirements",
+      "title": "Car Import Requirements for Peru: Checks Before Buying",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/31 Car Import Requirements/31_01_peru_car_import_requirements.md",
+      "sourceSha256": "f32de288023e78090283000c0ee6c4bd8c1f4b1d24f9293ebf31b390c907852c",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "31 Car Import Requirements/31_02_algeria_car_import_requirements.md",
+      "topic": "31 Car Import Requirements",
+      "title": "Car Import Requirements for Algeria: Choose the Right Route",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/31 Car Import Requirements/31_02_algeria_car_import_requirements.md",
+      "sourceSha256": "9ec992292f4b56896f27dc4750101847280ef72e743df48c44654ef1b2c15e4a",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "31 Car Import Requirements/31_03_china_vehicle_export_documents.md",
+      "topic": "31 Car Import Requirements",
+      "title": "China Vehicle Export Documents: A Buyer's Checklist",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/31 Car Import Requirements/31_03_china_vehicle_export_documents.md",
+      "sourceSha256": "a98a9ce3df8cb17b255d80f46ccb6bfae3c9146be9236533e5c9e8f5608b203a",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+      "topic": "32 Chinese EV Charging Compatibility",
+      "title": "Chinese EV Charging Compatibility: Ports, Cables and Adapters",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+      "sourceSha256": "4327b404b3bbaaf34f32bc3455594883afe4fb2741c8d84508cc3859905d4f1a",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedSourceSha256": "4327b404b3bbaaf34f32bc3455594883afe4fb2741c8d84508cc3859905d4f1a",
+      "publishedOn": "2026-12-07",
+      "href": "/export-services/buying-guide/chinese-ev-charging-standards/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/chinese-ev-charging-standards/",
+        "https://keeyakauto.com/es/export-services/buying-guide/chinese-ev-charging-standards/"
+      ],
+      "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0"
+    },
+    {
+      "sourceId": "32 Chinese EV Charging Compatibility/32_02_charging_readiness_and_acceptance.md",
+      "topic": "32 Chinese EV Charging Compatibility",
+      "title": "Chinese EV Charging Readiness: Tests, Sites and Setup Costs",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/32 Chinese EV Charging Compatibility/32_02_charging_readiness_and_acceptance.md",
+      "sourceSha256": "7075326c609e26f63ae60fa76efa58a2bac46ede708fcefce4e78b33c53fea14",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "33 Imported Car After-Sales Support/33_01_imported_car_warranty_responsibilities.md",
+      "topic": "33 Imported Car After-Sales Support",
+      "title": "Imported Car Warranty and After-Sales Support: Who Is Responsible?",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/33 Imported Car After-Sales Support/33_01_imported_car_warranty_responsibilities.md",
+      "sourceSha256": "d02195cd1b97fce3296b1c41b5c4fc1d0f9a03e227d05fc9dcbcc4d0bddb01be",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "unassessed"
+    },
+    {
+      "sourceId": "33 Imported Car After-Sales Support/33_02_diagnostics_parts_software_support.md",
+      "topic": "33 Imported Car After-Sales Support",
+      "title": "Chinese Car Diagnostics, Parts and Software Support Abroad",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/33 Imported Car After-Sales Support/33_02_diagnostics_parts_software_support.md",
+      "sourceSha256": "7a2d1bc6af4019df24124bbaf9b9761056d216cc03bde0ca3c9702933f4e2c91",
+      "bodyStartMarker": "ARTICLE_BODY_START",
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-05",
+      "href": "/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+        "https://keeyakauto.com/es/export-services/buying-guide/chinese-car-diagnostics-parts-software/"
+      ],
+      "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+      "publishedSourceSha256": "7a2d1bc6af4019df24124bbaf9b9761056d216cc03bde0ca3c9702933f4e2c91"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "01 New Cars from China/00_research_and_editorial_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "01 New Cars from China/04_verification_report_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "01 New Cars from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "02 Used Cars from China/00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "02 Used Cars from China/04_audit_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "02 Used Cars from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "03 Wholesale Car Procurement/03_00_plan_and_validation_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "03 Wholesale Car Procurement/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "04 Car Sourcing Services/04_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "04 Car Sourcing Services/04_04_validation_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "04 Car Sourcing Services/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "05 Electric Cars from China/05_00_content_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "05 Electric Cars from China/05_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "05 Electric Cars from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "06 Plug-in Hybrid Cars from China/06_00_planning_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "06 Plug-in Hybrid Cars from China/06_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "06 Plug-in Hybrid Cars from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "07 Hybrid Cars from China/07_00_Plan_ZH.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "07 Hybrid Cars from China/07_04_Verification_ZH.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "07 Hybrid Cars from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "08 Range-Extended Electric Vehicles/08_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "08 Range-Extended Electric Vehicles/08_04_audit_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "08 Range-Extended Electric Vehicles/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "09 Sedans from China/09_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "09 Sedans from China/09_04_validation_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "09 Sedans from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "10 SUVs from China/10_00_editorial_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "10 SUVs from China/10_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "10 SUVs from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "11 Seven-Seater SUVs from China/11_00_content_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "11 Seven-Seater SUVs from China/11_04_validation_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "11 Seven-Seater SUVs from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "12 Pickup Trucks from China/12_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "12 Pickup Trucks from China/12_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "12 Pickup Trucks from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "13 Passenger Vans from China/13_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "13 Passenger Vans from China/13_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "13 Passenger Vans from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "14 Cargo Vans from China/14_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "14 Cargo Vans from China/14_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "14 Cargo Vans from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "15 Mini Trucks from China/15_00_content_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "15 Mini Trucks from China/15_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "15 Mini Trucks from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "16 Electric Hatchbacks from China/16_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "16 Electric Hatchbacks from China/16_03_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "16 Electric Hatchbacks from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "17 MPVs from China/17_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "17 MPVs from China/17_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "17 MPVs from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "18 BYD Cars/18_00_中文规划.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "18 BYD Cars/18_04_中文核验.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "18 BYD Cars/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "19 Toyota Cars from China/19_00_planning_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "19 Toyota Cars from China/19_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "19 Toyota Cars from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "20 Volkswagen Cars from China/20_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "20 Volkswagen Cars from China/20_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "20 Volkswagen Cars from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "21 Geely Cars/21_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "21 Geely Cars/21_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "21 Geely Cars/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "22 Changan Cars/22_00_editorial_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "22 Changan Cars/22_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "22 Changan Cars/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "23 Chery Cars/23_00_planning_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "23 Chery Cars/23_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "23 Chery Cars/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "24 Jetour SUVs/24_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "24 Jetour SUVs/24_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "24 Jetour SUVs/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "25 GWM Pickups/25_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "25 GWM Pickups/25_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "25 GWM Pickups/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "26 Wuling Cars/26_00_planning_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "26 Wuling Cars/26_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "26 Wuling Cars/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "27 MG Cars/27_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "27 MG Cars/27_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "27 MG Cars/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "28 Pre-Purchase Car Inspection/28_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "28 Pre-Purchase Car Inspection/28_02_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "28 Pre-Purchase Car Inspection/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "29 Car Shipping from China/29_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "29 Car Shipping from China/29_04_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "29 Car Shipping from China/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "30 Car Import Costs/30_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "30 Car Import Costs/30_02_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "30 Car Import Costs/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "31 Car Import Requirements/31_00_content_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "31 Car Import Requirements/31_04_validation_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "31 Car Import Requirements/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "32 Chinese EV Charging Compatibility/32_00_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "32 Chinese EV Charging Compatibility/32_03_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "32 Chinese EV Charging Compatibility/文章提示词.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "33 Imported Car After-Sales Support/33_00_editorial_plan_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "33 Imported Car After-Sales Support/33_03_verification_zh.md",
+      "reason": "editorial_reference"
+    },
+    {
+      "source": "33 Imported Car After-Sales Support/文章提示词.md",
+      "reason": "editorial_reference"
+    }
+  ],
+  "lastPublicationReconciledAt": "2026-12-10T02:27:12.913258+00:00"
+}

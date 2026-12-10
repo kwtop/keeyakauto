@@ -1,5 +1,5 @@
 import {useRef,useState} from 'react';
-export type StudyPhoto={src:string;srcSet?:string;alt:string;original?:string;note?:string};
+export type StudyPhoto={src:string;srcSet?:string;alt:string;original?:string};
 export function Gallery({photos,white=false}:{photos:StudyPhoto[];white?:boolean}){
  const [index,setIndex]=useState(0),dialog=useRef<HTMLDialogElement>(null),photo=photos[index];
  const move=(n:number)=>setIndex(i=>(i+n+photos.length)%photos.length);

@@ -1,0 +1,28 @@
+{
+  "verifiedAt": "2026-12-09T02:38:01.327481+00:00",
+  "date": "2026-12-09",
+  "articleCount": 4,
+  "distinctSourceTopics": 4,
+  "newCanonicalPages": 8,
+  "publishedLocales": [
+    "en",
+    "es-419"
+  ],
+  "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+  "productionConfigUnchanged": true,
+  "sitemapCanonicalUrls": 610,
+  "englishPages": 305,
+  "spanishPages": 305,
+  "removedCanonicalUrls": 0,
+  "sitemapGscStatus": "Success",
+  "sitemapGscDiscoveredPages": 610,
+  "newBatchIndexingRequestReceipts": 8,
+  "priorBatchReceiptsCompletedToday": 2,
+  "dailyDistinctRequestReceipts": 10,
+  "pendingGsc": 0,
+  "googleQuotaErrorObserved": false,
+  "sourcesUnchanged": true,
+  "automationStatus": "ACTIVE",
+  "scheduledBeijingTime": "10:00",
+  "ownedPreviewServer": "stopped"
+}

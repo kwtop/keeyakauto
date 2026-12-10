@@ -1,0 +1,1240 @@
+{
+  "volkswagen/lavida": {
+    "replaceExisting": true,
+    "photoOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/volkswagen/lavida/volkswagen-lavida-xr-gallery-front-left.webp",
+        "alt": "Volkswagen Lavida, front three-quarter view facing left",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g34/M02/46/C5/autohomecar__ChxpWGmBVeyAe6EWACg1drciYkA416.jpg",
+        "sha256": "2a4885cf3b72cc6d97f68954965acecb8d401312b40f9b1edfcd41525e55878b"
+      },
+      {
+        "src": "/images/catalog/volkswagen/lavida/volkswagen-lavida-xr-gallery-front.webp",
+        "alt": "Volkswagen Lavida, straight-on front view",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g34/M03/46/C5/autohomecar__ChxpWGmBVeyAALR-ACsZcn0xz9g896.jpg",
+        "sha256": "1ce4d6106e86e984727dbb0d40c873d84e50ec9dd55aab74b2d269adfd0e5234"
+      },
+      {
+        "src": "/images/catalog/volkswagen/lavida/volkswagen-lavida-xr-gallery-front-opposite.webp",
+        "alt": "Volkswagen Lavida, front three-quarter view facing right",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g33/M07/4A/BE/autohomecar__ChxpVmmBVeyAFKdmACiXDOniW78123.jpg",
+        "sha256": "25e1417e8138f30de5c678af42b8fb638429c9fd908bee9eb891a11b819da542"
+      },
+      {
+        "src": "/images/catalog/volkswagen/lavida/volkswagen-lavida-xr-gallery-side-left.webp",
+        "alt": "Volkswagen Lavida, left-facing side view",
+        "reference": "https://car3.autoimg.cn/cardfs/product/g33/M06/4A/BE/autohomecar__ChxpVmmBVeyATCdQACyWGccXZqo776.jpg",
+        "sha256": "a4f91defee65f620831022a095d7b80a33b9f692c9dcc3fa3dd4622ce8e02c1c"
+      },
+      {
+        "src": "/images/catalog/volkswagen/lavida/volkswagen-lavida-xr-gallery-rear-quarter.webp",
+        "alt": "Volkswagen Lavida, rear three-quarter view",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g33/M02/4A/BC/autohomecar__ChxpVWmBVeyAAc97ADFuASjLEQY166.jpg",
+        "sha256": "31b98e42bd852de9671fd82119236f53840e57adf90930bf28c9103aac7553d3"
+      },
+      {
+        "src": "/images/catalog/volkswagen/lavida/volkswagen-lavida-xr-gallery-rear.webp",
+        "alt": "Volkswagen Lavida, straight-on rear view",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g33/M00/4A/CC/autohomecar__Chto52mBVeyAaNKxACumnJVNL7A688.jpg",
+        "sha256": "d6084852ef534995998bd793fbda9a7a61e6e3f92edc3fb5b2266d5b74d4b70e"
+      }
+    ]
+  },
+  "livan/x3-pro": {
+    "photoOrder": [
+      4,
+      1,
+      2,
+      3,
+      0,
+      5
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/livan/x3-pro/livan-x3-pro-gallery-rear.webp",
+        "alt": "Livan X3 PRO, straight-on rear view",
+        "reference": "参考资料/独立站新车图片素材/运动型乘用车SUV/睿蓝/X3 PRO/1400x1050_autohomecar__ChtlyGYY0OiADypBAA0neNa0j1I907.jpg",
+        "sha256": "038e81b9205070965f8b179dd781fd6727f13248843d8cdb02c996a0046db058"
+      }
+    ]
+  },
+  "wuling/rongguang-mini-truck": {
+    "photoVersionNote": "Images show the double-cab exterior",
+    "photoOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/wuling/rongguang-mini-truck/wuling-rongguang-mini-truck-gallery-front.webp",
+        "alt": "Wuling Rongguang Mini Truck, straight-on front view",
+        "original": "/images/catalog/wuling/rongguang-mini-truck/original/wuling-rongguang-mini-truck-front-three-quarter.jpg",
+        "reference": "参考资料/乘用车图片/乘用车图片/Pickup/五菱/荣光小卡/图片/1400x1050_autohomecar__CjIFVWVSQXKATi6NACzFzXsp73w073.jpg",
+        "sha256": "e120d119e00bababab724d6aae42892dd17c42096559956006ad6eb538b57c32"
+      }
+    ]
+  },
+  "aion/i60": {
+    "photoVersionNote": "Images show the exterior with a roof-mounted sensor",
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/aion/i60/aion-i60-gallery-front.webp",
+        "alt": "AION i60, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/埃安/i60/1400x1050_autohomecar__ChxpWGqtS7yAQ_TnAC_udOgaQEw456.jpg",
+        "sha256": "3727a0b010f0a19bb98f35d6263f3aaa9108fa2b47eadb073d13fa4e16010857"
+      },
+      {
+        "src": "/images/catalog/aion/i60/aion-i60-gallery-front-opposite.webp",
+        "alt": "AION i60, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/埃安/i60/1400x1050_autohomecar__ChtpWGqtS7yAOcJJADJUoMFD05o602.jpg",
+        "sha256": "1144c4f22fb777e86c12dc1266fd406a2f7943c202728bbdb2341de3eec1cd94"
+      },
+      {
+        "src": "/images/catalog/aion/i60/aion-i60-gallery-side-opposite.webp",
+        "alt": "AION i60, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/埃安/i60/1400x1050_autohomecar__ChxpV2qtS7yAY9gTADI8BYcXEAk268.jpg",
+        "sha256": "05eefaf853dcc5524e5ac89b839df026ef7deab5d2e3d0c5b6d80f82e69ca7ac"
+      }
+    ]
+  },
+  "wuling/hongguang-mini-ev": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/wuling/hongguang-mini-ev/wuling-hongguang-mini-ev-gallery-front.webp",
+        "alt": "Wuling Hongguang MINI EV, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/五菱/宏光mini/1400x1050_autohomecar__ChtpWGmdf5qADyfiABxzSHKhT_M682.jpg",
+        "sha256": "f95891401f534328b4bc88ec5f69944aac33104d69c216338774a5c49c86dac2"
+      },
+      {
+        "src": "/images/catalog/wuling/hongguang-mini-ev/wuling-hongguang-mini-ev-gallery-front-opposite.webp",
+        "alt": "Wuling Hongguang MINI EV, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/五菱/宏光mini/1400x1050_autohomecar__ChtpWGmdf5uAXqAPAB5Y9aPD_Gg624.jpg",
+        "sha256": "8ad2ada1e597610d48102e9a4300858a36c18ffe5d704c00984e66ffb9e18acb"
+      },
+      {
+        "src": "/images/catalog/wuling/hongguang-mini-ev/wuling-hongguang-mini-ev-gallery-side-opposite.webp",
+        "alt": "Wuling Hongguang MINI EV, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/五菱/宏光mini/1400x1050_autohomecar__ChtpWGmdf5uAatXRAB2wBiz3LCc359.jpg",
+        "sha256": "f0156976e7a3699afe738e23e4180d5bb7fa02f92ce9a7db273577e503120334"
+      }
+    ]
+  },
+  "lifan/620": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/lifan/620/lifan-620-gallery-front.webp",
+        "alt": "Lifan 620, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/力帆/620/201303271446187024435.jpg",
+        "sha256": "724d7efba0d51144d73293e27d3370604ae818567f981055938dc5951c71f133"
+      },
+      {
+        "src": "/images/catalog/lifan/620/lifan-620-gallery-front-opposite.webp",
+        "alt": "Lifan 620, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/力帆/620/201303271446474554435.jpg",
+        "sha256": "7964dc1e90c5bf252f4b8699574a548f2b097e1e84c95e441c61415af91b8653"
+      },
+      {
+        "src": "/images/catalog/lifan/620/lifan-620-gallery-rear-quarter.webp",
+        "alt": "Lifan 620, rear three-quarter view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/力帆/620/201303271446024784435.jpg",
+        "sha256": "d8c8fcf0b41167d778ee23abe70ea9f79c217376bc488a875a14d33bbcbd35f4"
+      }
+    ]
+  },
+  "lifan/820ev": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/lifan/820ev/lifan-820ev-gallery-front.webp",
+        "alt": "Lifan 820EV, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/力帆/820/1400x1050_autohomecar__ChcCP1vFbNKAO9DmAArdI3zvgZw965.jpg",
+        "sha256": "570679dc07546fc1e4ee15bf907afd51367e7e60307c40021fb55d9dd90938c5"
+      },
+      {
+        "src": "/images/catalog/lifan/820ev/lifan-820ev-gallery-front-opposite.webp",
+        "alt": "Lifan 820EV, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/力帆/820/1400x1050_autohomecar__ChsEf1vFbNWANRV3AAnpCucYXzg307.jpg",
+        "sha256": "9cf075dff179f4a46884ee36ff96c4a07c9d106548636f3a05536d371f6d6a54"
+      },
+      {
+        "src": "/images/catalog/lifan/820ev/lifan-820ev-gallery-rear-quarter.webp",
+        "alt": "Lifan 820EV, rear three-quarter view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/力帆/820/1400x1050_autohomecar__ChsEnFvFbMyAXppbAA6kKrkCiMA750.jpg",
+        "sha256": "7b46419f47b48348e9782fd992587d4a8e563ce2d20f5b0d808862297aa9c443"
+      }
+    ]
+  },
+  "lifan/x60": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/lifan/x60/lifan-x60-gallery-front.webp",
+        "alt": "Lifan X60, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/力帆/x60/1400x1050_autohomecar__wKjByVZuvS6ACG_lAAaOjWKRh8Y378.jpg",
+        "sha256": "dcd472ebcae055fb82219a72a52c7fdafd884eaf7b1350f37e217ba6f1dc3bfe"
+      },
+      {
+        "src": "/images/catalog/lifan/x60/lifan-x60-gallery-front-opposite.webp",
+        "alt": "Lifan X60, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/力帆/x60/1400x1050_autohomecar__wKjBzlZuvS2ANwdeAAe4k_2I2ic161.jpg",
+        "sha256": "17ccce2a261d17ab2dfd6c6d43225606c0fa5b166b0922b07be95167e2fe8bf1"
+      },
+      {
+        "src": "/images/catalog/lifan/x60/lifan-x60-gallery-rear-quarter.webp",
+        "alt": "Lifan X60, rear three-quarter view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/力帆/x60/1400x1050_autohomecar__wKgH5FZuvSaAUFLbAAfESeXdG38826.jpg",
+        "sha256": "66ce73da5a7b6ec5bfbc3f1a351480886496e0e1d8fcea709bf98f01f72ae45e"
+      }
+    ]
+  },
+  "haval/h6l": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/haval/h6l/haval-h6l-gallery-front.webp",
+        "alt": "Haval H6L, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/哈弗/H6L/1400x1050_autohomecar__ChxpVmjvi2GAGbBzAB538Sveb0o311.jpg",
+        "sha256": "57f3af8b44d30849c1803476e6ee0469f65d860bd4e24d055f94ff6d90403319"
+      },
+      {
+        "src": "/images/catalog/haval/h6l/haval-h6l-gallery-front-opposite.webp",
+        "alt": "Haval H6L, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/哈弗/H6L/1400x1050_autohomecar__ChxpVmjvi2GAQ-pVACFc_WoCIME852.jpg",
+        "sha256": "9b3693da70d60d63ef60642136b8ca083272a823e4fcc0eaa63fc69bb875a600"
+      },
+      {
+        "src": "/images/catalog/haval/h6l/haval-h6l-gallery-side-opposite.webp",
+        "alt": "Haval H6L, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/哈弗/H6L/1400x1050_autohomecar__ChxpVWjvi2OAafC3ACKLGhVfZF0557.jpg",
+        "sha256": "82e5724712e9bea1d4e9f1185ec814f9ec2c9ec9f0a58273b63655cd04be94ef"
+      }
+    ]
+  },
+  "haval/jolion": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/haval/jolion/haval-jolion-gallery-front.webp",
+        "alt": "Haval Jolion, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/哈弗/初恋/1400x1050_autohomecar__ChsE4V_sRR-AVjhmACsxVR83X5E657.jpg",
+        "sha256": "9b0190da12cf5c80dae73a0d7e96421a91c3399c7f074e1ea776bd5cb0a9e609"
+      },
+      {
+        "src": "/images/catalog/haval/jolion/haval-jolion-gallery-front-opposite.webp",
+        "alt": "Haval Jolion, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/哈弗/初恋/1400x1050_autohomecar__ChsE9F_sRR6ABDhwACk3nQEcXss453.jpg",
+        "sha256": "e9c3288ab22385d843491dd49adc32a008c826ff55885bd2f9f6aa66ef44310b"
+      },
+      {
+        "src": "/images/catalog/haval/jolion/haval-jolion-gallery-rear-quarter.webp",
+        "alt": "Haval Jolion, rear three-quarter view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/哈弗/初恋/1400x1050_autohomecar__ChsE4V_sRRyACmolACZQ8QrCZe8608.jpg",
+        "sha256": "6a26fea79abdc49fdd80e8671839da9f1567e85bf96a043cc325f9725b5d4f66"
+      }
+    ]
+  },
+  "haval/big-dog-plus": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/haval/big-dog-plus/haval-big-dog-plus-gallery-front.webp",
+        "alt": "Haval Big Dog Plus, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/哈弗/大狗PLUS/1400x1050_autohomecar__ChxpV2i-UJmAf1OxAB89KIlXKiY986.jpg",
+        "sha256": "9fb75ac53028bd6895ee7125d75029eb45c3a83772e50d4119a3895a6eb13196"
+      },
+      {
+        "src": "/images/catalog/haval/big-dog-plus/haval-big-dog-plus-gallery-front-opposite.webp",
+        "alt": "Haval Big Dog Plus, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/哈弗/大狗PLUS/1400x1050_autohomecar__ChxpWGi-UJmADe9OACDvzC9cC6w165.jpg",
+        "sha256": "3c1075543774ea5efb10ac0105f96d31c54e295d2b4c97b6d038b4375adebbf2"
+      },
+      {
+        "src": "/images/catalog/haval/big-dog-plus/haval-big-dog-plus-gallery-side-opposite.webp",
+        "alt": "Haval Big Dog Plus, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/哈弗/大狗PLUS/1400x1050_autohomecar__ChxpWGi-USyAEYxFACFN2CnBOnI457.jpg",
+        "sha256": "37bea58aad45dcd72a46a099ff01599ea96aefb4610aea6bfa8cd5f49e4585c1"
+      }
+    ]
+  },
+  "aion/rt": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/aion/rt/aion-rt-gallery-front.webp",
+        "alt": "AION RT, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/埃安/RT/1400x1050_autohomecar__Chto52py_eKAdq2mABpPZKvdTDI927.jpg",
+        "sha256": "0c2246b03d76e8f456cbd968dbb0025a34e4eeba0465ff1885a56d8596fa8bb0"
+      },
+      {
+        "src": "/images/catalog/aion/rt/aion-rt-gallery-front-opposite.webp",
+        "alt": "AION RT, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/埃安/RT/1400x1050_autohomecar__Chto52py_eKASABjABodw32F5mw301.jpg",
+        "sha256": "adafcbb215dedde37c121766b6869db2e2bd6cfa8915a86dc785d137f95054c1"
+      },
+      {
+        "src": "/images/catalog/aion/rt/aion-rt-gallery-side-opposite.webp",
+        "alt": "AION RT, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/埃安/RT/1400x1050_autohomecar__ChxpVWpy_eKAcd3dAB9oLOOofZw483.jpg",
+        "sha256": "86991eea6ac80b3a6c64fb91c8a201004fdfd4da389bc91f86971925c49c1cb3"
+      }
+    ]
+  },
+  "chery/tiggo-5x": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/chery/tiggo-5x/chery-tiggo-5x-gallery-front.webp",
+        "alt": "Chery Tiggo 5x, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/奇瑞/瑞虎5x/1400x1050_autohomecar__Chtk2WdWjlaAUQSRADOqWKCyVUM556.jpg",
+        "sha256": "d22346c1afaa4b75bd76bc3ee076464850bfab2cf05073302a26aaaa61f3575f"
+      },
+      {
+        "src": "/images/catalog/chery/tiggo-5x/chery-tiggo-5x-gallery-front-opposite.webp",
+        "alt": "Chery Tiggo 5x, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/奇瑞/瑞虎5x/1400x1050_autohomecar__Chtk2WdWjlWAG6XGADNoBW6_hXA056.jpg",
+        "sha256": "4e6629a953dc1b09ec9706d16658ba0aa374a8205335b39ec3731e5457933653"
+      },
+      {
+        "src": "/images/catalog/chery/tiggo-5x/chery-tiggo-5x-gallery-side-opposite.webp",
+        "alt": "Chery Tiggo 5x, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/奇瑞/瑞虎5x/1400x1050_autohomecar__ChxkPWdWjk-ASBsFAC7e3tEWrc0808.jpg",
+        "sha256": "ed8d097623d0e1175c08fc7487638bee200aba6d0217d584f53c04aa96356aa7"
+      }
+    ]
+  },
+  "chery/tiggo-7": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/chery/tiggo-7/chery-tiggo-7-gallery-front.webp",
+        "alt": "Chery Tiggo 7, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/奇瑞/瑞虎7/1400x1050_autohomecar__ChxpVWnaLsKAeZBzAAtr2oZfd_4428.jpg",
+        "sha256": "14c3b390f455656882d25c256687b65b9aad91a554fb759327b6c834aa719452"
+      },
+      {
+        "src": "/images/catalog/chery/tiggo-7/chery-tiggo-7-gallery-front-opposite.webp",
+        "alt": "Chery Tiggo 7, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/奇瑞/瑞虎7/1400x1050_autohomecar__ChxpV2naLsKAGmL5AAxtS0MRIYI340.jpg",
+        "sha256": "4508be3be0cb4602009c71fec903a2c721d551c65c66d201996f6f1a1cc4b2d6"
+      },
+      {
+        "src": "/images/catalog/chery/tiggo-7/chery-tiggo-7-gallery-side-opposite.webp",
+        "alt": "Chery Tiggo 7, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/奇瑞/瑞虎7/1400x1050_autohomecar__ChxpVWnaLsKACrPfAAxWVLhUkx0235.jpg",
+        "sha256": "e7eed848ff575085784c11d123c2c7a449e4d3ad65d5d3043f131343e2776a64"
+      }
+    ]
+  },
+  "xiaomi/su7": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/xiaomi/su7/xiaomi-su7-gallery-front.webp",
+        "alt": "Xiaomi SU7, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/小米/SU7/1400x1050_autohomecar__ChxpWGrz0GeAZ7LbAC6X2rwbyNo244.jpg",
+        "sha256": "fb1eed1c2d4178f238ef752acf2d420342359ea2eca5ac4238e694d454be3862"
+      },
+      {
+        "src": "/images/catalog/xiaomi/su7/xiaomi-su7-gallery-front-opposite.webp",
+        "alt": "Xiaomi SU7, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/小米/SU7/1400x1050_autohomecar__ChxpWGrz0GiAYLnBACxZ_GT-pEg686.jpg",
+        "sha256": "0c6484146f28b2fba42148fa26f1dce010f577536884804a5d096355a8cbef50"
+      },
+      {
+        "src": "/images/catalog/xiaomi/su7/xiaomi-su7-gallery-side-opposite.webp",
+        "alt": "Xiaomi SU7, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/小米/SU7/1400x1050_autohomecar__ChtpWGrz0GqACeJ2ADLNxPkIcm8939.jpg",
+        "sha256": "ec686da43e83e4cc153926446c155715b089e6e1ae7b4092f20a991721efb199"
+      }
+    ]
+  },
+  "xiaomi/su7-ultra": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/xiaomi/su7-ultra/xiaomi-su7-ultra-gallery-front.webp",
+        "alt": "Xiaomi SU7 Ultra, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/小米/SU7 Ultra/1400x1050_autohomecar__ChtlyGfAaC6AL-DLABZoNQtgzyQ274.jpg",
+        "sha256": "5698318f7500cbd5fa1769fa8c800c4fbd071cef9323bc916255fa52ed5a52eb"
+      },
+      {
+        "src": "/images/catalog/xiaomi/su7-ultra/xiaomi-su7-ultra-gallery-front-opposite.webp",
+        "alt": "Xiaomi SU7 Ultra, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/小米/SU7 Ultra/1400x1050_autohomecar__ChtlyGfAaC6AQ7ZwABiSRUHCbpc559.jpg",
+        "sha256": "05cd90a0d3e1fa555ff7f83787885feb0f1acbfca9609135d130d885273c4409"
+      },
+      {
+        "src": "/images/catalog/xiaomi/su7-ultra/xiaomi-su7-ultra-gallery-side-opposite.webp",
+        "alt": "Xiaomi SU7 Ultra, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/小米/SU7 Ultra/1400x1050_autohomecar__ChxoHWfAaC2AdqfBABtUjs6l6rU650.jpg",
+        "sha256": "5c49261a64f89ea555086d47d433a4cfde555a564d63f6d9e843f92f72dc505d"
+      }
+    ]
+  },
+  "xiaomi/skynomad-n70": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/xiaomi/skynomad-n70/xiaomi-skynomad-n70-gallery-front.webp",
+        "alt": "Xiaomi SkyNomad N70, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/小米/澎程N70/1400x1050_autohomecar__ChxpWGqeylWAEmcQAC-txAFdvRI156.jpg",
+        "sha256": "9dc7f7849cabc25393e112badbcba128ca5a76891eb5a78efbfa0b7b1a2ba327"
+      },
+      {
+        "src": "/images/catalog/xiaomi/skynomad-n70/xiaomi-skynomad-n70-gallery-front-opposite.webp",
+        "alt": "Xiaomi SkyNomad N70, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/小米/澎程N70/1400x1050_autohomecar__ChtpWGqeylWAMYpTAC_VjmYAIuQ402.jpg",
+        "sha256": "c2fb4a815f2ca471f5f700124fee71fa398c43ca46d69fc97e59abb1958fe57a"
+      },
+      {
+        "src": "/images/catalog/xiaomi/skynomad-n70/xiaomi-skynomad-n70-gallery-side-opposite.webp",
+        "alt": "Xiaomi SkyNomad N70, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/小米/澎程N70/1400x1050_autohomecar__ChtpWGqeylaAPz6PADGnqcjBFzU571.jpg",
+        "sha256": "52d87aad58e6c4d9c4a29d80d5e97f62f704ff6ede91eafe781779ad849db5b7"
+      }
+    ]
+  },
+  "gac-trumpchi/gs4": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/gac-trumpchi/gs4/gac-trumpchi-gs4-gallery-front.webp",
+        "alt": "GAC Trumpchi GS4, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/广汽传祺/GS4/1400x1050_autohomecar__ChxpV2pHGQyAQK4aAHho6vIwIPk220.jpg",
+        "sha256": "fec980e3e19c975c0ff8841db33617dc6ba3388d47d329a30430ddff9657a6b1"
+      },
+      {
+        "src": "/images/catalog/gac-trumpchi/gs4/gac-trumpchi-gs4-gallery-front-opposite.webp",
+        "alt": "GAC Trumpchi GS4, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/广汽传祺/GS4/1400x1050_autohomecar__ChxpV2pHGQqAL9UZAGcaHa6b0uQ880.jpg",
+        "sha256": "d46c055caa47382a696f113cc2eab0f8a9df2b0d54111c5d8443e949ab15ff92"
+      },
+      {
+        "src": "/images/catalog/gac-trumpchi/gs4/gac-trumpchi-gs4-gallery-side-opposite.webp",
+        "alt": "GAC Trumpchi GS4, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/广汽传祺/GS4/1400x1050_autohomecar__ChtpWGpHGQ2AaoOIAG4nq8BJZJU916.jpg",
+        "sha256": "a55e3d090859cc98be7dd762428b3343145e1adb91c9a3a26e0407227ffdf224"
+      }
+    ]
+  },
+  "gac-trumpchi/gs8": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/gac-trumpchi/gs8/gac-trumpchi-gs8-gallery-front.webp",
+        "alt": "GAC Trumpchi GS8, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/广汽传祺/GS8/1400x1050_autohomecar__ChxkPmbhVUuAENQ6AEnmIK9Mq9Q212.jpg",
+        "sha256": "aad5512c1e4c9c206b2e1d1df71199be278bb9d8a7d539215b56d567aea227d5"
+      },
+      {
+        "src": "/images/catalog/gac-trumpchi/gs8/gac-trumpchi-gs8-gallery-front-opposite.webp",
+        "alt": "GAC Trumpchi GS8, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/广汽传祺/GS8/1400x1050_autohomecar__ChxkPWbhVUCAATSHAE-jCkQA8E4899.jpg",
+        "sha256": "b4b5121c4175906648dfcfaaca78b024ea7d47b2b5168059ecf93d4f075e19f6"
+      },
+      {
+        "src": "/images/catalog/gac-trumpchi/gs8/gac-trumpchi-gs8-gallery-side-opposite.webp",
+        "alt": "GAC Trumpchi GS8, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/广汽传祺/GS8/1400x1050_autohomecar__ChxkPWbhVRCALR09AEv5KDHPIH0991.jpg",
+        "sha256": "4e67524ecea69252dfb8ab8aa9553dcc8df79e4da1deafdc676370a33261e241"
+      }
+    ]
+  },
+  "honda/cr-v": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/honda/cr-v/honda-cr-v-gallery-front.webp",
+        "alt": "Honda CR-V, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/本田/CR-V/1400x1050_autohomecar__ChxpVWrpqUGAFgY9ACSCPbybqZ0628.jpg",
+        "sha256": "b00f6ae8a2f7648a9a3eb719ffa03129fbb0463c4267131f30a445c996ffb710"
+      },
+      {
+        "src": "/images/catalog/honda/cr-v/honda-cr-v-gallery-front-opposite.webp",
+        "alt": "Honda CR-V, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/本田/CR-V/1400x1050_autohomecar__Chto52rpqUCATilbACT6mezleYo986.jpg",
+        "sha256": "78d80abbb626f5c7d42a14519765c392f19bdb94f1e9956f0ec31c4623f3bb5c"
+      },
+      {
+        "src": "/images/catalog/honda/cr-v/honda-cr-v-gallery-side-opposite.webp",
+        "alt": "Honda CR-V, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/本田/CR-V/1400x1050_autohomecar__Chto52rpqT-ARhS-ACaasaeQvxc158.jpg",
+        "sha256": "51260336ffc108499903351400e795e1410c38b5030a2d209a5f8a313404386f"
+      }
+    ]
+  },
+  "honda/civic": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/honda/civic/honda-civic-gallery-front.webp",
+        "alt": "Honda Civic, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/本田/思域/1400x1050_autohomecar__ChxpVmnmNUeAS2KtADAcr_JdlIg824.jpg",
+        "sha256": "5b6cd247f6f1dd4fa73b22f62a9d23a21b485c60c284fbf736475b5b232809d8"
+      },
+      {
+        "src": "/images/catalog/honda/civic/honda-civic-gallery-front-opposite.webp",
+        "alt": "Honda Civic, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/本田/思域/1400x1050_autohomecar__ChxpVWnmNUeAfSB4ADVrCc_fV6E780.jpg",
+        "sha256": "144dd191c543dff8c852c0fba1c4c11dd2ca8a6f5a4f82bdd627cfbdb9561903"
+      },
+      {
+        "src": "/images/catalog/honda/civic/honda-civic-gallery-side-opposite.webp",
+        "alt": "Honda Civic, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/本田/思域/1400x1050_autohomecar__Chto52nmNUaAcALFAC9d0sn1ank626.jpg",
+        "sha256": "92c45252ed72be6387951ddf37a1eb713c3a33f03b19a027263bfdcf57f1e8d2"
+      }
+    ]
+  },
+  "honda/accord": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/honda/accord/honda-accord-gallery-front.webp",
+        "alt": "Honda Accord, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/本田/雅阁/1400x1050_autohomecar__ChxpVmrq4xiATyRWADqqZa86wUM159.jpg",
+        "sha256": "3237135fc365cbe2d19adc996db9a8f03b7abb9028fe64ada82ce016aeaeec3b"
+      },
+      {
+        "src": "/images/catalog/honda/accord/honda-accord-gallery-front-opposite.webp",
+        "alt": "Honda Accord, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/本田/雅阁/1400x1050_autohomecar__ChxpVmrq4xiAcO56AD0I317WuG8979.jpg",
+        "sha256": "c7feb0109ac3668cb1bceb2332e6e6088289348d6628d54e5a4d2cf693b7d90b"
+      },
+      {
+        "src": "/images/catalog/honda/accord/honda-accord-gallery-side-opposite.webp",
+        "alt": "Honda Accord, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/本田/雅阁/1400x1050_autohomecar__ChxpVWrq4xmAJzdAACH1A7FIyEk373.jpg",
+        "sha256": "009ba25825afba43d5c3cb67edd04fd995219c475db72148627866576c6cf01d"
+      }
+    ]
+  },
+  "hyundai/elantra": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/hyundai/elantra/hyundai-elantra-gallery-front.webp",
+        "alt": "Hyundai Elantra, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/现代/伊兰特/1400x1050_autohomecar__ChtpWGo7koGAVF0NAEzpq9Ueixo188.jpg",
+        "sha256": "ace4d13ca056c7a562b8317c34545481b84f98590cac262e829627700d66b713"
+      },
+      {
+        "src": "/images/catalog/hyundai/elantra/hyundai-elantra-gallery-front-opposite.webp",
+        "alt": "Hyundai Elantra, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/现代/伊兰特/1400x1050_autohomecar__ChxpVmo7kn-APy3WAE-CSvVRzFs996.jpg",
+        "sha256": "04daa45897ae65ff28d96c46d14f3551165171bf1df5ffba65b5764d467df6b0"
+      },
+      {
+        "src": "/images/catalog/hyundai/elantra/hyundai-elantra-gallery-side-opposite.webp",
+        "alt": "Hyundai Elantra, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/现代/伊兰特/1400x1050_autohomecar__ChxpWGo7koGADq0tAFHFXJatnUQ469.jpg",
+        "sha256": "4cf152557e0de39fca77560bc00901dcc9dbf9c3bdd7346e276c2e31a8b40dca"
+      }
+    ]
+  },
+  "hyundai/sonata": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/hyundai/sonata/hyundai-sonata-gallery-front.webp",
+        "alt": "Hyundai Sonata, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/现代/索纳塔/1400x1050_autohomecar__Chto52ot_TqAT4n8ACZ18DsJ26s749.jpg",
+        "sha256": "98e386809727f5b3288672f1380e595497c59f369480e72d9b84e34241ea9eda"
+      },
+      {
+        "src": "/images/catalog/hyundai/sonata/hyundai-sonata-gallery-front-opposite.webp",
+        "alt": "Hyundai Sonata, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/现代/索纳塔/1400x1050_autohomecar__ChtpWGot_TmAcq0eACV_IK2KgVQ736.jpg",
+        "sha256": "ca5a721734768158a1e52e1793ac9f424598f1e0eba77c9f43d676d365b142a1"
+      },
+      {
+        "src": "/images/catalog/hyundai/sonata/hyundai-sonata-gallery-side-opposite.webp",
+        "alt": "Hyundai Sonata, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/现代/索纳塔/1400x1050_autohomecar__ChxpWGot_TqATokGACmEYzW8RVw990.jpg",
+        "sha256": "cb7a159f0f29c92db603df9e8dce57e00ae28b2566e3730f47e26984a9e326c0"
+      }
+    ]
+  },
+  "hyundai/tucson-l": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/hyundai/tucson-l/hyundai-tucson-l-gallery-front.webp",
+        "alt": "Hyundai Tucson L, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/现代/途胜/1400x1050_autohomecar__ChxknGh5yf-ABwXaACpRTTV-TME235.jpg",
+        "sha256": "c42b31fc847f2cc04a3076a7bbb1a2ab2e35581786197160819272ac142f2e65"
+      },
+      {
+        "src": "/images/catalog/hyundai/tucson-l/hyundai-tucson-l-gallery-front-opposite.webp",
+        "alt": "Hyundai Tucson L, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/现代/途胜/1400x1050_autohomecar__Chtk2Gh5yfuAFQYPACt55_sDQ78817.jpg",
+        "sha256": "95c1bad9578fb90a11e236c5ded62f5489c448606f2ffc542c7ed4e22f50fb1b"
+      },
+      {
+        "src": "/images/catalog/hyundai/tucson-l/hyundai-tucson-l-gallery-side-opposite.webp",
+        "alt": "Hyundai Tucson L, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/现代/途胜/1400x1050_autohomecar__Chxkjmh5yhqAbl3QACdNnruItpc180.jpg",
+        "sha256": "a3b4eaa9ab6891e282b0cb855914a7a000a6b843c1bc0dd63329534de018a443"
+      }
+    ]
+  },
+  "li-auto/l6": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/li-auto/l6/li-auto-l6-gallery-front.webp",
+        "alt": "Li Auto L6, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/理想/L6/1400x1050_autohomecar__Chto52pYP9SABzZkAFNNrmD7s4A702.jpg",
+        "sha256": "3c6afdc798778b97d86fb2acc598f093a63da799ca7c1358746ef600f91f4ecb"
+      },
+      {
+        "src": "/images/catalog/li-auto/l6/li-auto-l6-gallery-front-opposite.webp",
+        "alt": "Li Auto L6, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/理想/L6/1400x1050_autohomecar__ChxpVmpYP9SAW2GUAFcsI2qjAzU114.jpg",
+        "sha256": "723197723fb5fb82de8afcbd9f6ab204c2cfdf4181636a7959652ebaf2a45bb5"
+      },
+      {
+        "src": "/images/catalog/li-auto/l6/li-auto-l6-gallery-side-opposite.webp",
+        "alt": "Li Auto L6, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/理想/L6/1400x1050_autohomecar__ChxpVmpYP9WACcN3AFXr8sm1m_c339.jpg",
+        "sha256": "66d92806a6caaf9546698e972b3ca2d0847b73ad56cf6f5fb43ce6b4fcf65bf0"
+      }
+    ]
+  },
+  "li-auto/l8": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/li-auto/l8/li-auto-l8-gallery-front.webp",
+        "alt": "Li Auto L8, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/理想/L8/1400x1050_autohomecar__ChxpVWrh3pWACkkZADbF2KETLSo421.jpg",
+        "sha256": "8699f3d7ffb5000384f9e0c6c4fb097637aa60278ac0ff112b3d53f9aa3a1af7"
+      },
+      {
+        "src": "/images/catalog/li-auto/l8/li-auto-l8-gallery-front-opposite.webp",
+        "alt": "Li Auto L8, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/理想/L8/1400x1050_autohomecar__ChxpVmrh3o2ABcvRAEBZxjJoZXc239.jpg",
+        "sha256": "2f292a535bdbba1272aed23498a3d070b083dfc155fbd8e0c96ee84d7bdcfdff"
+      },
+      {
+        "src": "/images/catalog/li-auto/l8/li-auto-l8-gallery-side-opposite.webp",
+        "alt": "Li Auto L8, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/理想/L8/1400x1050_autohomecar__ChxpVWrh3o2AbWq6AEG8MNDdCvQ082.jpg",
+        "sha256": "8ff596a46b3812b6de0b02e4022582e4a6efcaec403578a0d570e0e255a17790"
+      }
+    ]
+  },
+  "li-auto/l9": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/li-auto/l9/li-auto-l9-gallery-front.webp",
+        "alt": "Li Auto L9, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/理想/L9/1400x1050_autohomecar__ChxpWGoG48uAHWStAEFO5J8sQ3Y982.jpg",
+        "sha256": "9c13a68857d59910e360ae3c086714f0019150e4ddc9fedb83b5b7e7abfd6470"
+      },
+      {
+        "src": "/images/catalog/li-auto/l9/li-auto-l9-gallery-front-opposite.webp",
+        "alt": "Li Auto L9, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/理想/L9/1400x1050_autohomecar__ChtpWGoG48qACM6uAESq5qU72HA920.jpg",
+        "sha256": "0120507f1b9258c1ddec9894744220f1d64994be7aad0abdca8c4882e81ff435"
+      },
+      {
+        "src": "/images/catalog/li-auto/l9/li-auto-l9-gallery-side-opposite.webp",
+        "alt": "Li Auto L9, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/理想/L9/1400x1050_autohomecar__Chto52oG48uAU2omAEluG3t8uW0013.jpg",
+        "sha256": "1dc2542e1c8a56ce9357ec31d4b15d6a0f2204dd962af518d1734f7ff9327e09"
+      }
+    ]
+  },
+  "roewe/d7": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/roewe/d7/roewe-d7-gallery-front.webp",
+        "alt": "Roewe D7, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/荣威/D7/1400x1050_autohomecar__ChxoHWfjTlOAITauABPBcMzVbWU318.jpg",
+        "sha256": "1fd420813826824ef33d5dc54fa2a1bdf263118a7b9225364d48c44d7c919c56"
+      },
+      {
+        "src": "/images/catalog/roewe/d7/roewe-d7-gallery-front-opposite.webp",
+        "alt": "Roewe D7, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/荣威/D7/1400x1050_autohomecar__Chtk2WfjTlGAIyZ9ABVp_-0Yep0259.jpg",
+        "sha256": "bc059b23213bf5d4535f9893b384cf69c76bf52069b92b91e05ead57262c148c"
+      },
+      {
+        "src": "/images/catalog/roewe/d7/roewe-d7-gallery-side-opposite.webp",
+        "alt": "Roewe D7, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/荣威/D7/1400x1050_autohomecar__Chtk2WfjTlGAAGL2ABPh6uo6ngA984.jpg",
+        "sha256": "cf7df61becf4871f71063d8dca756ff0c4cc64c962e96b179d5bfcb3bbe900f1"
+      }
+    ]
+  },
+  "roewe/i5": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/roewe/i5/roewe-i5-gallery-front.webp",
+        "alt": "Roewe i5, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/荣威/i5/1400x1050_autohomecar__ChxpVmitH9yANAQrABrEIn3KCIw960.jpg",
+        "sha256": "ebe9f7a246c5d1d0818a3db85b2694cef09a3c92054b57abd662367208d4998a"
+      },
+      {
+        "src": "/images/catalog/roewe/i5/roewe-i5-gallery-front-opposite.webp",
+        "alt": "Roewe i5, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/荣威/i5/1400x1050_autohomecar__ChxpV2itH9yAU-sVABelDjwsFnk859.jpg",
+        "sha256": "c20c5c7498285f9ef46635a9722138b61ba462b06bda09994ff15df3b1a97cbc"
+      },
+      {
+        "src": "/images/catalog/roewe/i5/roewe-i5-gallery-side-opposite.webp",
+        "alt": "Roewe i5, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/荣威/i5/1400x1050_autohomecar__ChxpVWitIByAYIm7ABT_JeDXvpg391.jpg",
+        "sha256": "73495aad55f18c78238b18de4bdd96424cefd921908d9938c0e20a483bcb4edf"
+      }
+    ]
+  },
+  "tank/300": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/tank/300/tank-300-gallery-front.webp",
+        "alt": "TANK 300, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/长城/坦克300/ScreenShot_2026-11-18_144624_892.png",
+        "sha256": "6f0bb2d80e58533320ea0b4bae8d3cea9a2d4e5f5a1f6ebb65b6c5c54a1b1f40"
+      },
+      {
+        "src": "/images/catalog/tank/300/tank-300-gallery-front-opposite.webp",
+        "alt": "TANK 300, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/长城/坦克300/1400x1050_autohomecar__ChxoHme_7iOABaXuABtUF7NRy1k646.jpg",
+        "sha256": "8248791cb9411353402a8955117ce7e9e42854176cf60515141226f88552fd5d"
+      },
+      {
+        "src": "/images/catalog/tank/300/tank-300-gallery-side-opposite.webp",
+        "alt": "TANK 300, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/长城/坦克300/1400x1050_autohomecar__ChxoHWe_7iSAP7S1ABm4gmmhIDs191.jpg",
+        "sha256": "42e45d3de86988d611a78f17c7058806cd1f198990372e6d45930eceea6fe9c3"
+      }
+    ]
+  },
+  "tank/400": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/tank/400/tank-400-gallery-front.webp",
+        "alt": "TANK 400, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/长城/坦克400/1400x1050_autohomecar__ChxpWGkxSriAOIrwACbM1X83Z0g618.jpg",
+        "sha256": "331dafe9091c7a5a063a4085d3e2bf6512e6ef5b8a7a6539472aa049e38ebf36"
+      },
+      {
+        "src": "/images/catalog/tank/400/tank-400-gallery-front-opposite.webp",
+        "alt": "TANK 400, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/长城/坦克400/1400x1050_autohomecar__ChxpVWkxSrmAABiJABkYESMIxxQ320.jpg",
+        "sha256": "e51c3275b5817ce0415016b10dc356bb38a38ba5fb95354e59f4771e3faa22d5"
+      },
+      {
+        "src": "/images/catalog/tank/400/tank-400-gallery-side-opposite.webp",
+        "alt": "TANK 400, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/长城/坦克400/1400x1050_autohomecar__ChxpVmkxSrqARKoaAEal0EEhBYQ503.jpg",
+        "sha256": "5fc75da18ec4b2fef3b72123d81c03c60d30a5a7fd4fa073dcfccf0e7269324b"
+      }
+    ]
+  },
+  "chevrolet/orlando": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/chevrolet/orlando/chevrolet-orlando-gallery-front.webp",
+        "alt": "Chevrolet Orlando, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/雪佛兰/沃兰多/ScreenShot_2026-11-23_094010_684.png",
+        "sha256": "4648d7f8b47e951f98ce9a5a625f6f6d80731f059fd9fd610fac823c3b55a7c6"
+      },
+      {
+        "src": "/images/catalog/chevrolet/orlando/chevrolet-orlando-gallery-front-opposite.webp",
+        "alt": "Chevrolet Orlando, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/雪佛兰/沃兰多/ScreenShot_2026-11-23_094022_037.png",
+        "sha256": "851924e9ce29faf013eb55288efa56912f8b89f9a0a60d897191c222a6de98bf"
+      },
+      {
+        "src": "/images/catalog/chevrolet/orlando/chevrolet-orlando-gallery-rear-quarter.webp",
+        "alt": "Chevrolet Orlando, rear three-quarter view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/雪佛兰/沃兰多/ScreenShot_2026-11-23_094149_707.png",
+        "sha256": "182fba2d2cfb61c030d149c1e66fa4bf896ab1da3a9557b1f6ede84f5ac6bb07"
+      }
+    ]
+  },
+  "chevrolet/aveo": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/chevrolet/aveo/chevrolet-aveo-gallery-front.webp",
+        "alt": "Chevrolet Aveo, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/雪佛兰/爱唯欧/201407281254442857410.jpg",
+        "sha256": "1bf112b5a2a94a774c51031ecc6c1087aeb71932db3f063c3b20cec52908e3e6"
+      },
+      {
+        "src": "/images/catalog/chevrolet/aveo/chevrolet-aveo-gallery-front-opposite.webp",
+        "alt": "Chevrolet Aveo, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/雪佛兰/爱唯欧/201407281254318057410.jpg",
+        "sha256": "2a257fe4fda6006e73836a148a6b0e5e1b09aab0fea8a9a78cabd0c015f3c81d"
+      },
+      {
+        "src": "/images/catalog/chevrolet/aveo/chevrolet-aveo-gallery-side-opposite.webp",
+        "alt": "Chevrolet Aveo, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/雪佛兰/爱唯欧/201407281254240207410.jpg",
+        "sha256": "110fb202958c96f1cc02a8ba36eddf65d02b56521f619434648447d13fe7268c"
+      }
+    ]
+  },
+  "chevrolet/menlo": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/chevrolet/menlo/chevrolet-menlo-gallery-front.webp",
+        "alt": "Chevrolet Menlo, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/雪佛兰/畅巡/ScreenShot_2026-11-23_095726_694.png",
+        "sha256": "4a89da7b0ecf785b4f1d930e4563c768b8ead88f3c700afb44703e5b63687a41"
+      },
+      {
+        "src": "/images/catalog/chevrolet/menlo/chevrolet-menlo-gallery-front-opposite.webp",
+        "alt": "Chevrolet Menlo, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/雪佛兰/畅巡/ScreenShot_2026-11-23_095718_981.png",
+        "sha256": "ee73bf765b0a55bef26dbced1e07b1e3f73aa146e73e628781e86c1c8d6776be"
+      },
+      {
+        "src": "/images/catalog/chevrolet/menlo/chevrolet-menlo-gallery-side-opposite.webp",
+        "alt": "Chevrolet Menlo, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/雪佛兰/畅巡/ScreenShot_2026-11-23_095648_702.png",
+        "sha256": "59ae24cb484a9c983aa467ab1e65eb81384c0d2b387251b4142e98748bbf69bf"
+      }
+    ]
+  },
+  "leapmotor/b10": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/leapmotor/b10/leapmotor-b10-gallery-front.webp",
+        "alt": "Leapmotor B10, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/零跑/B10/1400x1050_autohomecar__Chto52qBVOSAOkxfAIAxRpUsRDo544.jpg",
+        "sha256": "257120fecfc502ba8a05e7a124a1fa16e25b280b5b903737eba9e7becc11c043"
+      },
+      {
+        "src": "/images/catalog/leapmotor/b10/leapmotor-b10-gallery-front-opposite.webp",
+        "alt": "Leapmotor B10, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/零跑/B10/1400x1050_autohomecar__ChxpVmqBVOKAPF0_AD9gfQ-CvgE007.jpg",
+        "sha256": "869a59b9b5c4dced89a00a9181cb2d35502d6dfd124b0f90e6bfccc53c4de69e"
+      },
+      {
+        "src": "/images/catalog/leapmotor/b10/leapmotor-b10-gallery-side-opposite.webp",
+        "alt": "Leapmotor B10, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/零跑/B10/1400x1050_autohomecar__Chto52qBVOWAYBYMAHVthLcu97I237.jpg",
+        "sha256": "ccedc4f52f023409c3787110c1d3525cc14e70c1609b0eacf48250e272198311"
+      }
+    ]
+  },
+  "leapmotor/c16": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/leapmotor/c16/leapmotor-c16-gallery-front.webp",
+        "alt": "Leapmotor C16, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/零跑/C16/1400x1050_autohomecar__ChxpWGolsPmAfVzGADvrucNg2aY328.jpg",
+        "sha256": "6fe5285774183b3f5fa9e1d2fb14fd8736e8abbc06bcfc723da20b456ac07cf6"
+      },
+      {
+        "src": "/images/catalog/leapmotor/c16/leapmotor-c16-gallery-front-opposite.webp",
+        "alt": "Leapmotor C16, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/零跑/C16/1400x1050_autohomecar__ChtpWGolsP6AChlbACoBGXKCcZg249.jpg",
+        "sha256": "04dca388d482ae2d568f675619d949fb17c5f0c207b25497400200b5808b165b"
+      },
+      {
+        "src": "/images/catalog/leapmotor/c16/leapmotor-c16-gallery-side-opposite.webp",
+        "alt": "Leapmotor C16, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/零跑/C16/1400x1050_autohomecar__ChxpVmolsPaAdtM-AEfMdNbOV-M501.jpg",
+        "sha256": "f37c6bf3f4f05baaaa20adcd4eee1643de48a99de1112cef9a539eadb1fb8af5"
+      }
+    ]
+  },
+  "leapmotor/t03": {
+    "photoOrder": [
+      0,
+      3,
+      4,
+      1,
+      5,
+      2
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/leapmotor/t03/leapmotor-t03-gallery-front.webp",
+        "alt": "Leapmotor T03, straight-on front view",
+        "reference": "参考资料/新增车型1123/新车补充的图片/零跑/T03/1400x1050_autohomecar__ChxoHWfFryyAcDfrADCxaRWzFfQ107.jpg",
+        "sha256": "88d87c4996b0e2e09dd7b813b0c3002d074a7485be54615b11dda73ddb581770"
+      },
+      {
+        "src": "/images/catalog/leapmotor/t03/leapmotor-t03-gallery-front-opposite.webp",
+        "alt": "Leapmotor T03, front three-quarter view facing right",
+        "reference": "参考资料/新增车型1123/新车补充的图片/零跑/T03/1400x1050_autohomecar__ChtlyGfFryyAV6XzADSxnIjoe0I221.jpg",
+        "sha256": "952a2c4157c1cc166d4cf368a86403d31163a5aa1837573e3b10c1707aadfdcf"
+      },
+      {
+        "src": "/images/catalog/leapmotor/t03/leapmotor-t03-gallery-side-opposite.webp",
+        "alt": "Leapmotor T03, opposite side profile",
+        "reference": "参考资料/新增车型1123/新车补充的图片/零跑/T03/1400x1050_autohomecar__ChxoHWfFryuAVEFcADIZROUEFaQ679.jpg",
+        "sha256": "1bf672232bef2197fc1c289640438128600ff6284c30e959314e0e8c753b64c5"
+      }
+    ]
+  },
+  "roewe/jiayue-07": {
+    "replaceExisting": true,
+    "photoVersionNote": "Images show the Jiayue 07 220 LiDAR exterior",
+    "photoOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/roewe/jiayue-07/roewe-jiayue-07-gallery-front-left.webp",
+        "alt": "Roewe Jiayue 07, front three-quarter view facing left",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g33/M03/6E/2B/autohomecar__ChxpVmrjYDiAEit_AEiifdDvul8688.jpg",
+        "sha256": "ca79b261eff065cbd764b6656c0b713d56f1d300e5cb2fc0cd95b9588bb2533f"
+      },
+      {
+        "src": "/images/catalog/roewe/jiayue-07/roewe-jiayue-07-gallery-front.webp",
+        "alt": "Roewe Jiayue 07, straight-on front view",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g33/M08/6E/51/autohomecar__Chto52rjYDiABAqxAEci0Ye7Z-o442.jpg",
+        "sha256": "06a1a14f84de692575ea1b4e114bef35c8480fcb2f8c2b55a727d20b81df140c"
+      },
+      {
+        "src": "/images/catalog/roewe/jiayue-07/roewe-jiayue-07-gallery-front-opposite.webp",
+        "alt": "Roewe Jiayue 07, front three-quarter view facing right",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g33/M06/6E/51/autohomecar__Chto52rjYDiAMtZEAEouGP-oblc905.jpg",
+        "sha256": "71acbf21e4407d8a7d0cc98ed615033ca483f7cc166b700f77519549f8fedd13"
+      },
+      {
+        "src": "/images/catalog/roewe/jiayue-07/roewe-jiayue-07-gallery-side-left.webp",
+        "alt": "Roewe Jiayue 07, left-facing side view",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g33/M08/6D/A9/autohomecar__ChxpVWrjYDiAE8x4AEmFpJGJQJM294.jpg",
+        "sha256": "37fb76b9bc791bc4f73300e0c9388f17c558b9d873cdd7966a891967dc8ea035"
+      },
+      {
+        "src": "/images/catalog/roewe/jiayue-07/roewe-jiayue-07-gallery-rear-quarter.webp",
+        "alt": "Roewe Jiayue 07, rear three-quarter view",
+        "reference": "https://car3.autoimg.cn/cardfs/product/g33/M05/6D/A9/autohomecar__ChxpVWrjYDiABzD3AEtIx0O_uNY331.jpg",
+        "sha256": "c78cd1460c31db05454d4fb206b7c89c8a57b37be8f1711120091060822f7146"
+      },
+      {
+        "src": "/images/catalog/roewe/jiayue-07/roewe-jiayue-07-gallery-rear.webp",
+        "alt": "Roewe Jiayue 07, straight-on rear view",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g33/M0B/6D/A9/autohomecar__ChxpVWrjYDmAKja2AEcv6oyj2WA261.jpg",
+        "sha256": "d472eb0c8cbeb9bc2eb1ae026ea263e286cfe2d1cf9230390a4dec8b1cea5cc7"
+      }
+    ]
+  },
+  "tank/500": {
+    "replaceExisting": true,
+    "photoVersionNote": "Images show the 2026 TANK 500 3.0T 5-seat exterior",
+    "photoOrder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "photos": [
+      {
+        "src": "/images/catalog/tank/500/tank-500-gallery-front-left.webp",
+        "alt": "TANK 500, front three-quarter view facing left",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g33/M05/F5/E3/autohomecar__ChxpVmiVS_GACxotABIIBfGpLjw522.jpg",
+        "sha256": "dc80c8d9cfd140c0e2cc605e88e5286a61edd50bbe0c85d84276f1d9e7ee95ee"
+      },
+      {
+        "src": "/images/catalog/tank/500/tank-500-gallery-front.webp",
+        "alt": "TANK 500, straight-on front view",
+        "reference": "https://car3.autoimg.cn/cardfs/product/g33/M04/F5/ED/autohomecar__ChxpVWiVS_KAAr2MABJNnpt7dGY235.jpg",
+        "sha256": "6d22c1bf3911d9f98566b5d7467f3c591944f3576fc6b6e958376f1b37fe33af"
+      },
+      {
+        "src": "/images/catalog/tank/500/tank-500-gallery-front-opposite.webp",
+        "alt": "TANK 500, front three-quarter view facing right",
+        "reference": "https://car3.autoimg.cn/cardfs/product/g33/M08/F5/EC/autohomecar__ChxpVWiVS_GAZ0WFABahzvklo0Q031.jpg",
+        "sha256": "63ed08cf837c8a329bf83a92c0490cef403021f602d5a8fa3d955d45e516b9db"
+      },
+      {
+        "src": "/images/catalog/tank/500/tank-500-gallery-side-left.webp",
+        "alt": "TANK 500, left-facing side view",
+        "reference": "https://car3.autoimg.cn/cardfs/product/g33/M08/F5/F6/autohomecar__Chto52iVS_GAXwJ6ABPvx_sUYs8112.jpg",
+        "sha256": "6a0468ed73e9d391a74b2e073321514cd9be4d5f9cad7d4ebfe072695c1c2db8"
+      },
+      {
+        "src": "/images/catalog/tank/500/tank-500-gallery-rear-quarter.webp",
+        "alt": "TANK 500, rear three-quarter view",
+        "reference": "https://car2.autoimg.cn/cardfs/product/g33/M04/F5/E3/autohomecar__ChxpVmiVS_GADLypABLZ2WA7KVw500.jpg",
+        "sha256": "3a32e9a894b01b53179e8fe4e7c0636e161610ae831121fa1c1bc3541dd416b6"
+      },
+      {
+        "src": "/images/catalog/tank/500/tank-500-gallery-rear.webp",
+        "alt": "TANK 500, straight-on rear view",
+        "reference": "https://car3.autoimg.cn/cardfs/product/g33/M07/F5/F6/autohomecar__Chto52iVS_GAKamkABNkMBu8gF8417.jpg",
+        "sha256": "6f7bc9e8c0108fab0dbcf4620056758cb69e562cde95845f0866570417bf9d96"
+      }
+    ]
+  }
+}

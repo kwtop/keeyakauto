@@ -1,0 +1,95 @@
+{
+  "verifiedAt": "2026-12-07T02:16:11.386Z",
+  "sourceHashes": [
+    {
+      "sourceId": "09 Sedans from China/09_02_sedan_space_comfort_safety.md",
+      "sha256": "23fcdaec5dd47d41a4295372b7f2b5913eafb3325931aa3b3a5daa5b470e426d",
+      "unchanged": true
+    },
+    {
+      "sourceId": "14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+      "sha256": "d98d9530926e038ffe53f875d5a7b00d922dcfd880ce6f723e5756298746e787",
+      "unchanged": true
+    },
+    {
+      "sourceId": "22 Changan Cars/22_03_changan_version_verification.md",
+      "sha256": "d5068f43ec361ae4e230cf91a063c0b572a9769e431efe5700662e7a243df120",
+      "unchanged": true
+    },
+    {
+      "sourceId": "32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+      "sha256": "4327b404b3bbaaf34f32bc3455594883afe4fb2741c8d84508cc3859905d4f1a",
+      "unchanged": true
+    }
+  ],
+  "checked": [
+    {
+      "claim": "2026 China Camry 2.0HE Elite 4915x1840x1450; 2.0HXS Sport Plus 4950x1850x1450; both wheelbase 2825mm",
+      "source": "https://gcloudfile.gac-toyota.com.cn/library/CarComp/camry9.pdf",
+      "evidence": "Saved official PDF downloaded Dec6, page24 rendered and visually re-read Dec7; model-year boundary retained, no transfer to 2027 site trim."
+    },
+    {
+      "claim": "Sedan/hatch body distinction; occupants and cargo combined; rating market/equipment scope; airbags and seat instructions",
+      "evidence": "Opened Mazda USA, Toyota owner guidance, Euro NCAP testing explanation, NHTSA airbags and child seat guidance."
+    },
+    {
+      "claim": "DELIVER9 L3H2 FWD vs L3H3 FWD 5940mm, wheelbase3760mm; heights2535/2755; volumes11.5/12.9m3; GVM3500kg; published gross payload1215/1200kg",
+      "source": "https://en.saicmaxus.com/uploads/month_202411/files/f933920504978377cdc087355a901f25.pdf",
+      "evidence": "Official PDF opened via web; FWD columns on PDF pages3 and4 checked. Local binary download timed out; no claim made that local PDF fully downloaded."
+    },
+    {
+      "claim": "Van gross and axle load checks; restraint and residual load checks",
+      "evidence": "DVSA guidance opened; Great Britain geographic boundary retained, destination requirements separate."
+    },
+    {
+      "claim": "Changan third-generation CS75PLUS Aisin8AT with1.5T/2.0T; 2023 UNI-V1.5T+7DCT and2.0T+8AT",
+      "source": "https://www.changan.com.cn/uploads/chan_reportreportfile/b057648a293411e1305f1cf76a665c33.pdf",
+      "evidence": "Official2023annualreport printed pages13-14; historic year retained."
+    },
+    {
+      "claim": "2026 fourth-generation petrol Aisin8AT; BlueCore HEV dedicated hybrid transmission",
+      "evidence": "Official model HTML is client-rendered. Retrieved its specifically referenced chunks chunk-4eaec608.c989a576.js and chunk-256a2fa1.30e7b38a.js. Text confirms 爱信8AT变速器 and 混动专用<br/>变速箱; no ratio count inferred."
+    },
+    {
+      "claim": "BlueCore HEV needs no external charging and includes fourth-generation CS75PLUS",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-11-02/1225654049.PDF",
+      "evidence": "Question9 read in dated official disclosure."
+    },
+    {
+      "claim": "Mexican models wirelessCarPlay/AndroidAuto; UNI-KiDD vehicle-AEB all4, pedestrian-AEB upper2",
+      "evidence": "Official GlobalChangan March12 2026 announcement and official configuration matrix, lines238-239; market and model limits preserved."
+    },
+    {
+      "claim": "GB/T20234.2-2015AC,20234.3-2023DC,27930-2023communication",
+      "evidence": "All3 SAMR register pages opened; current metadata and exact topic checked, not purported complete reading of paid/full standards."
+    },
+    {
+      "claim": "Physical adapters cannot convert CAN to PLC/ISO15118; AC onboard-charger limit; IEC controls and PhoenixContact continuous vsboost distinction",
+      "evidence": "CharINFAQ, official IEC public abstract, PhoenixContact inlet technical page opened. Does not certify any proposed equipment."
+    },
+    {
+      "claim": "Panyuan CCS2station-to-GBTvehicle direction, PLC/CAN, firmware and logs",
+      "source": "https://www.panyuansmart.com/en/products/ccs2-to-gbt-dc-adaptor",
+      "evidence": "Manufacturer page and13page official linked manual HTTP200 downloaded. PDF text confirms version check with after-sales and log retrieval; vendor claims clearly distinguished from independent pairing approval."
+    }
+  ],
+  "editorialChanges": [
+    "Kept all four complete source bodies and table/list structure; changed English only for actual evidence issues and legacy content retention.",
+    "Removed inaccessible Russian manual printed-page9 claim and failed Europe announcement link; kept VIN checks and supported non-plug-in HEV point.",
+    "Changed MAXUS kerb-mass footnote assertion to request confirmation of documented baseline because full local PDF retrieval failed; table specs separately checked in official web PDF.",
+    "Preserved previous charging-page acceptance-record fields, support link and source fragment IDs on the same canonical URL.",
+    "Clarified Spanish AC continuous-current wording as corriente admisible en servicio continuo, distinct from DC."
+  ],
+  "hypotheticalExamples": [
+    "(2500-1840)/2=330mm",
+    "600*400*350/1000000=84L",
+    "450-5*75=75kg",
+    "3500-2420=1080kg;80*12+100=1060kg;3500-3480=20kg",
+    "1000/6~=167kg/m3;1000/250=4m3;6*100=600kg",
+    "1200-1180=20mm",
+    "2755-2535=220mm;12.9-11.5=1.4m3;1215-1200=15kg",
+    "230*32/1000=7.36kW;230*16/1000=3.68kW",
+    "400*150/1000=60kW;400*100/1000=40kW"
+  ],
+  "titles": "Source H1 and suggested slugs retained; update keeps original charging URL."
+}

@@ -39,7 +39,7 @@ body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-ca
 body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-category-row>button[aria-pressed=true] {background:#20221e;color:#fff}
 body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-category-row>button:hover:not([aria-pressed=true]) {background:#eae9e3;color:#20221e}
 /* Three aligned controls; native inputs retain filtering and keyboard behavior. */
-body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools {display:grid;grid-template-columns:minmax(240px,1fr) 270px 210px;gap:12px;align-items:stretch;padding:16px 0 0;margin:0;border:0}
+body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools {display:grid;grid-template-columns:minmax(240px,1fr) 270px 228px;gap:12px;align-items:stretch;padding:16px 0 0;margin:0;border:0}
 body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools :is(.catalog-model-search,.catalog-power,.catalog-sort) {position:relative;display:flex;align-items:center;gap:12px;min-width:0;height:64px;min-height:64px;padding:0 18px;border:1px solid #deded7;background:#fff;border-radius:14px;color:#20221e;transition:border-color .15s,box-shadow .15s}
 body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools :is(.catalog-power,.catalog-sort) {padding:0}
 .catalog-showroom-explorer .catalog-tools svg {flex-shrink:0}
@@ -80,7 +80,7 @@ body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .vehicle-gr
 
 @media(max-width:1199px) {
  .catalog-brand-tabs-items {grid-template-columns:repeat(10,minmax(0,1fr))}
- body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools {grid-template-columns:minmax(200px,1fr) 240px 180px;gap:12px}
+ body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools {grid-template-columns:minmax(200px,1fr) 240px 228px;gap:12px}
  body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .vehicle-copy {padding-inline:12px}
  .vehicle-card-actions {gap:8px}
  .vehicle-card-actions>a {font-size:13px}
@@ -89,7 +89,7 @@ body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .vehicle-gr
 @media(max-width:999px) {
  .catalog-brand-tabs-items {grid-template-columns:repeat(8,minmax(0,1fr))}
  body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .vehicle-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
- body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools {grid-template-columns:minmax(180px,1fr) 220px 186px;gap:12px}
+ body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools {grid-template-columns:minmax(180px,1fr) 220px 228px;gap:12px}
  body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools :is(.catalog-type,.catalog-model-search,.catalog-power,.catalog-sort) {gap:10px}
 }
 @media(max-width:767px) {
@@ -188,16 +188,21 @@ body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .vehicle-ca
 }
 @media (min-width:768px) {
  body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools--used {
-  grid-template-columns:minmax(0,1.25fr) repeat(3,minmax(0,1fr));
+  grid-template-columns:repeat(2,minmax(0,1fr));
  }
  .catalog-showroom-explorer .catalog-tools--used .catalog-model-search {grid-column:1/-1}
  body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools--used select {padding-inline:12px 30px}
  .catalog-showroom-explorer .catalog-tools--used label>span {left:12px}
  .catalog-showroom-explorer .catalog-tools--used .catalog-select-chevron {right:9px;width:16px}
 }
-@media (min-width:1120px) {
+@media (min-width:1000px) {
  body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools--used {
-  grid-template-columns:minmax(0,1.5fr) minmax(0,1.15fr) repeat(3,minmax(0,1fr));
+  grid-template-columns:repeat(4,minmax(0,1fr));
+ }
+}
+@media (min-width:1280px) {
+ body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .catalog-tools--used {
+  grid-template-columns:minmax(180px,1.5fr) repeat(4,minmax(212px,1fr));
  }
  .catalog-showroom-explorer .catalog-tools--used .catalog-model-search {grid-column:auto}
 }
@@ -236,6 +241,9 @@ body.inner-editorial.site-nest.site-volta .catalog-showroom-explorer .vehicle-ca
  .catalog-dialog-content>header{padding-top:max(12px,env(safe-area-inset-top));padding-bottom:12px}
  .catalog-dialog-content>footer{gap:12px;padding-bottom:max(16px,env(safe-area-inset-bottom))}
  .catalog-dialog-content>footer .button{min-height:48px;flex:1;justify-content:center}
+}
+@media(max-width:479px) {
+ .catalog-dialog-controls{grid-template-columns:minmax(0,1fr)}
 }
 @media(width < 375px) {
  .catalog-brand-tabs-items{grid-template-columns:repeat(3,minmax(0,1fr))}

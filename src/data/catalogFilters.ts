@@ -9,7 +9,7 @@ export type CatalogFilters = Record<RangeKey, string> & {
 
 type RangeOption = {value: string; label: string; min: number; max?: number; includeMax?: boolean};
 type CatalogRange = {key: RangeKey; label: string; anyLabel: string; options: RangeOption[]};
-const engineSizeRange: CatalogRange = {key: 'displacement', label: 'Engine size', anyLabel: 'Any engine size', options: [
+const engineSizeRange: CatalogRange = {key: 'displacement', label: 'Engine Displacement', anyLabel: 'Any Displacement', options: [
   {value: '1-1.5', label: '1–1.5 L', min: 1, max: 1.5, includeMax: true},
   {value: '1.5-2', label: '1.5–2 L', min: 1.5, max: 2},
   {value: '2+', label: '2 L+', min: 2},
@@ -22,7 +22,7 @@ const usedCatalogRanges: CatalogRange[] = [
     {value: '50000-100000', label: '50,000–100,000 km', min: 50000, max: 100000},
     {value: '100000+', label: '100,000 km+', min: 100000},
   ]},
-  {key: 'age', label: 'Vehicle age', anyLabel: 'Any age', options: [
+  {key: 'age', label: 'Vehicle age', anyLabel: 'Any vehicle age', options: [
     {value: 'under-3', label: 'Under 3 years', min: 0, max: 36},
     {value: '3-5', label: '3–5 years', min: 36, max: 60},
     {value: '5-8', label: '5–8 years', min: 60, max: 96},

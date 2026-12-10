@@ -13,6 +13,8 @@ export function htmlToAgentMarkdown(html, canonical) {
     url: canonical,
     image: document.querySelector('meta[property="og:image"]')?.getAttribute('content'),
   };
+  const spanish = document.documentElement.lang.startsWith('es');
+  if (spanish) metadata.language = document.documentElement.lang;
   const content = main.cloneNode(true);
   for (const node of content.querySelectorAll('script, style, nav, template, noscript, svg, iframe, canvas, button, input, select, textarea, [hidden], [inert], [aria-hidden="true"], [role="dialog"]')) node.remove();
   for (const image of content.querySelectorAll('img[alt=""]')) image.remove();
@@ -47,6 +49,6 @@ export function htmlToAgentMarkdown(html, canonical) {
   const body = converter.turndown(content.innerHTML).replace(/\n{3,}/g, '\n\n').trim();
   if (!body) throw new Error(`Empty main content: ${canonical}`);
   const frontmatter = Object.entries(metadata).filter(([,value]) => value).map(([key,value]) => `${key}: ${JSON.stringify(value)}`).join('\n');
-  const structured = schema.length ? `\n\n## Structured data\n\n\`\`\`json\n${JSON.stringify(schema.length === 1 ? schema[0] : schema, null, 2)}\n\`\`\`` : '';
+  const structured = schema.length ? `\n\n## ${spanish ? 'Datos estructurados' : 'Structured data'}\n\n\`\`\`json\n${JSON.stringify(schema.length === 1 ? schema[0] : schema, null, 2)}\n\`\`\`` : '';
   return `---\n${frontmatter}\n---\n\n${body}${structured}\n`;
 }

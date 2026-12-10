@@ -1,0 +1,133 @@
+{
+  "suv-yard": {
+    "width": 1440,
+    "height": 1080,
+    "source": "suv/CMAU5848827_007.jpg"
+  },
+  "suv-stack": {
+    "width": 1080,
+    "height": 1440,
+    "source": "suv/CMAU5848827_086.jpg"
+  },
+  "suv-wheel": {
+    "width": 1080,
+    "height": 1440,
+    "source": "suv/CMAU5848827_089.jpg"
+  },
+  "suv-container-entry": {
+    "width": 1106,
+    "height": 1422,
+    "source": "suv/CMAU5848827_103.jpg"
+  },
+  "pickup-yard": {
+    "width": 1440,
+    "height": 1080,
+    "source": "皮卡/TCLU5675005_19.jpg"
+  },
+  "pickup-ramp": {
+    "width": 1080,
+    "height": 1440,
+    "source": "皮卡/TCLU5675005_57.jpg"
+  },
+  "pickup-bed": {
+    "width": 1080,
+    "height": 1440,
+    "source": "皮卡/TCLU5675005_66.jpg"
+  },
+  "pickup-side": {
+    "width": 1080,
+    "height": 1440,
+    "source": "皮卡/TCLU5675005_67.jpg"
+  },
+  "pickup-rear-ties": {
+    "width": 1080,
+    "height": 1440,
+    "source": "皮卡/TCLU5675005_72.jpg"
+  },
+  "pickup-upper-rack": {
+    "width": 1124,
+    "height": 1399,
+    "source": "皮卡/TCLU5675005_77.jpg"
+  },
+  "pickup-container-entry": {
+    "width": 1080,
+    "height": 1440,
+    "source": "皮卡/TCLU5675005_79.jpg"
+  },
+  "sedan-white-yard": {
+    "width": 1080,
+    "height": 1440,
+    "source": "轿车/SEGU6138681_008.jpg"
+  },
+  "sedan-yard": {
+    "width": 1440,
+    "height": 1080,
+    "source": "轿车/SEGU6138681_012.jpg"
+  },
+  "sedan-first-rack": {
+    "width": 810,
+    "height": 1440,
+    "source": "轿车/SEGU6138681_030.jpg"
+  },
+  "sedan-lower-position": {
+    "width": 810,
+    "height": 1440,
+    "source": "轿车/SEGU6138681_036.jpg"
+  },
+  "sedan-under-rack": {
+    "width": 1080,
+    "height": 1440,
+    "source": "轿车/SEGU6138681_059.jpg"
+  },
+  "sedan-loaded": {
+    "width": 867,
+    "height": 1440,
+    "source": "轿车/SEGU6138681_060.jpg"
+  },
+  "sedan-container-entry": {
+    "width": 846,
+    "height": 1440,
+    "source": "轿车/SEGU6138681_063.jpg"
+  },
+  "inspection-paint": {
+    "width": 1254,
+    "height": 1254,
+    "source": "124409be-d5d0-4c85-b1a0-48120a794e63.png"
+  },
+  "inspection-engine": {
+    "width": 1440,
+    "height": 956,
+    "source": "47f32574-ccd2-4799-8bec-02845cf02001.png"
+  },
+  "road-carrier-red": {
+    "width": 1440,
+    "height": 810,
+    "source": "732aec27-150c-4279-a0e4-ff3b1955fc35.png"
+  },
+  "loading-container-team": {
+    "width": 1440,
+    "height": 961,
+    "source": "bb178d98-a4da-4040-87c7-3a3b4da15dd9.png"
+  },
+  "loading-container-stack": {
+    "width": 818,
+    "height": 1440,
+    "source": "cd9601da-5dc0-49e5-baba-aacb6286eb3f.png"
+  },
+  "inspection-workshop": {
+    "width": 1448,
+    "height": 1086,
+    "source": "d05f6345-75db-4b2d-b2cd-f59183dc7fdb.png",
+    "editedSource": "exec-3268b9f6-9d6f-419d-b438-58501ddb4982.png"
+  },
+  "road-carrier-row": {
+    "width": 1440,
+    "height": 656,
+    "source": "f1ac3eb4-1574-461e-b357-9009081b06e3.png"
+  },
+  "port-overview": {
+    "width": 1440,
+    "height": 864,
+    "source": "fcc3658c-dacc-41fb-a418-c8b5f4cc54bb.png"
+  }
+}

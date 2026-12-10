@@ -1,0 +1,14 @@
+---
+import {englishPath, isPublicPagePath, languageHref, SPANISH} from '../i18n/locale';
+const {canonical} = Astro.props as {canonical: string};
+const page = new URL(canonical);
+const path = englishPath(page.pathname);
+const indexable = isPublicPagePath(path) && path !== '/quote/thank-you/';
+const english = new URL(path, page).href;
+const spanish = new URL(languageHref(path, SPANISH), page).href;
+---
+{indexable && <>
+  <link rel="alternate" hreflang="en" href={english} />
+  <link rel="alternate" hreflang="es" href={spanish} />
+  <link rel="alternate" hreflang="x-default" href={english} />
+</>}

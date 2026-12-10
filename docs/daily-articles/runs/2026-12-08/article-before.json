@@ -1,0 +1,88 @@
+[
+  {
+    "href": "/export-services/buying-guide/inspect-a-used-car-from-china/",
+    "status": 200,
+    "title": "Used Car Inspection Checklist: Before Buying and Shipping",
+    "articleSchema": {
+      "@type": "Article",
+      "@id": "https://keeyakauto.com/export-services/buying-guide/inspect-a-used-car-from-china/#webpage",
+      "name": "Used Car Inspection Checklist: Before Buying and Shipping",
+      "description": "Inspect a used car from China before purchase or shipment. Define VIN-linked checks, report limitations, acceptance criteria, repair evidence and reinspection.",
+      "inLanguage": "en",
+      "url": "https://keeyakauto.com/export-services/buying-guide/inspect-a-used-car-from-china/",
+      "about": {
+        "@type": "Thing",
+        "name": "Used Car Inspection Checklist: Before Buying and Shipping"
+      },
+      "dateModified": "2026-11-16",
+      "image": "https://keeyakauto.com/images/procurement-guides-20261105/inspection-1440.webp",
+      "headline": "Used Car Inspection Checklist: Before Buying and Shipping",
+      "author": {
+        "@id": "https://keeyakauto.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://keeyakauto.com/#organization"
+      },
+      "mainEntityOfPage": "https://keeyakauto.com/export-services/buying-guide/inspect-a-used-car-from-china/",
+      "isPartOf": {
+        "@type": "CollectionPage",
+        "url": "https://keeyakauto.com/export-services/buying-guide/"
+      },
+      "articleSection": "Used car inspection",
+      "citation": [
+        "https://www.mofcom.gov.cn/zfxxgk/gkml/art/2024/art_79f6d1fc5871472ea2ddae704b1173b2.html",
+        "https://www.sgs.com/en-us/services/used-vehicle-inspection"
+      ]
+    }
+  },
+  {
+    "href": "/guides/comparisons/pickup-payload-crew-cargo/",
+    "status": 404,
+    "title": "Page not found"
+  },
+  {
+    "href": "/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+    "status": 200,
+    "title": "Choosing Passenger Vans from China for Airport and Hotel Transfers",
+    "articleSchema": {
+      "@type": "Article",
+      "@id": "https://keeyakauto.com/guides/comparisons/passenger-vans-china-airport-hotel-transfers/#webpage",
+      "name": "Choosing Passenger Vans from China for Airport and Hotel Transfers",
+      "description": "Choose passenger vans from China around seats, luggage, boarding and the route. Compare relevant KEEYAK models and prepare a clear shuttle vehicle enquiry.",
+      "inLanguage": "en",
+      "url": "https://keeyakauto.com/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+      "about": {
+        "@id": "https://keeyakauto.com/#organization"
+      },
+      "dateModified": "2026-11-21",
+      "image": "https://keeyakauto.com/images/procurement-guides-20261105/documents-1440.webp",
+      "headline": "Choosing Passenger Vans from China for Airport and Hotel Transfers",
+      "author": {
+        "@id": "https://keeyakauto.com/#organization"
+      },
+      "publisher": {
+        "@id": "https://keeyakauto.com/#organization"
+      },
+      "mainEntityOfPage": "https://keeyakauto.com/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+      "isPartOf": {
+        "@type": "CollectionPage",
+        "url": "https://keeyakauto.com/guides/comparisons/"
+      },
+      "articleSection": "MPVs and Passenger Vans",
+      "citation": [
+        "/new-cars/wuling/hongguang/",
+        "/new-cars/foton/fengjing-g7/",
+        "/used-cars/roewe/imax8/",
+        "/used-cars/wuling/starlight-730-ev/",
+        "/export-services/buying-guide/compare-car-export-quotes/",
+        "/export-services/sourcing-inspection/",
+        "/quote/"
+      ]
+    }
+  },
+  {
+    "href": "/export-services/buying-guide/geely-china-software-parts-warranty/",
+    "status": 404,
+    "title": "Page not found"
+  }
+]

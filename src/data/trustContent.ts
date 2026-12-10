@@ -833,6 +833,12 @@ export const trustPages: Record<string, TrustPageContent> = {
             "image": "transport-overland",
             "meta": "Route and border checks"
           }
+        ],
+        "links": [
+          {
+            "label": "View export case studies",
+            "href": "/export-services/case-studies/"
+          }
         ]
       },
       {

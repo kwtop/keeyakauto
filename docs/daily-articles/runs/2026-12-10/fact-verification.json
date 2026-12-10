@@ -1,0 +1,64 @@
+{
+  "verifiedOn": "2026-12-10",
+  "method": "Read source bodies, topic plans and verification records; checked primary publications, technical tables and arithmetic. Source originals unchanged.",
+  "ev": {
+    "confirmed": [
+      "ID.7 Pro S 86 net /91 gross kWh",
+      "LFP and NMC cost/density distinction scoped to IEA2025",
+      "BYD EU November2024 SEALION7 82.5kWh,482/456WLTP; wheel/mass confounders retained",
+      "EPA meter-side charging losses; DOE range/climate and Tesla model-specific guidance"
+    ],
+    "calculations": [
+      "60*.75=45",
+      "180*18/100+3=35.4; /0.75=47.2",
+      "210*22/100+3=49.2; /0.75=65.6",
+      "70*.9*.75=47.25",
+      "35.4/.9=39.3 rounded",
+      "1*3=3; /60*100=5; /180*100=1.67 rounded"
+    ]
+  },
+  "volkswagen": {
+    "confirmed": [
+      "Volkswagen factsheet May2026 SAIC/FAW and distinct model suffixes",
+      "SAIC CCC model-code lookup and mainland-China connected-services scope",
+      "MOFCOM2024 No6 and November2025 notice180days inclusive effective2026-01-01",
+      "UK unofficial China-ID warranty/service/parts restriction limited to described route",
+      "Australia parts identification does not establish local supply for China VIN"
+    ],
+    "primaryHtmlEvidence": "primary-2.txt"
+  },
+  "wuling": {
+    "confirmed": [
+      "2025 Bingo4seats3950x1708x1580/2560 and fifth MINI4seats3268x1520x1575/2190",
+      "Xingguang2025 PHEV70/150CLTC50/105WLTC9.5/20.5kWh; first noDC others0.5h30-80",
+      "MINI third120/170 noDCtime,215 35min30-80normal; fifth205/301same35min",
+      "Bingo3.3kWAC and35minDC30-80normal; PLUS5seats330/401/510CLTC",
+      "CharIN connector plus protocol; DOE PHEV engine maintenance; NHTSA flood signs"
+    ],
+    "tableVerificationBoundary": "Official manufacturer table content retrieved by web reader/search cache. Later direct SGMW connection attempts failed; no alternate model data substituted.",
+    "calculations": [
+      "3950-3268=682;1708-1520=188",
+      "24/(3.3*.9)=8.08hours rounded",
+      "6*3.3*.9=17.82;24-17.82=6.18"
+    ]
+  },
+  "inspection": {
+    "confirmed": [
+      "SGS China agreed scope and service instructions; original official PDF downloaded200 and parsed",
+      "Zhonggu own fee100/200USD per visit, two visits300USD; sourcing separate, nonrefundable if no purchase, extras separate",
+      "MOFCOM2024 registered owner/export applicant same at licensing stage",
+      "NHTSA odometer and flood guidance, DeFelsko substrate-specific paint methods, TexasDPS readiness reset",
+      "DEKRA static BMS readout vs dynamic load measurement; no universal SOHpass"
+    ],
+    "feeDate": "Original example dated2026-11-28; Dec10 provider publication rechecked",
+    "oldContentPreserved": [
+      "early inspection vs dispatch timing",
+      "five historical catalogue rows checked2026-11-21",
+      "counterparty and payment-change verification",
+      "export/destination file distinction and180day notice",
+      "handover and arrival checklist",
+      "acceptance table evidence column"
+    ]
+  },
+  "withheld": "23_03 Chery core China manual host connection failed; selected Wuling instead; no unsupported manual claims published."
+}

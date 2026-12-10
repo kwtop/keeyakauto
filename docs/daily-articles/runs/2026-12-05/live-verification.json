@@ -1,0 +1,112 @@
+{
+  "verifiedAt": "2026-12-05T02:22:38.638Z",
+  "deployment": {
+    "id": "5cdeec73-2558-4557-8667-a4550101ea0a",
+    "url": "https://5cdeec73.keeyakauto.pages.dev",
+    "status": "success",
+    "environment": "production",
+    "createdOn": "2026-12-05T02:22:01.8602Z",
+    "previous": "f112804c-9226-4107-af8a-e37a0bed4d61",
+    "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+    "unchangedRuntimeBindings": true
+  },
+  "sitemap": {
+    "status": 200,
+    "sha256": "f493439e75c4f97701782f17710a832d2352460a0de39c08cb09ef8c110e7db8",
+    "canonicalUrls": 588,
+    "en": 294,
+    "es": 294,
+    "removed": []
+  },
+  "pages": [
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/new-cars-for-company-fleets/",
+      "status": 200,
+      "articleTextSha256": "cc16c316d7cf4650a1dcc5b8b851bb59dba3d9b6bb4ee69719ee43ad6d3375cd",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/new-cars-for-company-fleets/",
+      "status": 200,
+      "articleTextSha256": "5d5f442af7fe2b7fad0cf02aff75b8e1048f06c51715b499df6a82ea4f99728f",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "status": 200,
+      "articleTextSha256": "d4ade1cced0c423050196e6187b56d1355ad70d40455285b380a10666853b3ab",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "status": 200,
+      "articleTextSha256": "e9581bfc28766d2afa61e8d0cfaa88780c282e4f7315599bf490629e4c542df4",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "status": 200,
+      "articleTextSha256": "b9efe0aab0a1cda1cdaf39ccdf2b2a3239e4ef103535cb343d79f8e0ed188fba",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "status": 200,
+      "articleTextSha256": "2e628c86152c9410fe0cbc5bb731407aa9f96b0035732ebb457dd14dabe37197",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "status": 200,
+      "articleTextSha256": "45bf7a3c42dc00d2b20c8c0a65184001c3efa11fc064e44271008433859f56c8",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "status": 200,
+      "articleTextSha256": "fb542ad12c17e5b6e583379150c1c8ad9f7410dd449de48c4d8177b883565891",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    }
+  ],
+  "collectionEntrances": "pass"
+}

@@ -1,0 +1,17 @@
+{
+  "verifiedAt": "2026-12-08T02:31:38.285Z",
+  "publishedArticles": 4,
+  "publishedLanguagePages": 8,
+  "deploymentId": "530bd403-021b-416c-8272-080c52431479",
+  "sitemap": "Success / 602",
+  "confirmedIndexingRequests": 10,
+  "indexedSkips": 2,
+  "pending": [
+    "https://keeyakauto.com/export-services/buying-guide/geely-china-software-parts-warranty/",
+    "https://keeyakauto.com/es/export-services/buying-guide/geely-china-software-parts-warranty/"
+  ],
+  "sourceHashes": "unchanged",
+  "legacyAnchors": "present in EN and ES",
+  "automation": "ACTIVE / daily 10:00 Asia/Shanghai",
+  "ownedPreviewServer": "stopped"
+}

@@ -8,7 +8,7 @@ import {SpecTable,CompareTable} from './Specifications';
 import FAQ from './FAQ';
 import Inquiry from './Inquiry';
 
-type Props={direction:'a'|'b'|'c';vehicle:Vehicle;scene:ModelScene;alternatives:Alternative[]};
+type Props={direction:'a'|'b'|'c';vehicle:Vehicle;scene:Omit<ModelScene,'note'>;alternatives:Alternative[]};
 const base='/images/catalog/toyota/corolla/';
 const side:StudyPhoto={src:base+'toyota-corolla-side-view-02.webp',alt:'Toyota Corolla supplied side-profile model photograph'};
 const front:StudyPhoto={src:base+'toyota-corolla-front-view.webp',alt:'Toyota Corolla supplied front-view model photograph'};
@@ -30,12 +30,12 @@ export default function CorollaStudy({direction,vehicle,scene,alternatives}:Prop
  const source='/new-cars/toyota/corolla/';
  const params=new URLSearchParams({model:vehicle.name,kind:'new',brand:vehicle.brand,variant:variantId,trim:selected?.name||'',year:selected?.year||'',powertrain:selected?.powertrain||'To confirm',source});if(vehicle.category)params.set('category',vehicle.category);
  const configuration=new URLSearchParams(params);configuration.set('service','Configuration sheet: equipment, colour, steering and destination documents');
- const photos:StudyPhoto[]=[{src:scene.src,srcSet:scene.srcSet,alt:scene.alt,original:scene.original,note:scene.note},...(vehicle.gallery||[])];
+ const photos:StudyPhoto[]=[scene,...(vehicle.gallery||[])];
  const versionField=<label className="cs-version-field" htmlFor="cs-version">China-market version<select id="cs-version" value={variantId} onChange={e=>choose(e.target.value)}>{unlisted&&<option value={variantId}>Linked version · please confirm</option>}{variants.map(v=><option key={v.id} value={v.id}>{v.name}{v.technicalReference?.status==='catalog-only'?' · catalog reference':''}</option>)}</select></label>;
  return <div className={`corolla-study cs-${direction}`} data-corolla-direction={direction}>
   <div className="cs-shell"><nav className="cs-breadcrumbs" aria-label="Breadcrumb"><a href={back}>New Cars</a><span aria-hidden="true">/</span><a href="/new-cars/toyota/">Toyota</a><span aria-hidden="true">/</span><span>Corolla</span></nav></div>
   <section className="cs-hero cs-shell" id="cs-overview" data-core-module="overview" aria-labelledby="cs-model-title">
-   {direction==='b'?<><div className="cs-b-heading"><h1 id="cs-model-title">Toyota Corolla</h1>{versionField}</div><div className="cs-b-photo"><picture><source media="(max-width:599px)" srcSet={scene.srcSet}/><img src={wide} width="1934" height="813" alt="Toyota Corolla in an AI-extended neighbourhood setting" fetchPriority="high"/></picture><div className="cs-b-facts"><Metrics variant={selected}/><a className="cs-action" href="#cs-inquiry">Request this model</a></div></div><p className="cs-picture-note"><a href={scene.original} target="_blank" rel="noopener noreferrer">Original photo</a></p></>:
+   {direction==='b'?<><div className="cs-b-heading"><h1 id="cs-model-title">Toyota Corolla</h1>{versionField}</div><div className="cs-b-photo"><picture><source media="(max-width:599px)" srcSet={scene.srcSet}/><img src={wide} width="1934" height="813" alt={scene.alt} fetchPriority="high"/></picture><div className="cs-b-facts"><Metrics variant={selected}/><a className="cs-action" href="#cs-inquiry">Request this model</a></div></div><p className="cs-picture-note"><a href={scene.original} target="_blank" rel="noopener noreferrer">Original photo</a></p></>:
     <><Gallery photos={direction==='c'?[...photos.slice(1),photos[0]]:photos} white={direction==='c'}/><div className="cs-hero-copy"><h1 id="cs-model-title">Toyota Corolla</h1>{versionField}<Metrics variant={selected}/><div className="cs-hero-actions"><a className="cs-action" href="#cs-inquiry">Request this model</a><a className="cs-text-link" href="#cs-specifications">View specifications</a></div><p className="cs-picture-note">Model-family photos. Exact version and availability to confirm.</p></div></>}
    {unlisted&&<p className="cs-data-gap" role="status">The linked version is not in the recorded list. Choose a listed version or keep its reference in your inquiry.</p>}
   </section>

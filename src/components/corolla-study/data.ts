@@ -4,7 +4,8 @@ import {modelScene} from '../../data/modelVisuals';
 import {vehicleDisplayImage} from '../../data/imageDelivery';
 
 export const corolla=assembleVehicleDetails(vehicles.find(v=>v.kind==='new'&&v.brandSlug==='toyota'&&v.slug==='corolla')!);
-export const scene=modelScene(corolla)!;
+const {src,srcSet,alt,original}=modelScene(corolla)!;
+export const scene={src,srcSet,alt,original};
 export const alternatives=['toyota/camry','mg/mg5','mg/mg7','changan/uni-v'].map(key=>{
  const recorded=vehicles.find(v=>v.kind==='new'&&v.brandSlug+'/'+v.slug===key)!;
  const vehicle=assembleVehicleDetails(recorded);

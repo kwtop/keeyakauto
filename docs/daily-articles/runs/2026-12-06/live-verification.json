@@ -1,0 +1,112 @@
+{
+  "verifiedAt": "2026-12-06T02:35:32.658Z",
+  "deployment": {
+    "id": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+    "url": "https://47ec067b.keeyakauto.pages.dev",
+    "status": "success",
+    "environment": "production",
+    "createdOn": "2026-12-06T02:34:54.052846Z",
+    "previous": "5cdeec73-2558-4557-8667-a4550101ea0a",
+    "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+    "unchangedRuntimeBindings": true
+  },
+  "sitemap": {
+    "status": 200,
+    "sha256": "2c1104b76e69fdb1686e221cf82c68b2f30faa1c61781f646b1cd637dbacd0ee",
+    "canonicalUrls": 592,
+    "en": 296,
+    "es": 296,
+    "removed": []
+  },
+  "pages": [
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/request-wholesale-car-quote/",
+      "status": 200,
+      "articleTextSha256": "c173a794b4a498f6d16af97a06944414eea4ff0ebf8b6d5144c012697ee30e69",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/request-wholesale-car-quote/",
+      "status": 200,
+      "articleTextSha256": "2ddb67a15b1322095c14df1604ef5f0933bcbb47ad320fc4b3143b20812f7094",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+      "status": 200,
+      "articleTextSha256": "7191c5c0104f43b99b10f4b44e0f5c807d6fc6771613e287bab0d4afd991977b",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+      "status": 200,
+      "articleTextSha256": "041f9d4a0adc19d0ec33ea290f411cbf1b56d780103df61a90ee08a3399b1c83",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/seven-seat-suv-third-row-space/",
+      "status": 200,
+      "articleTextSha256": "58ee8133aa898341ef147e7fcc8af22a1a9bd23be87a554e2e03b5fd7d901652",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/seven-seat-suv-third-row-space/",
+      "status": 200,
+      "articleTextSha256": "d2fb287819fc33210e811da2850ee4c57111ca41de2c62e213050a7db1933368",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/calculate-car-landed-cost/",
+      "status": 200,
+      "articleTextSha256": "b39434a640b5df4d5b27db0e6e368bd243aa08781c2e73b0ab8e165e2006ac71",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/calculate-car-landed-cost/",
+      "status": 200,
+      "articleTextSha256": "265ea713003322144e260c0f71a6bd3afe2f69bab60fef919e1efc24cd9fcacf",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    }
+  ],
+  "collectionEntrances": "pass"
+}

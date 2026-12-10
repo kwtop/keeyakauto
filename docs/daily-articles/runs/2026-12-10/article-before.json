@@ -1,0 +1,550 @@
+{
+  "slug": "verify-chinese-used-car-before-payment",
+  "href": "/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+  "topic": "Used Cars",
+  "title": "Used Car Inspection in China Before Payment and Shipment",
+  "seoTitle": "Used Car Inspection and VIN Checks in China",
+  "description": "Verify the offered VIN, mileage history, inspection findings and battery evidence before paying for a used car in China and approving shipment.",
+  "reviewed": "2026-11-21",
+  "image": "inspection",
+  "intro": [
+    [
+      "Make the inspection answer a purchase decision. Before approving a used car, your team should be able to identify the vehicle, understand the evidence of its condition and say what happens to every unresolved finding. That is more useful than receiving a large photograph folder with no agreed acceptance standard."
+    ],
+    [
+      "A used car inspection in China should connect the offered VIN, dated condition evidence and written release decision. For an importer, dealer or fleet buyer, the objective is straightforward: buy the car that was agreed, understand the work it needs and release it only when the order's conditions have been met. The same method works for a single vehicle and for a batch, provided the evidence remains specific to each unit."
+    ],
+    [
+      "KEEYAK Auto can discuss vehicle sourcing and inspection coordination around a clear purchase brief. Give our team your acceptable age, mileage, equipment and condition requirements, then agree the provider, tests and reporting format before the inspection is booked. This article focuses on the evidence needed before payment and shipment; the ",
+      {
+        "text": "used-car catalogue",
+        "href": "/used-cars/"
+      },
+      " is the starting point for choosing model references."
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Set the decision before booking the inspection",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": [
+            "First identify the decision the inspection must support. An early assessment may help you decide whether to buy a proposed car and what preparation to negotiate. A check close to dispatch may confirm that the approved car has received the agreed work and is ready for handover. If one inspection is intended to serve both purposes, record its timing and what can happen to the car between inspection and loading."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Write acceptance criteria in terms the provider can observe or test. Name essential equipment, required documents, the systems to check and the findings that must be referred back to you. Agree what access is available for an underbody assessment, diagnostic work, a cold start, charging and a road test where permitted. A provider cannot report a test as completed when the necessary access or equipment was unavailable."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Separate three outcomes: an observed finding, a completed check with its result, and a check that was not performed. A blank box should not become an implied pass. If the provider cannot complete an important test, decide whether to arrange further work, accept a specifically described uncertainty or choose another car."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "The used car inspection checklist should identify who must act on each finding before the vehicle is released. Give the seller and inspector the same version of that checklist. This prevents an inspection from answering one set of questions while the purchase contract assumes another. KEEYAK's ",
+            {
+              "text": "inspection planning guide",
+              "href": "/export-services/buying-guide/inspect-a-used-car-from-china/"
+            },
+            " provides a supporting reference for the agreed scope."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Compare inspection offers by their usable evidence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": [
+            "Ask for an inspection proposal that names the location, number of vehicles, access, report language and expected timing. Separate the base assessment from additional diagnostics, road testing, specialist battery work and any follow-up visit. An inexpensive offer can be appropriate for a limited question, but the buyer needs to know which questions that service will leave open."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            {
+              "text": "SGS describes its used-vehicle inspection process",
+              "href": "https://www.sgs.com/en-us/services/used-vehicle-inspection"
+            },
+            " as recording vehicle details, equipment, documentation and damage, with reports tailored to agreed requirements. That is a useful distinction when specifying your own report: you need evidence of what was observed and a clear way to use it in the purchase decision. A valuation summary and a detailed condition record may serve different members of the buying team."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Agree how the provider will deliver original photographs, measurements and supporting files. If your local workshop will review an unusual finding, give it a format it can use and enough time to respond. Confirm any extra cost for re-inspection before approving repairs. This makes the inspection budget part of an organised buying process and avoids assuming that an initial visit includes unlimited follow-up work."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Use the catalogue to choose the inspection questions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": [
+            "Model references help you decide which questions deserve particular attention, but their published details do not establish the current condition of an offered unit. The following KEEYAK records, checked on 21 November 2026, show why the inspection brief should follow the actual powertrain and history."
+          ]
+        },
+        {
+          "type": "table",
+          "headings": [
+            [
+              {
+                "text": "Catalogue reference",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Published record",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Evidence that matters to the purchase",
+                "bold": true
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                {
+                  "text": "Volkswagen Lavida 2023 Revised 1.5L Automatic Enjoy",
+                  "href": "/used-cars/volkswagen/lavida/"
+                }
+              ],
+              [
+                "Petrol; 64,176 km; December 2023 registration"
+              ],
+              [
+                "Identity, service chronology, mechanical operation and agreed body assessment"
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Changan Eado PLUS 2020 Blue Core NE 1.4T GDI DCT Flagship",
+                  "href": "/used-cars/changan/eado-plus/"
+                }
+              ],
+              [
+                "Petrol; 80,000 km; November 2020 registration"
+              ],
+              [
+                "The actual engine and transmission version, operation under the agreed test, and maintenance evidence"
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "AION S 2023 Mei 580 LFP",
+                  "href": "/used-cars/aion/s/"
+                }
+              ],
+              [
+                "Electric; 33,000 km; November 2024 registration"
+              ],
+              [
+                "Battery identity, diagnostic method, charging evidence and the car's present equipment"
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "BYD Qin PLUS DM-i 2023 Champion DM-i 120km Beyond",
+                  "href": "/used-cars/byd/qin-plus-dm-i/"
+                }
+              ],
+              [
+                "Plug-in hybrid; 56,000 km; March 2023 registration"
+              ],
+              [
+                "Combustion-engine checks together with battery, electric-drive and charging assessment"
+              ]
+            ],
+            [
+              [
+                {
+                  "text": "Toyota bZ3X 2025 520Pro LiDAR",
+                  "href": "/used-cars/toyota/bz3x/"
+                }
+              ],
+              [
+                "Electric; 200 km; August 2026 registration"
+              ],
+              [
+                "Registration timeline, exact offered version, battery evidence and the applicable export file"
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "For the two petrol sedans, a meaningful report describes what the inspector could establish about the vehicle's operation. It should retain the test conditions and any restrictions. The AION and bZ3X add battery and charging questions, while the Qin PLUS needs a brief covering both its engine and electrified systems. A single generic description of a vehicle as mechanically sound does not explain that work."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "The published odometer readings also illustrate different histories to investigate. A higher-mileage car may have a detailed service trail; a low-mileage car may need an explanation of storage, registration and limited use. Read the evidence together instead of choosing the smallest number and assuming the buying decision is complete."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Match identity across the car offer and documents",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": [
+            "Start the vehicle file with the full VIN shown on the physical car and the records associated with the offer. Ask for readable photographs of the relevant vehicle identifiers, registration details and current odometer, with dates and enough context to link them to the inspected unit. Keep the original files as well as any translated summary."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Compare that identity with the quotation, inspection report and vehicle schedule. Check the model, version, powertrain and equipment description at the same time. A model-year label does not by itself identify the complete version; it is also separate from production and first-registration dates. Where a difference affects the intended import route, obtain the original record that resolves it."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Identify the companies involved in the transaction. The inspector's identity, the contracting seller and the payment recipient serve different purposes. A company document can help establish who is offering a service, but it does not establish the condition of a particular vehicle. Conversely, photographs of a real car do not by themselves explain who is entitled to contract for its sale or receive payment."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Before a material payment, make sure the payment request refers to the agreed contract and vehicle schedule. If the recipient or instructions change, verify the change through an established contact route and obtain the corresponding written record. Agree the payment milestones, currency and release conditions for the order itself; there is no reason to assume every used-car purchase should follow the same deposit percentage."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Reconstruct mileage and repair history from dated evidence",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": [
+            "Used car mileage verification begins with a sequence of dated readings. Request the current odometer photograph and any available service, inspection, registration or repair records that carry a distance entry. Arrange them chronologically and retain the source of each item. Ask the provider to explain conflicts, gaps and any reported instrument or control-unit replacement."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "A dated mileage timeline is more informative than a single odometer photograph when buying a used car. A steadily increasing sequence may support the account of the car's use, but it does not establish everything that happened between records. A recent clean document also does not erase an earlier conflict. Preserve both and obtain an explanation before deciding whether the evidence meets your buying standard."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "For a used car accident history check, combine accessible records with the agreed physical assessment. Ask the inspector to identify observed repairs, damaged areas, paint measurements if included and any parts of the structure that could not be accessed. The report should distinguish an observation from an inference about the cause or date of damage."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Avoid treating one measurement as a complete history. A paint reading applies to a measured place under a particular method; a diagnostic scan covers what the selected equipment could read at the time. Have the provider explain what the findings establish for this car and what requires further assessment. Your decision should follow the combined evidence and the conditions you agreed to accept."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "The purpose of history review is to choose a suitable vehicle at an understood preparation cost. A documented cosmetic repair may be acceptable to one dealer and outside another fleet's purchasing standard. Decide that before negotiations become focused on a small price reduction. Where the underlying condition remains unclear, an attractive discount does not supply the missing explanation."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Add the right checks for electric and plug-in hybrid cars",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": [
+            "Used electric cars from China need a battery assessment that can be connected to the actual vehicle. Ask for the VIN, test date, odometer, fitted battery identification where available and relevant repair or replacement records. Then establish what the reported metric means and how it was obtained. A diagnostic estimate, an energy measurement and a dashboard display can answer different questions."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "A used EV battery health check should explain the metric, reference and test conditions behind its result. If a report uses a state-of-health percentage, request its baseline and method before comparing it with another car. Keep the testing provider's limitations with the result. Do not convert an unexplained percentage into a promise about future range or service life."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "The ",
+            {
+              "text": "used EV battery-report guide",
+              "href": "/export-services/buying-guide/used-ev-battery-report/"
+            },
+            " explains how to discuss these records with a qualified provider. For the AION S reference, this is more useful to the purchase than treating an unlabelled range entry as a current driving capability. For the bZ3X, a low odometer reading still leaves the need to establish the fitted version and obtain appropriate battery evidence."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Record charging separately from battery condition. Ask which AC or DC test was completed, which charger was used, the starting and ending charge levels where recorded, and any interruption or limitation. A successful session supports a conclusion about that tested arrangement. The destination's charging equipment still needs to be reviewed against the actual vehicle's inlets and supported charging specification."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "For the Qin PLUS DM-i, include the combustion engine, fuel system, electric drive and charging arrangement in the agreed scope. Ask the provider how the available test will assess the interaction of the systems and what cannot be established during a short inspection. The appeal of a plug-in hybrid should be supported by a workable charging and service plan, not by checking only the petrol side because the vehicle can run on fuel."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Discuss after-sales support while the vehicle file is open. Identify who can diagnose a fault locally, obtain the needed parts and handle an agreed claim. Any warranty should be confirmed for the actual VIN, use and destination in writing. Those commercial terms belong beside the condition evidence because they affect what the buyer can do after delivery."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Turn findings into an approval record",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": [
+            "Use a short decision log so the inspection produces actions. Keep the original finding, supporting evidence, agreed remedy and the person responsible for approving completion. This is particularly valuable when several vehicles are being prepared at the same time and photographs arrive through different conversations."
+          ]
+        },
+        {
+          "type": "table",
+          "headings": [
+            [
+              {
+                "text": "Finding or missing evidence",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Decision to record",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Evidence to retain before release",
+                "bold": true
+              }
+            ]
+          ],
+          "rows": [
+            [
+              [
+                "Cosmetic defect within the agreed buying standard"
+              ],
+              [
+                "Accept as described or agree a price adjustment"
+              ],
+              [
+                "Location, photographs and the buyer's written decision"
+              ]
+            ],
+            [
+              [
+                "Repair included in the offer"
+              ],
+              [
+                "Define the work and arrange a check of the affected item"
+              ],
+              [
+                "Original finding, repair record and dated follow-up result"
+              ]
+            ],
+            [
+              [
+                "Important function not tested"
+              ],
+              [
+                "Arrange the missing assessment or decide explicitly whether to accept the gap"
+              ],
+              [
+                "Reason it was not tested and the subsequent instruction"
+              ]
+            ],
+            [
+              [
+                "Unexplained identity or document mismatch"
+              ],
+              [
+                "Hold approval until the records can be reconciled"
+              ],
+              [
+                "Corrected documents and the evidence explaining the difference"
+              ]
+            ],
+            [
+              [
+                "Battery or structural concern requiring specialist assessment"
+              ],
+              [
+                "Obtain the qualified provider's next-step recommendation before purchase approval"
+              ],
+              [
+                "Findings, assessment scope and the buyer's final decision"
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "For a batch, specify which checks apply to every VIN and which deeper checks, if any, use an agreed sampling approach. A report on one selected car should not be described as evidence of the condition of every vehicle. If a sampled check identifies a concern, agree whether the scope should expand and how the remaining cars will be handled."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "After a repair, verify the outcome that matters to the buyer. A receipt confirms a billed activity; the follow-up assessment should address whether the agreed problem has been resolved. Keep both records. If the car has moved or accumulated additional distance since inspection, retain the updated reading and handover condition instead of overwriting the earlier report."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Confirm the export file and the destination file separately",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": [
+            "Used car export documents should connect the approved vehicle to the exporter, invoice, inspection and transport records. Ask the exporter which documents apply to the proposed route and compare the vehicle identifiers across drafts before shipment. Give the receiving broker the same configuration and registration information so the destination review uses the actual car being purchased."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Registration timing needs particular attention for recently registered vehicles. The ",
+            {
+              "text": "Chinese notice on further strengthening used-car export management",
+              "href": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=104081"
+            },
+            " sets an additional document requirement from 1 January 2026 for relevant export applications involving vehicles within 180 days of registration, including day 180. It requires a manufacturer-issued, stamped after-sales service confirmation covering specified vehicle, destination and service information; the notice also addresses earlier transfer-for-export cases separately."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Ask the exporter how that requirement applies to the offered vehicle and application date. The bZ3X catalogue reference illustrates why a low-mileage, recently registered car needs its registration timeline checked. Its listing alone does not establish that the necessary manufacturer documentation exists or that the vehicle is available through a particular export route."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Used car import requirements then belong to the destination country and intended procedure. Have the local importer confirm vehicle-age treatment, steering position, required approvals, customs classification and road-registration requirements for the actual configuration. The export file and local registration answer should be kept together, while their different responsibilities remain clear. Use the ",
+            {
+              "text": "vehicle document checklist",
+              "href": "/export-services/buying-guide/car-import-documents-checklist/"
+            },
+            " to organise that exchange."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Approve handover against the same vehicle file",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": [
+            "Before the final release decision, bring the evidence back to one record per car: accepted quotation, identity, inspection, agreed repairs, unresolved items, payment instructions and document drafts. Ask for a dated handover record close to dispatch so the buyer can compare the approved unit with the vehicle being delivered to the transport chain."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "The final release decision should refer to the same VIN and condition record that supported the purchase approval. Record any change in mileage, visible condition, keys or included accessories and obtain an explanation where it affects the agreement. When the car arrives, use the departure file alongside the ",
+            {
+              "text": "arrival checklist",
+              "href": "/export-services/buying-guide/vehicle-arrival-checklist/"
+            },
+            " to identify what needs to be raised promptly."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": [
+            "Send KEEYAK Auto the models, quantity and destination together with the inspection questions that decide your purchase. Our ",
+            {
+              "text": "sourcing and inspection team",
+              "href": "/export-services/sourcing-inspection/"
+            },
+            " can discuss the appropriate coordination and evidence requirements for the order. A clear brief gives the seller, inspector and buyer a shared basis for selecting the car, resolving findings and agreeing release."
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "used-car catalogue",
+      "href": "/used-cars/"
+    },
+    {
+      "label": "inspection planning guide",
+      "href": "/export-services/buying-guide/inspect-a-used-car-from-china/"
+    },
+    {
+      "label": "SGS describes its used-vehicle inspection process",
+      "href": "https://www.sgs.com/en-us/services/used-vehicle-inspection"
+    },
+    {
+      "label": "Volkswagen Lavida 2023 Revised 1.5L Automatic Enjoy",
+      "href": "/used-cars/volkswagen/lavida/"
+    },
+    {
+      "label": "Changan Eado PLUS 2020 Blue Core NE 1.4T GDI DCT Flagship",
+      "href": "/used-cars/changan/eado-plus/"
+    },
+    {
+      "label": "AION S 2023 Mei 580 LFP",
+      "href": "/used-cars/aion/s/"
+    },
+    {
+      "label": "BYD Qin PLUS DM-i 2023 Champion DM-i 120km Beyond",
+      "href": "/used-cars/byd/qin-plus-dm-i/"
+    },
+    {
+      "label": "Toyota bZ3X 2025 520Pro LiDAR",
+      "href": "/used-cars/toyota/bz3x/"
+    },
+    {
+      "label": "used EV battery-report guide",
+      "href": "/export-services/buying-guide/used-ev-battery-report/"
+    },
+    {
+      "label": "Chinese notice on further strengthening used-car export management",
+      "href": "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=104081"
+    },
+    {
+      "label": "vehicle document checklist",
+      "href": "/export-services/buying-guide/car-import-documents-checklist/"
+    },
+    {
+      "label": "arrival checklist",
+      "href": "/export-services/buying-guide/vehicle-arrival-checklist/"
+    },
+    {
+      "label": "sourcing and inspection team",
+      "href": "/export-services/sourcing-inspection/"
+    },
+    {
+      "label": "Analog Devices SOC and SOH estimation methods",
+      "href": "https://www.analog.com/en/resources/technical-articles/a-closer-look-at-state-of-charge-and-state-health-estimation-tech.html"
+    }
+  ]
+}

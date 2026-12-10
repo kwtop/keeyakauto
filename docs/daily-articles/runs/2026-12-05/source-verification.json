@@ -1,0 +1,85 @@
+{
+  "verifiedOn": "2026-12-05",
+  "scope": "Load-bearing claims rechecked against primary sources; catalogue examples checked against the current full local build. Costs remain explicitly hypothetical.",
+  "checks": [
+    {
+      "claim": "HEV/PHEV/BEV operation and fleet charging planning",
+      "sources": [
+        "https://afdc.energy.gov/vehicles/electric-basics-hev",
+        "https://afdc.energy.gov/vehicles/electric-basics-phev",
+        "https://afdc.energy.gov/vehicles/electric-basics-ev",
+        "https://afdc.energy.gov/vehicles/electric-fleets"
+      ],
+      "result": "Confirmed; softened universal range wording and replaced general uncharged-PHEV claim with version-specific comparison."
+    },
+    {
+      "claim": "Company identity, representative authority, independent verification of changed payee",
+      "sources": [
+        "https://scjgj.beijing.gov.cn/zwxx/scjgdt/202503/t20250324_4041940.html",
+        "https://www.deleguescommerciaux.gc.ca/en/market-industry-info/search-country-region/country/canada-china-export/conducting-due-diligence.html",
+        "https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/business-email-compromise"
+      ],
+      "result": "Confirmed; company registration is not evidence of ownership of a specific vehicle."
+    },
+    {
+      "claim": "2024 China used-car export framework",
+      "sources": [
+        "https://www.mofcom.gov.cn/zfxxgk/gkml/art/2024/art_79f6d1fc5871472ea2ddae704b1173b2.html"
+      ],
+      "result": "Confirmed scope limited to used cars. Current order and destination requirements still require transaction-specific confirmation."
+    },
+    {
+      "claim": "40ft standard and high cube example dimensions",
+      "sources": [
+        "https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container/40-standard.html",
+        "https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container/40-standard-high-cube.html"
+      ],
+      "result": "Confirmed length and stated door/height dimensions; manufacturer variations retained."
+    },
+    {
+      "claim": "Carrier-specific used BEV acceptance and SOC",
+      "sources": [
+        "https://cdn.sanity.io/files/g0ncfkgq/production/cc33a5165ee4cab24abdbc93de662f1af0cc8b17.pdf",
+        "https://cargohandlinginstruction.walleniuswilhelmsen.com/cargo-operations/alternative-fuel-vehicles-units-afv/used-alternative-fuel-vehicles/general-customer-instruction-for-shipping-of-used-afv-both-cars-trucks-and-h-h-draft",
+        "https://www.maersk.com/news/articles/2026/10/19/booking-vehicles-for-container-transport"
+      ],
+      "result": "Confirmed Hoegh used BEV exclusion, WalWil general exclusion with special inspection/load-port approval exception and used PHEV maximum50%, Maersk recommendation30% or less and damaged battery/flood/loose battery exclusions."
+    },
+    {
+      "claim": "Cancellation terms depend on product, timing and origin",
+      "sources": [
+        "https://www.hapag-lloyd.com/en/services-information/operational-updates/updates/2026/09/ops-updates-asia-week37.html"
+      ],
+      "result": "Primary advisory exists dated September9,2026. No generic cancellation deadline published."
+    },
+    {
+      "claim": "Diagnostic coverage is device/vehicle/year/function specific",
+      "sources": [
+        "https://support.autel.com/support/solutions/articles/8000123076-faq-for-diagnostic-device-ou-testing",
+        "https://www.hse.gov.uk/MVR/topics/electric-hybrid.htm"
+      ],
+      "result": "Confirmed coverage selection and competence requirements; no local accreditation or programming guarantee asserted."
+    },
+    {
+      "claim": "Parts by VIN and replacement references",
+      "sources": [
+        "https://bydeurope-support.freshdesk.com/support/solutions/articles/79000148064-dms-spare-parts-external-ordering-training"
+      ],
+      "result": "Confirmed explicit VIN preference and model-specific part differences. Does not grant independent importer system access."
+    },
+    {
+      "claim": "Software depends on model, provider, network and region; lawful owner binding",
+      "sources": [
+        "https://www.mgmotor.be/fr/privacy-notice/ismart",
+        "https://www.byd.com/eu/ownership/app-community"
+      ],
+      "result": "Confirmed provider/network dependencies and BYD one-owner binding scope. No China-market overseas app guarantee asserted."
+    }
+  ],
+  "arithmetic": "Five-car450000km worked example, fee subtotals82600/82500 and loading dimensions arithmetic independently recalculated.",
+  "editorialChanges": [
+    "Range factors can reduce range instead of always reduce range.",
+    "Uncharged PHEV compared by exact depleted-battery consumption and acquisition cost instead of universal heavier/dearer claim."
+  ],
+  "sourceFilesUnmodified": true
+}

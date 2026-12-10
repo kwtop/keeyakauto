@@ -3,24 +3,24 @@ import {innerGuideImage} from '../../data/innerGuideImages';
 // Illustrative reading aids only; these scenes do not establish a transaction or record.
 export const recordsScene = {
   ...innerGuideImage('quotation-desk'),
-  alt:'AI-generated purchasing still life with blank papers, a vehicle key and a Toyota Camry outside a sunlit pavilion; not transaction records',
+  alt:'A blank sheet and a car key on a desk, with a silver sedan outside',
   caption:''
 };
 
 export const shippingLandscape = {
   ...innerGuideImage('port-overview'),
-  alt:'AI-generated Toyota Camry at a sunlit coastal vehicle terminal; not a company shipment',
+  alt:'A silver sedan at a port with a vehicle carrier and hills in the background',
   caption:''
 };
 
 export const reviewScene = {
   ...siteImage('guide-quotation'),
-  alt:'AI-edited illustration of blank quotation papers, a key and Toyota RAV4 outside an urban meeting space; not transaction evidence',
+  alt:'A notebook and a car key on a table, with a white SUV outside',
   caption:''
 };
 
 export const cabinScene = {
   ...innerGuideImage('cabin-detail'),
-  alt:'AI-generated sunlit passenger-car cabin with ivory upholstery; not an exact vehicle configuration',
+  alt:'Ivory front seats and centre console seen through an open car door',
   caption:''
 };

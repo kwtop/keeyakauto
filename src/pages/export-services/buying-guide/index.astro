@@ -5,22 +5,28 @@ import {trustMedia} from '../../../data/trustMedia';
 import {buyingGuideCategories, buyingGuideInquiry, buyingGuideUpdated, guideEntryHref} from '../../../data/buyingGuideLibrary';
 import {destinationGuides, destinationRegions, countryGuidePath} from '../../../data/destinationGuides';
 import {guideImageRoot, guideImageAlt, type GuideImage} from '../../../data/guideEditorial';
+import {usedCarVerificationArticle, vehicleBuyingArticleFor} from '../../../data/vehicleBuyingArticles';
+import {localeFromPath} from '../../../i18n/locale';
+import {isWithdrawnGuideHref} from '../../../data/guidePublication';
 import '../../../styles/buying-guide-library.css';
 import '../../../styles/buying-guide-hub.css';
 
 const title = 'Buying cars from China: a guide for importers';
-const description = 'Guides to buying and importing cars from China: costs, inspection, shipping, documents and country requirements for Latin America and North Africa.';
+const description = 'Guides to buying and importing cars from China: quotes, costs, model selection, inspection, shipping and after-sales support.';
+const revision = usedCarVerificationArticle && vehicleBuyingArticleFor(usedCarVerificationArticle, localeFromPath(Astro.url.pathname));
+const entryTitle = (entry: {slug: string; title: string}) => revision && revision.slug === entry.slug ? revision.title : entry.title;
 const cover = trustMedia('buying-guide-multibrand');
+const countries = destinationGuides.filter(guide => !isWithdrawnGuideHref(countryGuidePath(guide.slug)));
 const countryFlags: Record<string, string> = {
   bolivia:'bo', peru:'pe', chile:'cl', colombia:'co', ecuador:'ec', mexico:'mx',
   algeria:'dz', morocco:'ma', tunisia:'tn', egypt:'eg',
 };
 const collection = [
-  ...buyingGuideCategories.flatMap(category => category.entries.map(entry => ({name: entry.title, url: guideEntryHref(entry)}))),
-  ...destinationGuides.map(guide => ({name: guide.title, url: countryGuidePath(guide.slug)})),
+  ...buyingGuideCategories.flatMap(category => category.entries.map(entry => ({name: entryTitle(entry), url: guideEntryHref(entry)}))),
+  ...countries.map(guide => ({name: guide.title, url: countryGuidePath(guide.slug)})),
 ];
 const featured: {slug: string; title: string; image: GuideImage}[] = [
-  {slug: 'exw-fob-cif-car-shipping', title: 'Compare FOB & CIF', image: 'ports'},
+  {slug: 'request-wholesale-car-quote', title: 'Prepare a wholesale quote request', image: 'quote'},
   {slug: 'calculate-car-landed-cost', title: 'Calculate landed cost', image: 'quote'},
   {slug: 'inspect-a-used-car-from-china', title: 'Inspect a used car', image: 'inspection'},
 ];
@@ -38,12 +44,12 @@ const featuredGuides = featured.map(item => {
         <h1>{title}</h1>
         <div class="guide-library-browse">
           <a class="tc-button" href="#guide-topics">Browse the guides</a>
-          <a class="guide-market-link" href="#country-guides">Browse by country</a>
+          {countries.length > 0 && <a class="guide-market-link" href="#country-guides">Browse by country</a>}
         </div>
       </div>
       <div class="guide-library-cover">
         <img src={cover.src} srcset={cover.srcset} sizes="(max-width: 699px) calc(100vw - 40px), (max-width: 1440px) 52vw, 720px"
-          width={cover.width} height={cover.height} alt={cover.alt} fetchpriority="high" decoding="async" data-asset-kind={cover.kind}/>
+          width={cover.width} height={cover.height} alt={cover.alt} fetchpriority="high" decoding="async"/>
       </div>
     </header>
     <ul class="guide-featured" aria-label="Featured buying guides" role="list">
@@ -54,8 +60,8 @@ const featuredGuides = featured.map(item => {
             <div class="guide-featured-photo">
               <img src={image + '-640.webp'} srcset={`${image}-640.webp 640w, ${image}-960.webp 960w, ${image}-1440.webp 1440w`}
                 sizes="(max-width: 699px) calc(100vw - 50px), (max-width: 1440px) 30vw, 420px"
-                width="1440" height="960" alt={'AI-generated illustration: ' + guideImageAlt[guide.image]}
-                loading="lazy" decoding="async" data-asset-kind="illustration" data-sitemap-image={image + '-1440.webp'}/>
+                width="1440" height="960" alt={guideImageAlt[guide.image]}
+                loading="lazy" decoding="async" data-sitemap-image={image + '-1440.webp'}/>
             </div>
             <span class="guide-featured-title">{guide.title}</span>
           </a>
@@ -72,7 +78,7 @@ const featuredGuides = featured.map(item => {
               {category.entries.map(entry => (
                 <li id={entry.anchors?.[0]}>
                   {entry.anchors?.slice(1).map(anchor => <span class="guide-legacy-anchor" id={anchor} aria-hidden="true"></span>)}
-                  <a href={guideEntryHref(entry)}>{entry.title}</a>
+                  <a href={guideEntryHref(entry)}>{entryTitle(entry)}</a>
                 </li>
               ))}
             </ul>
@@ -80,14 +86,14 @@ const featuredGuides = featured.map(item => {
         ))}
       </div>
     </section>
-    <section class="guide-country-section" id="country-guides" aria-labelledby="country-guides-title">
+    {countries.length > 0 && <section class="guide-country-section" id="country-guides" aria-labelledby="country-guides-title">
       <h2 id="country-guides-title">Country guides</h2>
       <div class="guide-country-regions">
-        {destinationRegions.map((region, index) => (
+        {destinationRegions.filter(region => countries.some(guide => guide.region === region)).map((region, index) => (
           <section class="guide-country-region" aria-labelledby={'country-region-' + index}>
             <h3 id={'country-region-' + index}>{region}</h3>
             <ul class:list={['guide-country-links', {'guide-country-links--three':region === 'Latin America'}]} role="list">
-              {destinationGuides.filter(guide => guide.region === region).map(guide => (
+              {countries.filter(guide => guide.region === region).map(guide => (
                 <li>
                   <a href={countryGuidePath(guide.slug)}>
                     {countryFlags[guide.slug] && <img class="guide-country-flag" src={'/images/country-flags/' + countryFlags[guide.slug] + '.svg'} width="36" height="27" alt="" loading="lazy" decoding="async"/>}
@@ -99,7 +105,7 @@ const featuredGuides = featured.map(item => {
           </section>
         ))}
       </div>
-    </section>
+    </section>}
     <section class="guide-library-footer" id="buying-inquiry" aria-labelledby="guide-market-title">
       <h2 id="guide-market-title">Discuss your vehicle order</h2>
       <div class="guide-library-actions">

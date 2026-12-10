@@ -37,9 +37,11 @@ for (const [pathname, page] of Object.entries(pages)) {
   assert.equal(encode(body).length, page.tokens, pathname + ': actual response token count');
   assert.match(body, /^---\ntitle: /);
   assert.match(body, /^# .+/m, pathname + ': missing H1');
-  const content = body.split('## Structured data')[0];
+  const schemaHeading = pathname.startsWith('/es/') ? '\n## Datos estructurados\n\n' : '\n## Structured data\n\n';
+  const schemaStart = body.lastIndexOf(schemaHeading);
+  const content = schemaStart < 0 ? body : body.slice(0, schemaStart);
   assert.doesNotMatch(content, /<\/?(?:html|head|script|style|svg|nav|footer|table)\b/i, pathname + ': raw layout HTML');
-  const structured = body.match(/## Structured data\n\n```json\n([\s\S]+)\n```\n$/);
+  const structured = schemaStart < 0 ? null : body.slice(schemaStart + schemaHeading.length).match(/^```json\n([\s\S]+)\n```\n$/);
   if (htmlBody.includes('application/ld+json')) assert(structured, pathname + ': JSON-LD missing');
   if (structured) JSON.parse(structured[1]);
   report.pages.push({pathname, status: markdown.status, htmlBytes: Buffer.byteLength(htmlBody), markdownBytes: Buffer.byteLength(body), tokens: page.tokens});

@@ -3,7 +3,9 @@ import {siteEntities} from '../data/siteStructuredData';
 import Header from '../components/home-autohaus/Header.astro';
 import Footer from '../components/home-autohaus/Footer.astro';
 import Measurement from '../components/Measurement.astro';
+import LocaleAlternates from '../components/LocaleAlternates.astro';
 import {homeHero} from '../data/homeHero';
+import {localeFromPath} from '../i18n/locale';
 import '../styles/global.css';
 import '../styles/home-autohaus.css';
 import '../styles/home-compact.css';
@@ -18,11 +20,12 @@ const canonical=new URL(Astro.url.pathname,Astro.site).href;
 const socialImage=new URL(homeHero('hero-desktop').src,Astro.site).href;
 ---
 <!doctype html>
-<html lang="en"><head>
+<html lang={localeFromPath(Astro.url.pathname)}><head>
  <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
  <meta name="theme-color" content="#ffffff"/><meta name="robots" content="index,follow,max-image-preview:large"/>
  <meta name="description" content={description}/>
  <link rel="canonical" href={canonical}/>
+ <LocaleAlternates {canonical}/>
  <meta property="og:url" content={canonical}/><meta property="og:type" content="website"/><meta property="og:title" content={`${title} | KEEYAK Auto`}/><meta property="og:description" content={description}/><meta property="og:image" content={socialImage}/>
  <link rel="icon" href="/favicon.png" type="image/png" sizes="256x256"/>
  <link rel="preload" href="/fonts/InterDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin/>

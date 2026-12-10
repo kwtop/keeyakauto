@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-05T02:20:36.097Z",
+  "browser": "in-app browser",
+  "widths": [
+    1280,
+    390
+  ],
+  "pages": [
+    {
+      "href": "/guides/comparisons/new-cars-for-company-fleets/",
+      "horizontalOverflow": false,
+      "brokenArticleImages": 0
+    },
+    {
+      "href": "/es/guides/comparisons/new-cars-for-company-fleets/",
+      "horizontalOverflow": false,
+      "brokenArticleImages": 0
+    },
+    {
+      "href": "/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "horizontalOverflow": false,
+      "brokenArticleImages": 0
+    },
+    {
+      "href": "/es/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "horizontalOverflow": false,
+      "brokenArticleImages": 0
+    },
+    {
+      "href": "/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "horizontalOverflow": false,
+      "brokenArticleImages": 0
+    },
+    {
+      "href": "/es/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "horizontalOverflow": false,
+      "brokenArticleImages": 0
+    },
+    {
+      "href": "/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "horizontalOverflow": false,
+      "brokenArticleImages": 0
+    },
+    {
+      "href": "/es/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "horizontalOverflow": false,
+      "brokenArticleImages": 0
+    }
+  ],
+  "visualReview": "Desktop hero, Spanish mobile article and cost table reviewed; mobile table labels and values visible. Viewport reset."
+}

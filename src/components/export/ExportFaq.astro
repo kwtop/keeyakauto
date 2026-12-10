@@ -59,7 +59,7 @@ const schema={'@context':'https://schema.org','@type':'FAQPage',mainEntity:expor
       if(!term)searching=false;
       groups.forEach(group=>{group.hidden=!Array.from(group.querySelectorAll<HTMLDetailsElement>('details')).some(item=>!item.hidden);});
       clear.hidden=!term;status.hidden=!term;empty.hidden=count>0;
-      status.textContent=count===1?'1 question matches your search.':`${count} questions match your search.`;
+      status.textContent=document.documentElement.lang.startsWith('es')?(count===1?'1 pregunta coincide con su búsqueda.':`${count} preguntas coinciden con su búsqueda.`):count===1?'1 question matches your search.':`${count} questions match your search.`;
     };
     const reset=()=>{input.value='';update();};
     input.addEventListener('input',update);

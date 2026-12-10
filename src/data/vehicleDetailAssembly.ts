@@ -48,3 +48,9 @@ export function assembleVehicleDetails(vehicle:Vehicle):Vehicle {
     seats:preferred.seats,
   }:{})};
 }
+
+// Editorial image notes stay in the source data. Detail pages use only the gallery.
+export function vehicleDetailForDisplay(vehicle: Vehicle): Vehicle {
+  const {presentationImage, gallery, ...detail} = vehicle;
+  return {...detail, gallery: gallery?.map(({note, ...photo}) => photo)};
+}

@@ -1,0 +1,376 @@
+{
+  "verifiedAt": "2026-12-10T09:59:37.894Z",
+  "origin": "http://127.0.0.1:8791",
+  "results": [
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/car-import-documents-checklist/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/car-import-documents-checklist/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/car-order-payment-and-changes/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/car-order-payment-and-changes/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/car-warranty-and-after-sales/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/car-warranty-and-after-sales/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/check-car-import-eligibility/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/check-car-import-eligibility/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/compare-car-export-quotes/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/compare-car-export-quotes/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/countries/algeria/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/countries/algeria/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/countries/bolivia/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/countries/bolivia/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/countries/chile/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/countries/chile/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/countries/colombia/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/countries/colombia/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/countries/ecuador/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/countries/ecuador/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/countries/egypt/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/countries/egypt/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/countries/mexico/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/countries/mexico/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/countries/morocco/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/countries/morocco/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/countries/peru/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/countries/peru/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/countries/tunisia/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/countries/tunisia/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/exw-fob-cif-car-shipping/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/exw-fob-cif-car-shipping/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/how-to-buy-cars-from-china/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/how-to-buy-cars-from-china/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/new-vs-used-cars/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/new-vs-used-cars/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/used-ev-battery-report/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/used-ev-battery-report/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/export-services/buying-guide/vehicle-arrival-checklist/",
+      "status": 404
+    },
+    {
+      "kind": "withdrawn",
+      "route": "/es/export-services/buying-guide/vehicle-arrival-checklist/",
+      "status": 404
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/byd-export-supplier/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/byd-export-supplier/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/calculate-car-landed-cost/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/calculate-car-landed-cost/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/changan-version-verification/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/changan-version-verification/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/chinese-ev-charging-standards/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/chinese-ev-charging-standards/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/geely-china-software-parts-warranty/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/geely-china-software-parts-warranty/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/inspect-a-used-car-from-china/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/inspect-a-used-car-from-china/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/phev-fleet-running-costs/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/phev-fleet-running-costs/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/request-wholesale-car-quote/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/request-wholesale-car-quote/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/volkswagen-cars-china-procurement/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/volkswagen-cars-china-procurement/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/export-services/buying-guide/wuling-passenger-car-selection/",
+      "status": 200
+    },
+    {
+      "kind": "retained",
+      "route": "/es/export-services/buying-guide/wuling-passenger-car-selection/",
+      "status": 200
+    }
+  ]
+}

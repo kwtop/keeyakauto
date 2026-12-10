@@ -1,3 +1,4 @@
+import {useSiteCopy, localizable} from "../../i18n/react";
 import BrandLogo from '../BrandLogo';
 import {useEffect,useState} from 'react';
 import {Battery,CalendarCheck,CalendarDays,CarFront,Cog,Cylinder,Fuel,Gauge,PlugZap,Route,UsersRound,Zap,type LucideIcon} from 'lucide-react';
@@ -54,10 +55,11 @@ const usedMetricIcons: Partial<Record<string,LucideIcon>> = {
 };
 function safeResultsPath(from:string|null,origin:string){
  if(!from||!from.startsWith('/')||from.startsWith('//'))return '';
- try{const url=new URL(from,origin);return url.origin===origin&&/^\/(new-cars|used-cars)\/(?:page\/\d+\/|[a-z0-9-]+\/)?$/.test(url.pathname)?url.pathname+url.search+'#vehicle-results':'';}catch{return '';}
+ try{const url=new URL(from,origin);return url.origin===origin&&/^\/(?:es\/)?(new-cars|used-cars)\/(?:page\/\d+\/|[a-z0-9-]+\/)?$/.test(url.pathname)?url.pathname+url.search+'#vehicle-results':'';}catch{return '';}
 }
 
-export default function VehicleDetailPage({vehicle,sourcePath,related=noRelated,editorialFocus}:Props){
+function VehicleDetailPage({vehicle,sourcePath,related=noRelated,editorialFocus}:Props){
+ const {href: localeHref, spanish, t} = useSiteCopy();
  const isNew=vehicle.kind==='new';
  const modelReference=manufacturerReferences[vehicle.brandSlug+'/'+vehicle.slug];
  const variants=isNew?selectableVehicleVariants(vehicle,modelReference?.specs.length?modelReference.variantId:undefined):vehicle.variants??[];
@@ -87,7 +89,7 @@ export default function VehicleDetailPage({vehicle,sourcePath,related=noRelated,
  const seats=unlisted?null:selected?selected.seats:vehicle.seats;
  const official=isNew&&selected?.id===modelReference?.variantId?modelReference:undefined;
  const displayedSpecs=selected?.technicalReference?.status!=='documented'&&official?official.specs:specs;
- const metrics=isNew?summaryMetrics(displayedSpecs,powertrain,seats,year):usedSummaryMetrics(vehicle);
+ const metrics=isNew?summaryMetrics(displayedSpecs,powertrain,seats,year):usedSummaryMetrics(vehicle,spanish);
  const compareOptions=variants.filter(v=>v.id!==selected?.id);
  const other=compareOptions.find(v=>v.id===comparisonId)??compareOptions.find(v=>v.technicalReference?.status==='documented'&&v.powertrain!==selected?.powertrain)??compareOptions.find(v=>v.technicalReference?.status==='documented')??compareOptions[0];
  const quoteParams=new URLSearchParams({model:vehicle.name,kind:vehicle.kind,brand:vehicle.brand,year,powertrain,variant:variantId,trim:selected?.name??'',source:sourcePath});
@@ -101,8 +103,12 @@ export default function VehicleDetailPage({vehicle,sourcePath,related=noRelated,
  const quoteHref='/quote/?'+quoteParams.toString();
  const modelName=vehicle.modelName&&!/^[79]$/.test(vehicle.modelName)?vehicle.modelName:vehicle.name;
  const category=vehicleCategory(vehicle),known=(value:string)=>value&&value!=='To confirm'?value:'';
- const subtitle=(isNew||!vehicle.usedRecord?.trim?[known(year),category&&vehicleCategoryLabel(category),known(powertrain)&&powertrainLabel(powertrain)]:[vehicle.usedRecord.trim]).filter(Boolean).join(' · ');
- const whatsappHref=company.whatsapp+'?text='+encodeURIComponent(`Hello KEEYAK, I'm interested in the ${vehicle.kind==='used'?'used ':''}${vehicle.name}${selected?.name?` (${selected.name})`:''}.`);
+ const subtitle=(isNew||!vehicle.usedRecord?.trim?[known(year),category&&t(vehicleCategoryLabel(category)),known(powertrain)&&t(powertrainLabel(powertrain))]:[vehicle.usedRecord.trim]).filter(Boolean).join(' · ');
+ const whatsappModel=vehicle.name+(selected?.name?` (${selected.name})`:'');
+ const whatsappMessage=spanish
+  ? `Hola, KEEYAK. Me interesa el ${whatsappModel}${isNew?'':' usado'}.`
+  : `Hello KEEYAK, I'm interested in the ${isNew?'':'used '}${whatsappModel}.`;
+ const whatsappHref=company.whatsapp+'?text='+encodeURIComponent(whatsappMessage);
  function chooseVariant(id:string){setVariantId(id);const url=new URL(window.location.href);url.searchParams.set('variant',id);window.history.pushState({},'',url.pathname+url.search+url.hash);}
  return <div className={'vehicle-design vehicle-design--'+vehicle.kind}>
   <section id="model-overview" className="vd-overview" data-core-module="overview" aria-labelledby="vd-model-title">
@@ -112,22 +118,22 @@ export default function VehicleDetailPage({vehicle,sourcePath,related=noRelated,
      <h1 id="vd-model-title" className="vd-title brand-title brand-title--page"><BrandLogo slug={vehicle.brandSlug} name={vehicle.brand}/><span>{vehicle.name}</span></h1>
      {subtitle&&<p className="vd-subtitle">{subtitle}</p>}
     </div>
-    {isNew&&variants.length>0&&<label className="vd-version" htmlFor="vehicle-source-version">Select version<VersionSelect id="vehicle-source-version" value={variantId} onChange={chooseVariant} variants={variants} unlisted={unlisted}/></label>}
-    <dl className="vd-metrics" aria-live="polite" aria-label="Selected model details">
+    {isNew&&variants.length>0&&<label className="vd-version" htmlFor="vehicle-source-version">{t("Select version")}<VersionSelect id="vehicle-source-version" value={variantId} onChange={chooseVariant} variants={variants} unlisted={unlisted}/></label>}
+    <dl className="vd-metrics" aria-live="polite" aria-label={t("Selected model details")}>
      {metrics.map(metric=>{
       const LabelIcon=isNew&&metric.field?newMetricIcons[metric.field]:usedMetricIcons[metric.label];
       return <div key={metric.field??metric.label} className={metric.value.length>17?'vd-metric--long':undefined}>
        <dt>
-        {LabelIcon?<span className="vd-metric-label"><LabelIcon size={16} strokeWidth={1.6} aria-hidden="true"/>{metric.label}</span>:metric.label}
-        {metric.note&&<span className="vd-metric-note">{metric.note}</span>}
+        {LabelIcon?<span className="vd-metric-label"><LabelIcon size={16} strokeWidth={1.6} aria-hidden="true"/>{t(metric.label)}</span>:t(metric.label)}
+        {metric.note&&<span className="vd-metric-note">{t(metric.note)}</span>}
        </dt>
-       <dd><MetricValue value={metric.label==='Powertrain'?powertrainLabel(metric.value):metric.value}/></dd>
+       <dd><MetricValue value={t(metric.label==='Powertrain'?powertrainLabel(metric.value):metric.value)}/></dd>
       </div>;
      })}
     </dl>
-    {unlisted&&<p className="vd-caution" role="status">This version is not listed. Choose a listed version or include the original version reference in your inquiry.</p>}
-    <div className="vd-summary-actions"><a className="vd-action" href={quoteHref}>{'Request a quote'}</a><a className="vd-action vd-action--whatsapp" href={whatsappHref} target="_blank" rel="noopener noreferrer"><img src="/images/brand/whatsapp.svg" width={18} height={18} alt=""/>Ask on WhatsApp</a></div>
-    {!isNew&&!vehicle.usedRecord&&<p className="vd-summary-footnote">This past third-party listing does not confirm KEEYAK stock. Ask for the VIN, current mileage and condition records for each car offered.</p>}
+    {unlisted&&<p className="vd-caution" role="status">{t("This version is not listed. Choose a listed version or include the original version reference in your inquiry.")}</p>}
+    <div className="vd-summary-actions"><a className="vd-action" href={localeHref(quoteHref)}>{t("Request a quote")}</a><a className="vd-action vd-action--whatsapp" href={localeHref(whatsappHref)} target="_blank" rel="noopener noreferrer"><img src="/images/brand/whatsapp.svg" width={18} height={18} alt=""/>{t("Ask on WhatsApp")}</a></div>
+    {!isNew&&!vehicle.usedRecord&&<p className="vd-summary-footnote">{t("This past third-party listing does not confirm KEEYAK stock. Ask for the VIN, current mileage and condition records for each car offered.")}</p>}
    </div>
   </section>
   <SectionNav name={vehicle.name} links={sectionLinks[vehicle.kind]} quoteHref={quoteHref} quoteLabel="Request a quote"/>
@@ -135,12 +141,14 @@ export default function VehicleDetailPage({vehicle,sourcePath,related=noRelated,
   <ProductGuide vehicle={vehicle} selected={selected} unlisted={unlisted} focus={editorialFocus}/>
   <BuyerChecks vehicle={vehicle} selected={selected} unlisted={unlisted}/>
   <OrderFAQ vehicle={vehicle} selected={selected} unlisted={unlisted} focus={editorialFocus}/>
-  <Inquiry modelName={modelName} version={isNew?(selected?.name||(unlisted?'Linked version to confirm':'')):vehicle.usedRecord?.trim||''} params={quoteParams} isNew={isNew} backHref={resultsPath||brandHref(vehicle.kind,vehicle.brandSlug)} backLabel={resultsPath?'Back to your results':'Browse '+vehicle.brand}/>
+  <Inquiry modelName={modelName} version={isNew?(selected?.name||(unlisted?t('Linked version to confirm'):'')):vehicle.usedRecord?.trim||''} params={quoteParams} isNew={isNew} backHref={resultsPath||brandHref(vehicle.kind,vehicle.brandSlug)} backLabel={resultsPath?t('Back to your results'):t('Browse {brand}', {brand:vehicle.brand})}/>
   {related.length>0&&<RelatedModels models={related}/>}
-  <noscript><style>{`.vd-select-control>.vd-select-value,.vd-select-chevron{display:none}.vd-select-control select{position:static;opacity:1;height:52px}.vd-select-control{padding:0}`}</style></noscript>
+  <noscript><style>{".vd-select-control>.vd-select-value,.vd-select-chevron{display:none}.vd-select-control select{position:static;opacity:1;height:52px}.vd-select-control{padding:0}"}</style></noscript>
  </div>;
 }
 function MetricValue({value}:{value:string}){
  const [main,...qualifiers]=value.split(' · '),unit=main.match(/^(.+?)\s+(L\/100 km|L|kWh|kW|N·m|km|min|PS)$/);
  return <><span className="vd-metric-number">{unit?<>{unit[1]} <span className="vd-metric-unit">{unit[2]}</span></>:main}</span>{qualifiers.length>0&&<span className="vd-metric-qualifier">{qualifiers.join(' · ')}</span>}</>;
 }
+
+export default localizable(VehicleDetailPage);

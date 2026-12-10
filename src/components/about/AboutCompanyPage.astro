@@ -3,15 +3,17 @@ import {Plus} from '@lucide/astro';
 import TrustLayout from '../../layouts/TrustLayout.astro';
 import AboutCompanyIntro from './AboutCompanyIntro.astro';
 import AboutCredentials from './AboutCredentials.astro';
-import AboutPhotograph from './AboutPhotograph.astro';
 import {trustPages} from '../../data/trustContent';
 import {companyProfile} from '../../data/company';
+import {companyEventsByRecency, eventHref} from '../../data/companyNews';
 import {aboutStudy} from '../../data/aboutLandingStudy';
 import {aboutPhoto} from '../../data/aboutPhotographs';
+import {storyMedia, trustMedia} from '../../data/trustMedia';
 import '../../styles/company-profile.css';
 const content=trustPages.company;
 const credentials=content.blocks.find(block=>block.credentials)!;
 const questions=aboutStudy.questions;
+const latestNews=companyEventsByRecency.slice(0,3);
 ---
 <TrustLayout title={content.title} description={content.description} group="about" label={content.label} image={aboutPhoto('office').src} modified={companyProfile.modified} {questions}>
  <div class="about-page">
@@ -19,15 +21,27 @@ const questions=aboutStudy.questions;
   <span id="company-services" class="ap-anchor" aria-hidden="true"></span>
   <span id="background" class="ap-anchor" aria-hidden="true"></span>
   <AboutCredentials block={credentials}/>
-  <section class="ap-people ap-section ap-wrap" id="team" aria-labelledby="ap-people-title">
+  <section class="ap-section ap-wrap" id="team" aria-labelledby="ap-news-title">
    <span id="company-background" class="ap-anchor" aria-hidden="true"></span>
-   <header class="ap-heading" data-ap-reveal><h2 id="ap-people-title">Our team in Hangzhou</h2></header>
-   <div class="ap-people-photos">
-    <div data-ap-reveal><AboutPhotograph photo="spring" caption sizes="(max-width: 639px) calc(100vw - 48px), 30vw"/></div>
-    <div data-ap-reveal><AboutPhotograph photo="chongqing" caption sizes="(max-width: 639px) calc(100vw - 48px), 30vw"/></div>
-    <div data-ap-reveal><AboutPhotograph photo="indonesia" caption sizes="(max-width: 639px) calc(100vw - 48px), 30vw"/></div>
+   <header class="ap-heading" data-ap-reveal><h2 id="ap-news-title">Latest news and events</h2></header>
+   <div class="ap-news-grid">
+    {latestNews.map(event => {
+      const cover=trustMedia(event.coverMedia ?? storyMedia[event.slug]);
+      const titleId=`ap-news-${event.slug}`;
+      return (
+        <a class="ap-news-card ap-photo" href={eventHref(event)} aria-labelledby={titleId} data-ap-reveal>
+          <div class="ap-photo-mat">
+            <img src={cover.src} srcset={cover.srcset} sizes="(max-width: 639px) calc(100vw - 56px), (max-width: 1399px) 30vw, 414px" width={cover.width} height={cover.height} alt={cover.alt} loading="lazy" decoding="async"/>
+          </div>
+          <div class="ap-news-card-copy">
+            <h3 id={titleId}>{event.title}</h3>
+            <time datetime={event.date}>{event.dateLabel}</time>
+          </div>
+        </a>
+      );
+    })}
    </div>
-   <a class="ap-text-link ap-news-link" href="/about/news/" data-ap-reveal>More company stories</a>
+   <a class="ap-text-link ap-news-link" href="/about/news/" data-ap-reveal>All news and events</a>
   </section>
   <section class="ap-faq ap-section ap-wrap" aria-label="Questions about KEEYAK">
    {questions.map(item=><details data-ap-reveal><summary>{item.question}<Plus size={20}/></summary><div class="ap-faq-answer"><p>{item.answer}</p></div></details>)}

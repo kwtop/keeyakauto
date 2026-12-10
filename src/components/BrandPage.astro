@@ -1,4 +1,5 @@
 ---
+import {spanishMessages} from '../i18n/server';
 import BrandHeroCopy from './BrandHeroCopy.astro';
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from './Breadcrumbs.astro';
@@ -12,6 +13,7 @@ import '../styles/catalog-refined.css';
 import '../styles/nest-catalog.css';
 interface Props{brand:string;items:Vehicle[];kind:Vehicle['kind'];}
 const {brand,items,kind}=Astro.props;const isNew=kind==='new';
+const messages = spanishMessages(Astro.url.pathname, items.map(vehicle => vehicle.photoVersionNote));
 const powers=[...new Set(items.map(v=>v.powertrain))];
 const hasCharging=powers.some(p=>['Pure Electric','PHEV','EREV'].includes(p));
 const quotation='/quote/?'+new URLSearchParams({kind,brand}).toString();
@@ -21,7 +23,7 @@ const quotation='/quote/?'+new URLSearchParams({kind,brand}).toString();
  <div class:list={['catalog-refined',{'catalog-refined--used':!isNew,'catalog-refined--single':items.length===1}]}>
  <Breadcrumbs items={[{label:isNew?'New Cars':'Used Cars',href:isNew?'/new-cars/':'/used-cars/'},{label:brand}]}/>
  <header class="shell catalog-heading catalog-heading--brand catalog-heading--brand-compact" data-module="brand-range" data-core-module="scope"><BrandHeroCopy brand={brand} slug={items[0].brandSlug} kind={kind} compact/></header>
- <section id="brand-models" class="shell catalog-results brand-model-results" data-module="brand-models" data-core-module="models"><VehicleExplorer client:load items={items.map(catalogCardData)} fixedBrand={items[0]?.brandSlug}/></section>
+ <section id="brand-models" class="shell catalog-results brand-model-results" data-module="brand-models" data-core-module="models"><VehicleExplorer {messages} client:load items={items.map(catalogCardData)} fixedBrand={items[0]?.brandSlug}/></section>
  <BrandPurchaseGuide brand={brand} items={items} kind={kind} quotation={quotation}/>
  {!isNew &&
  <section class="shell brand-purchase-story brand-purchase-story--reverse" data-module="purchase-evidence" data-core-module="evidence" id="purchase-evidence">

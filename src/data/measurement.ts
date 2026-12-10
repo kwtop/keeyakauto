@@ -1,3 +1,5 @@
+import {englishPath} from '../i18n/locale';
+
 export const clientEvents = [
   'page_view', 'product_view', 'specifications_expand', 'gallery_view',
   'download_click', 'inquiry_click', 'whatsapp_click', 'email_click',
@@ -22,7 +24,7 @@ export const eventLabels:Record<string,string> = {
 };
 export function productPath(value:unknown):string {
   if(typeof value!=='string')return '';
-  const path=value.split(/[?#]/)[0];
+  const path=englishPath(value.split(/[?#]/)[0]);
   return /^\/(?:new-cars|used-cars)\/[a-z0-9-]{1,80}\/[a-z0-9-]{1,100}\/$/.test(path)&&!path.includes('/page/')?path:'';
 }
 export function pagePath(value:unknown):string {

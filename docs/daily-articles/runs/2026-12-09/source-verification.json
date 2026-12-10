@@ -1,0 +1,48 @@
+{
+  "sources": [
+    {
+      "sourceId": "06 Plug-in Hybrid Cars from China/06_01_phev_fleet_costs_and_powertrain_choice.md",
+      "sourceSha256": "f17629e4cd09aa05d6913f87efcbb5dcb80029e6033216623ddd546f74b59969",
+      "sourceUnchanged": true,
+      "fullBodyPreserved": true,
+      "paragraphCount": 74,
+      "editorialChanges": [
+        {
+          "before": "Those are two different thresholds. At 23.3% the PHEV is merely cheaper to run; at 87.2% it also earns back its premium within the holding period. If your business case depends on recovering the premium, plan against the second figure.",
+          "after": "Those are two different thresholds. At about 23.3% the PHEV only breaks even on energy costs; at 87.2% it also earns back its premium within the holding period. If your business case depends on recovering the premium, plan against the second figure."
+        }
+      ]
+    },
+    {
+      "sourceId": "15 Mini Trucks from China/15_02_mini_truck_cab_bed_route_selection.md",
+      "sourceSha256": "1789609b663b40e6520ad8c0f6feccc8ce9c5174bd61a52127591dea87a3f8d5",
+      "sourceUnchanged": true,
+      "fullBodyPreserved": true,
+      "paragraphCount": 55,
+      "editorialChanges": []
+    },
+    {
+      "sourceId": "17 MPVs from China/17_02_family_mpv_space_seating.md",
+      "sourceSha256": "73086da77a629a4407646dfaed6ccb8f950f4a7588c480e2d56c7becf76c49b3",
+      "sourceUnchanged": true,
+      "fullBodyPreserved": true,
+      "paragraphCount": 56,
+      "editorialChanges": []
+    },
+    {
+      "sourceId": "18 BYD Cars/18_01_byd_export_supplier.md",
+      "sourceSha256": "07b8e6af653a8c318cf6cec08b645c8b0c0f3b7b5747be3309f51ee3faad0989",
+      "sourceUnchanged": true,
+      "fullBodyPreserved": true,
+      "paragraphCount": 56,
+      "editorialChanges": [
+        {
+          "before": "The [ICC's Incoterms 2020 guidance](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) identifies Institute Cargo Clauses (C) as the default for CIF; broader cover can be negotiated. The insurance policy should show the amount, exclusions and how to claim. At the destination, your broker needs to see the quote and carriage terms to tell you which handling charges are already paid and which will be billed to you.",
+          "after": "The [ICC's Incoterms 2020 guidance](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) explains the trade-rule framework. Its [Academy explanation](https://academy.iccwbo.org/incoterms/article/incoterms-2020-cip-or-cif/) identifies Institute Cargo Clauses (C) as the default for CIF; broader cover can be negotiated. The insurance policy should show the amount, exclusions and how to claim. At the destination, your broker needs to see the quote and carriage terms to tell you which handling charges are already paid and which will be billed to you."
+        }
+      ]
+    }
+  ],
+  "existingEnglishArticlesUnchanged": true,
+  "existingSpanishArticlesUnchanged": true
+}

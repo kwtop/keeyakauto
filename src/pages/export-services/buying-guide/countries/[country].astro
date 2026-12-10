@@ -4,9 +4,10 @@ import GuideEditorial from '../../../../components/trust/GuideEditorial.astro';
 import {destinationGuides, type DestinationGuide} from '../../../../data/destinationGuides';
 import {destinationPath, guideImageRoot} from '../../../../data/guideEditorial';
 import {buyingGuidePath} from '../../../../data/buyingGuideLibrary';
+import {isWithdrawnGuideHref} from '../../../../data/guidePublication';
 
 export function getStaticPaths() {
-  return destinationGuides.map(guide => ({params:{country:guide.slug},props:{guide}}));
+  return destinationGuides.filter(guide => !isWithdrawnGuideHref('/export-services/buying-guide/countries/' + guide.slug + '/')).map(guide => ({params:{country:guide.slug},props:{guide}}));
 }
 interface Props {guide:DestinationGuide;}
 const {guide} = Astro.props;

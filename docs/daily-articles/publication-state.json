@@ -1,0 +1,1504 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-04T23:57:02+08:00",
+  "timezone": "Asia/Shanghai",
+  "sourceRoot": "D:/关键词研究汇总/keeyakauto/文章",
+  "siteOrigin": "https://keeyakauto.com",
+  "scheduledLocalTime": "10:00",
+  "firstScheduledDate": "2026-12-05",
+  "dailyArticleLimit": 4,
+  "selectionRule": "Four different source topics and distinct core buyer questions per local date",
+  "sourceLanguage": "en",
+  "publishedLocales": [
+    "en",
+    "es-419"
+  ],
+  "dailyGscConfirmedRequestLimit": 10,
+  "sharedGscAutomationId": "keeyak-search-console-url",
+  "sharedGscDailyRecordRoot": "C:/Users/Administrator/Documents/ChatGPT/New project",
+  "articles": [
+    {
+      "sourceId": "01 New Cars from China/03_company_fleet_car_selection.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/01 New Cars from China/03_company_fleet_car_selection.md",
+      "sourceSha256": "f4450213225e2ff607381992603fc2803ce85152749a7668b68e01b1f6ad0d2e",
+      "topic": "Company fleets",
+      "sourceTopic": "01 New Cars from China",
+      "slug": "new-cars-for-company-fleets",
+      "title": "New Cars for Company Fleets: Petrol, Hybrid or Electric?",
+      "seoTitle": "New Cars for Company Fleets: Petrol, Hybrid or Electric?",
+      "description": "Choose new cars from China for your company fleet. Compare petrol, hybrid and electric options, ownership costs, equipment and language checks before ordering.",
+      "href": "/guides/comparisons/new-cars-for-company-fleets/",
+      "image": "quote",
+      "action": "new",
+      "status": "published",
+      "keywords": [
+        "**Primary Keyword:** new cars for company fleets",
+        "**Supporting Keywords:** fuel efficient new cars from China; new petrol vs hybrid cars; new electric vs petrol cars; new car trim equipment checklist; China market car infotainment language"
+      ],
+      "publishedOn": "2026-12-05",
+      "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/new-cars-for-company-fleets/",
+        "https://keeyakauto.com/es/guides/comparisons/new-cars-for-company-fleets/"
+      ]
+    },
+    {
+      "sourceId": "04 Car Sourcing Services/04_01_choose_car_sourcing_agent_china.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/04 Car Sourcing Services/04_01_choose_car_sourcing_agent_china.md",
+      "sourceSha256": "290d19a8a1798c83a88e4e4bff1a3223dd027ad98a64219d340fc9ed9be435e9",
+      "topic": "Sourcing services",
+      "sourceTopic": "04 Car Sourcing Services",
+      "slug": "choose-car-sourcing-agent-china",
+      "title": "How to Choose a Car Sourcing Agent in China",
+      "seoTitle": "Car Sourcing Agent in China: Roles, Fees and Contracts",
+      "description": "Compare car sourcing roles, check exporter identity, normalize service fees and agree written responsibilities before appointing a partner in China.",
+      "href": "/export-services/buying-guide/choose-car-sourcing-agent-china/",
+      "image": "quote",
+      "action": "new",
+      "status": "published",
+      "keywords": [
+        "- Primary Keyword: car sourcing agent China",
+        "- Supporting Keywords: china car sourcing; car sourcing service fees; verify a car exporter in China; car sourcing contract China; dealer vs sourcing agent China; car sourcing quote validity"
+      ],
+      "publishedOn": "2026-12-05",
+      "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/choose-car-sourcing-agent-china/",
+        "https://keeyakauto.com/es/export-services/buying-guide/choose-car-sourcing-agent-china/"
+      ]
+    },
+    {
+      "sourceId": "29 Car Shipping from China/29_02_roro_container_loading_ev.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/29 Car Shipping from China/29_02_roro_container_loading_ev.md",
+      "sourceSha256": "6e5fbc04d1c25bbb9ab3af5728b00937b05167b0d717ed1d6bb320c68a86eb3b",
+      "topic": "Shipping and documents",
+      "sourceTopic": "29 Car Shipping from China",
+      "slug": "container-vs-roro-car-shipping",
+      "title": "RoRo vs Container Car Shipping from China",
+      "seoTitle": "RoRo vs Container Car Shipping from China: Buyer Guide",
+      "description": "Compare RoRo and container car shipping from China. Check loading capacity, securing, used EV acceptance and battery charge before committing to a booking.",
+      "href": "/export-services/buying-guide/container-vs-roro-car-shipping/",
+      "image": "ports",
+      "action": "update",
+      "status": "published",
+      "keywords": [
+        "- Primary Keyword: container vs RoRo car shipping",
+        "- Supporting Keywords: RoRo shipping from China; container car shipping from China; shipping a used electric car from China; vehicle container loading plan; cars per 40 foot container; car lashing in container; EV shipping state of charge requirements; used EV shipping carrier acceptance; RoRo vehicle preparation checklist; car shipping booking cancellation"
+      ],
+      "publishedOn": "2026-12-05",
+      "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/container-vs-roro-car-shipping/",
+        "https://keeyakauto.com/es/export-services/buying-guide/container-vs-roro-car-shipping/"
+      ]
+    },
+    {
+      "sourceId": "33 Imported Car After-Sales Support/33_02_diagnostics_parts_software_support.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/33 Imported Car After-Sales Support/33_02_diagnostics_parts_software_support.md",
+      "sourceSha256": "7a2d1bc6af4019df24124bbaf9b9761056d216cc03bde0ca3c9702933f4e2c91",
+      "topic": "Arrival and after-sales",
+      "sourceTopic": "33 Imported Car After-Sales Support",
+      "slug": "chinese-car-diagnostics-parts-software",
+      "title": "Chinese Car Diagnostics, Parts and Software Support Abroad",
+      "seoTitle": "Chinese Car Parts, Diagnostics and Software Support",
+      "description": "Build a workable support plan for imported Chinese cars: verify workshop diagnostics, match parts by VIN, check app functions and retain service records.",
+      "href": "/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+      "image": "inspection",
+      "action": "new",
+      "status": "published",
+      "keywords": [
+        "- Primary Keyword: Chinese car spare parts availability",
+        "- Supporting Keywords: imported car support request checklist; overseas diagnostics for Chinese cars; Chinese car parts by VIN; Chinese car software support abroad; Chinese car maintenance requirements abroad; imported Chinese car parts lead time; vehicle fault evidence for warranty claim; Chinese car diagnostic tool compatibility; Chinese car OEM part number matching; Chinese car app region compatibility; imported car service history requirements."
+      ],
+      "publishedOn": "2026-12-05",
+      "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+        "https://keeyakauto.com/es/export-services/buying-guide/chinese-car-diagnostics-parts-software/"
+      ]
+    },
+    {
+      "sourceId": "03 Wholesale Car Procurement/03_01_wholesale_car_supplier_rfq.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/03 Wholesale Car Procurement/03_01_wholesale_car_supplier_rfq.md",
+      "sourceSha256": "be95948d13ab6d6de29879d91dab3eb7eff1c0527cd3017a813c10e74ca61688",
+      "sourceTopic": "03 Wholesale Car Procurement",
+      "slug": "request-wholesale-car-quote",
+      "href": "/export-services/buying-guide/request-wholesale-car-quote/",
+      "topic": "Wholesale procurement",
+      "image": "quote",
+      "action": "update",
+      "title": "Wholesale Cars from China: Supplier Checks and RFQ Guide",
+      "seoTitle": "Wholesale Cars from China: Supplier Checks and RFQ Guide",
+      "description": "Build a dealer RFQ for wholesale cars from China. Check supplier roles, compare new and used stock, size a trial order and request a clear, dated quote.",
+      "keywords": [
+        "- **Primary Keyword：** wholesale cars from China",
+        "- **Supporting Keywords：** bulk car purchase quote from China; car wholesale supplier verification in China; car wholesale RFQ template; minimum order for cars from China; small batch car orders from China; new vs used wholesale cars from China; new and used car dealer stock mix; wholesale car quote validity"
+      ],
+      "status": "published",
+      "publishedOn": "2026-12-06",
+      "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/request-wholesale-car-quote/",
+        "https://keeyakauto.com/es/export-services/buying-guide/request-wholesale-car-quote/"
+      ]
+    },
+    {
+      "sourceId": "07 Hybrid Cars from China/07_02_Full_Hybrid_vs_Mild_Hybrid.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/07 Hybrid Cars from China/07_02_Full_Hybrid_vs_Mild_Hybrid.md",
+      "sourceSha256": "2fb6f270b03b1fbb09c67138bbbd9f06b8a384913a722765b87cbda029904366",
+      "sourceTopic": "07 Hybrid Cars from China",
+      "slug": "full-hybrid-vs-mild-hybrid",
+      "href": "/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+      "topic": "Hybrid powertrains",
+      "image": "inspection",
+      "action": "new",
+      "title": "Full Hybrid vs Mild Hybrid: Comparing HEV Specifications",
+      "seoTitle": "Full Hybrid vs Mild Hybrid: HEV Specs for Car Importers",
+      "description": "Compare full and mild hybrids, e-CVT and DHT systems, power ratings, boot space and equipment before specifying a non-plug-in hybrid order from China.",
+      "keywords": [
+        "primary_keyword: \"full hybrid vs mild hybrid\"",
+        "supporting_keywords: [\"hybrid cars without charging\", \"self charging hybrid cars\", \"full hybrid electric driving capability\", \"hybrid e CVT vs DHT\", \"hybrid transmission service requirements\", \"hybrid combined system power\", \"hybrid engine vs motor output\", \"hybrid vs petrol boot space\", \"hybrid car kerb weight\", \"hybrid trim equipment comparison\"]"
+      ],
+      "status": "published",
+      "publishedOn": "2026-12-06",
+      "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+        "https://keeyakauto.com/es/guides/comparisons/full-hybrid-vs-mild-hybrid/"
+      ]
+    },
+    {
+      "sourceId": "11 Seven-Seater SUVs from China/11_02_third_row_space_and_layout.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/11 Seven-Seater SUVs from China/11_02_third_row_space_and_layout.md",
+      "sourceSha256": "e9dff15c63b5db02bd3980374ad28ebc407369276fa48677d8aa33098e8b6bfe",
+      "sourceTopic": "11 Seven-Seater SUVs from China",
+      "slug": "seven-seat-suv-third-row-space",
+      "href": "/guides/comparisons/seven-seat-suv-third-row-space/",
+      "topic": "Passenger space",
+      "image": "inspection",
+      "action": "new",
+      "title": "Choosing a Seven-Seater SUV for Adults and Family Use",
+      "seoTitle": "Seven-Seater SUV Space: Adults, Luggage and Seat Layouts",
+      "description": "Compare third-row adult comfort, six- and seven-seat layouts, luggage space, rear air conditioning and seat access before sourcing a family SUV from China.",
+      "keywords": [
+        "- **Primary Keyword:** seven seater SUV for adults",
+        "- **Supporting Keywords:** SUV third row legroom; six seat vs seven seat SUV; seven seat SUV seating layout; seven seater SUV boot space third row up; seven seat SUV cargo dimensions; seven seater SUV rear air conditioning; SUV third row comfort features; SUV third row access; seven seater SUV folding seats; seven seat SUV second row sliding seats"
+      ],
+      "status": "published",
+      "publishedOn": "2026-12-06",
+      "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/seven-seat-suv-third-row-space/",
+        "https://keeyakauto.com/es/guides/comparisons/seven-seat-suv-third-row-space/"
+      ]
+    },
+    {
+      "sourceId": "30 Car Import Costs/30_01_car_import_costs.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/30 Car Import Costs/30_01_car_import_costs.md",
+      "sourceSha256": "ab2530ea59cb9df652da1a4adcab0d67832df8cfe0c1c612fa6d26326eb54c02",
+      "sourceTopic": "30 Car Import Costs",
+      "slug": "calculate-car-landed-cost",
+      "href": "/export-services/buying-guide/calculate-car-landed-cost/",
+      "topic": "Import costs",
+      "image": "documents",
+      "action": "update",
+      "title": "Car Import Cost Calculator: Landed Cost from China",
+      "seoTitle": "Car Import Cost Calculator: Landed Cost from China",
+      "description": "Calculate a car's landed cost from China, verify tax inputs, allocate batch freight, and compare import budgets with local buying at the same delivery point.",
+      "keywords": [
+        "- **Primary Keyword：** car import cost calculator",
+        "- **Supporting Keywords：** landed cost of a car from China; importing a car vs buying locally cost; FOB vs CIF car prices; EXW car price vs total import cost; car import taxes Peru; car import taxes Algeria; car import budget contingency; car import exchange rate costs; car import payment bank charges; car import customs valuation; car import duty calculation; car import VAT calculation; car export port charges; vehicle inland transport cost China; marine cargo insurance cost car import; destination port charges car import; car customs broker fees; imported car registration costs; car freight cost per vehicle; mixed car shipment cost allocation; car export quote exclusions; car export quote validity; deposit and balance payment car import; landed cost per car vs batch total."
+      ],
+      "status": "published",
+      "publishedOn": "2026-12-06",
+      "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/calculate-car-landed-cost/",
+        "https://keeyakauto.com/es/export-services/buying-guide/calculate-car-landed-cost/"
+      ]
+    },
+    {
+      "sourceId": "09 Sedans from China/09_02_sedan_space_comfort_safety.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/09 Sedans from China/09_02_sedan_space_comfort_safety.md",
+      "sourceSha256": "23fcdaec5dd47d41a4295372b7f2b5913eafb3325931aa3b3a5daa5b470e426d",
+      "sourceTopic": "09 Sedans from China",
+      "slug": "sedan-size-space-clearance-safety",
+      "href": "/guides/comparisons/sedan-size-space-clearance-safety/",
+      "topic": "Sedan space and safety",
+      "image": "inspection",
+      "action": "new",
+      "title": "Compact vs Midsize Sedans: Space, Luggage and Safety",
+      "seoTitle": "Compact vs Midsize Sedans: Space, Luggage and Safety",
+      "description": "Compare China-sourced sedans by usable rear-seat room, luggage access, loaded clearance and verified safety equipment before choosing an import specification.",
+      "keywords": [
+        "- Primary Keyword: compact vs midsize sedan",
+        "- Supporting Keywords: sedans with spacious rear seats; sedan rear legroom comparison; sedan dimensions comparison; sedan boot capacity; sedan trunk opening dimensions; sedan ground clearance; sedan suspension comfort; sedan safety equipment comparison; sedan airbag configuration; sedan child seat anchors"
+      ],
+      "status": "published",
+      "publishedOn": "2026-12-07",
+      "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/sedan-size-space-clearance-safety/",
+        "https://keeyakauto.com/es/guides/comparisons/sedan-size-space-clearance-safety/"
+      ]
+    },
+    {
+      "sourceId": "14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+      "sourceSha256": "d98d9530926e038ffe53f875d5a7b00d922dcfd880ce6f723e5756298746e787",
+      "sourceTopic": "14 Cargo Vans from China",
+      "slug": "cargo-van-payload-dimensions",
+      "href": "/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "topic": "Cargo van loading",
+      "image": "ports",
+      "action": "new",
+      "title": "Cargo Van Payload and Dimensions for Urban Deliveries",
+      "seoTitle": "Cargo Van Payload and Dimensions for Urban Deliveries",
+      "description": "Match cargo van payload, door openings, wheelbase and roof height to your delivery route. Use weight calculations and loading checks before ordering.",
+      "keywords": [
+        "- Primary Keyword: cargo van payload capacity",
+        "- Supporting Keywords: cargo vans for urban delivery; compact delivery vans from China; cargo van load volume; cargo van cargo area dimensions; cargo van door opening dimensions; cargo van long vs short wheelbase; high roof cargo van dimensions; cargo van sliding doors; cargo van load securing points; cargo van flat load floor"
+      ],
+      "status": "published",
+      "publishedOn": "2026-12-07",
+      "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/cargo-van-payload-dimensions/",
+        "https://keeyakauto.com/es/export-services/buying-guide/cargo-van-payload-dimensions/"
+      ]
+    },
+    {
+      "sourceId": "22 Changan Cars/22_03_changan_version_verification.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/22 Changan Cars/22_03_changan_version_verification.md",
+      "sourceSha256": "d5068f43ec361ae4e230cf91a063c0b572a9769e431efe5700662e7a243df120",
+      "sourceTopic": "22 Changan Cars",
+      "slug": "changan-version-verification",
+      "href": "/export-services/buying-guide/changan-version-verification/",
+      "topic": "Changan specifications",
+      "image": "inspection",
+      "action": "new",
+      "title": "Changan CS75 PLUS Version Check: Generation, Gearbox and Overseas Features",
+      "seoTitle": "Changan CS75 PLUS: Check Generation, Gearbox and Features",
+      "description": "Verify a Changan CS75 PLUS quotation by generation, build date and powertrain, then check cabin language and safety equipment before approving export stock.",
+      "keywords": [
+        "- **Primary Keyword:** Changan CS75 PLUS generation comparison",
+        "- **Supporting Keywords:** Changan CS75 PLUS production date check; Changan automatic transmission comparison; Changan CS75 PLUS DHT transmission; Changan China infotainment language; Changan China safety equipment"
+      ],
+      "status": "published",
+      "publishedOn": "2026-12-07",
+      "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/changan-version-verification/",
+        "https://keeyakauto.com/es/export-services/buying-guide/changan-version-verification/"
+      ]
+    },
+    {
+      "sourceId": "32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+      "sourceSha256": "4327b404b3bbaaf34f32bc3455594883afe4fb2741c8d84508cc3859905d4f1a",
+      "sourceTopic": "32 Chinese EV Charging Compatibility",
+      "slug": "chinese-ev-charging-standards",
+      "href": "/export-services/buying-guide/chinese-ev-charging-standards/",
+      "topic": "EV charging compatibility",
+      "image": "charging",
+      "action": "update",
+      "title": "Chinese EV Charging Compatibility: Ports, Cables and Adapters",
+      "seoTitle": "Chinese EV Charging Compatibility: Ports and Adapters",
+      "description": "Verify Chinese EV charging ports, AC cables, CCS2-to-GB/T adapter direction, electrical limits and firmware support before choosing an import vehicle version.",
+      "keywords": [
+        "- Primary Keyword：Chinese EV charging compatibility。",
+        "- Supporting Keywords：GB/T vs CCS2; GB/T AC vs DC charging; CCS2 to GB/T adapter compatibility; China spec vs export spec EV charging; Chinese EV charging cable compatibility; Chinese EV onboard charger power; Chinese EV charging protocol compatibility; Chinese EV charger firmware compatibility; Chinese EV DC charging current limits。其余分配词见核验表。"
+      ],
+      "status": "published",
+      "publishedOn": "2026-12-07",
+      "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/chinese-ev-charging-standards/",
+        "https://keeyakauto.com/es/export-services/buying-guide/chinese-ev-charging-standards/"
+      ]
+    },
+    {
+      "sourceId": "06 Plug-in Hybrid Cars from China/06_01_phev_fleet_costs_and_powertrain_choice.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/06 Plug-in Hybrid Cars from China/06_01_phev_fleet_costs_and_powertrain_choice.md",
+      "sourceSha256": "f17629e4cd09aa05d6913f87efcbb5dcb80029e6033216623ddd546f74b59969",
+      "sourceTopic": "06 Plug-in Hybrid Cars from China",
+      "slug": "phev-fleet-running-costs",
+      "href": "/export-services/buying-guide/phev-fleet-running-costs/",
+      "topic": "PHEV fleet costs",
+      "image": "charging",
+      "action": "new",
+      "title": "Is a Plug-in Hybrid from China Worth It for Your Fleet?",
+      "seoTitle": "Plug-in Hybrids from China: Fleet Costs and Charging",
+      "description": "Compare PHEV, HEV and electric fleet options using charging access, landed purchase costs and a clear running-cost calculation before importing from China.",
+      "status": "published",
+      "publishedOn": "2026-12-09",
+      "publishedAt": "2026-12-09T02:29:07.93408Z",
+      "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/phev-fleet-running-costs/",
+        "https://keeyakauto.com/es/export-services/buying-guide/phev-fleet-running-costs/"
+      ]
+    },
+    {
+      "sourceId": "15 Mini Trucks from China/15_02_mini_truck_cab_bed_route_selection.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/15 Mini Trucks from China/15_02_mini_truck_cab_bed_route_selection.md",
+      "sourceSha256": "1789609b663b40e6520ad8c0f6feccc8ce9c5174bd61a52127591dea87a3f8d5",
+      "sourceTopic": "15 Mini Trucks from China",
+      "slug": "choose-mini-truck-cab-bed-delivery",
+      "href": "/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+      "topic": "Mini truck delivery access",
+      "image": "inspection",
+      "action": "new",
+      "title": "Choose a Mini Truck for Delivery: Cab, Cargo Bed and Access",
+      "seoTitle": "Choose a Mini Truck: Cab, Cargo Bed and Delivery Access",
+      "description": "Choose a mini truck for local deliveries by comparing cab seating, bed dimensions, loading access and route clearance before requesting a specific version.",
+      "status": "published",
+      "publishedOn": "2026-12-09",
+      "publishedAt": "2026-12-09T02:29:07.93408Z",
+      "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+        "https://keeyakauto.com/es/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/"
+      ]
+    },
+    {
+      "sourceId": "17 MPVs from China/17_02_family_mpv_space_seating.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/17 MPVs from China/17_02_family_mpv_space_seating.md",
+      "sourceSha256": "73086da77a629a4407646dfaed6ccb8f950f4a7588c480e2d56c7becf76c49b3",
+      "sourceTopic": "17 MPVs from China",
+      "slug": "family-mpv-vs-seven-seat-suv",
+      "href": "/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+      "topic": "Family MPV seating and access",
+      "image": "inspection",
+      "action": "new",
+      "title": "Family MPVs from China: Seating, Access and Luggage",
+      "seoTitle": "Family MPVs from China: Seats, Access and Luggage Guide",
+      "description": "Compare family MPVs from China with seven-seat SUVs. Check seating layouts, child-seat fit, sliding doors, luggage space and payload before choosing a car.",
+      "status": "published",
+      "publishedOn": "2026-12-09",
+      "publishedAt": "2026-12-09T02:29:07.93408Z",
+      "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+        "https://keeyakauto.com/es/guides/comparisons/family-mpv-vs-seven-seat-suv/"
+      ]
+    },
+    {
+      "sourceId": "18 BYD Cars/18_01_byd_export_supplier.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/18 BYD Cars/18_01_byd_export_supplier.md",
+      "sourceSha256": "07b8e6af653a8c318cf6cec08b645c8b0c0f3b7b5747be3309f51ee3faad0989",
+      "sourceTopic": "18 BYD Cars",
+      "slug": "byd-export-supplier",
+      "href": "/export-services/buying-guide/byd-export-supplier/",
+      "topic": "BYD supplier and batch orders",
+      "image": "quote",
+      "action": "new",
+      "title": "How to Choose a BYD Export Supplier and Structure an Order",
+      "seoTitle": "BYD Export Supplier Guide: Quotes, Batches and Documents",
+      "description": "Compare a BYD export supplier, build a Seagull quotation, plan mixed-model orders and check the documents needed for your exact vehicles and destination.",
+      "status": "published",
+      "publishedOn": "2026-12-09",
+      "publishedAt": "2026-12-09T02:29:07.93408Z",
+      "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/byd-export-supplier/",
+        "https://keeyakauto.com/es/export-services/buying-guide/byd-export-supplier/"
+      ]
+    },
+    {
+      "sourceId": "05 Electric Cars from China/05_02_ev_fleet_range_battery_selection.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/05 Electric Cars from China/05_02_ev_fleet_range_battery_selection.md",
+      "sourceSha256": "db29002faf1703b7c45a31b1e3ecac645baa7b83d2fb5fdec4a04a794627f50d",
+      "sourceTopic": "05 Electric Cars from China",
+      "slug": "electric-car-fleet-range-battery-selection",
+      "href": "/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+      "topic": "EV fleet range and batteries",
+      "image": "battery",
+      "action": "new",
+      "title": "Electric Cars for Fleet Use: Choosing Models from China",
+      "seoTitle": "Electric Cars for Fleet Use: Choosing Models from China",
+      "description": "Compare electric cars from China for fleet routes using usable battery capacity, range cycles, energy consumption, battery chemistry and drive requirements.",
+      "status": "published",
+      "publishedOn": "2026-12-10",
+      "publishedAt": "2026-12-10T02:26:04.469688Z",
+      "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+        "https://keeyakauto.com/es/export-services/buying-guide/electric-car-fleet-range-battery-selection/"
+      ]
+    },
+    {
+      "sourceId": "20 Volkswagen Cars from China/20_01_volkswagen_china_procurement.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/20 Volkswagen Cars from China/20_01_volkswagen_china_procurement.md",
+      "sourceSha256": "225fc3f67607ad5cc8783e13ad12a98bdc2b71f2bc7c973673c2b49b510e9540",
+      "sourceTopic": "20 Volkswagen Cars from China",
+      "slug": "volkswagen-cars-china-procurement",
+      "href": "/export-services/buying-guide/volkswagen-cars-china-procurement/",
+      "topic": "Volkswagen procurement",
+      "image": "quote",
+      "action": "new",
+      "title": "Volkswagen Cars from China: A Procurement Guide for Importers",
+      "seoTitle": "Volkswagen Cars from China: Importer Procurement Guide",
+      "description": "Source Volkswagen cars from China with a clear supplier role, consistent fleet specifications, import documents, software checks and written after-sales terms.",
+      "status": "published",
+      "publishedOn": "2026-12-10",
+      "publishedAt": "2026-12-10T02:26:04.469688Z",
+      "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/volkswagen-cars-china-procurement/",
+        "https://keeyakauto.com/es/export-services/buying-guide/volkswagen-cars-china-procurement/"
+      ]
+    },
+    {
+      "sourceId": "26 Wuling Cars/26_02_wuling_passenger_ev_selection.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/26 Wuling Cars/26_02_wuling_passenger_ev_selection.md",
+      "sourceSha256": "e1a11951b67cd376bb0daa7cd370e895d62e3057c79dd5f29d0847c33b4cd40a",
+      "sourceTopic": "26 Wuling Cars",
+      "slug": "wuling-passenger-car-selection",
+      "href": "/export-services/buying-guide/wuling-passenger-car-selection/",
+      "topic": "Wuling passenger car selection",
+      "image": "charging",
+      "action": "new",
+      "title": "Choosing Wuling Passenger Cars: Bingo, MINI EV and Xingguang",
+      "seoTitle": "Wuling Cars: Passenger Space, Charging and Used Checks",
+      "description": "Compare Wuling Bingo, MINI EV and Xingguang for passenger use. Check seating, PHEV range, charging functions and used Bingo PLUS condition before ordering.",
+      "status": "published",
+      "publishedOn": "2026-12-10",
+      "publishedAt": "2026-12-10T02:26:04.469688Z",
+      "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/wuling-passenger-car-selection/",
+        "https://keeyakauto.com/es/export-services/buying-guide/wuling-passenger-car-selection/"
+      ]
+    },
+    {
+      "sourceId": "28 Pre-Purchase Car Inspection/28_01_pre_purchase_car_inspection_china.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/28 Pre-Purchase Car Inspection/28_01_pre_purchase_car_inspection_china.md",
+      "sourceSha256": "46c1b9901daaf7b41e461f14e67d3428924e5e8cb47855c1b1e2945f623e132f",
+      "sourceTopic": "28 Pre-Purchase Car Inspection",
+      "slug": "verify-chinese-used-car-before-payment",
+      "href": "/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+      "topic": "Inspection booking and evidence",
+      "image": "inspection",
+      "action": "update",
+      "title": "Pre-Purchase Car Inspection in China: Booking and Evidence",
+      "seoTitle": "Pre-Purchase Car Inspection China: Scope, Costs & Reports",
+      "description": "Arrange a car inspection in China with a clear scope, comparable fees, VIN-linked evidence and agreed repair, reinspection and vehicle release decisions.",
+      "status": "published",
+      "publishedOn": "2026-12-10",
+      "publishedAt": "2026-12-10T02:26:04.469688Z",
+      "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+        "https://keeyakauto.com/es/export-services/buying-guide/verify-chinese-used-car-before-payment/"
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "date": "2026-12-05",
+      "status": "complete",
+      "selectedAt": "2026-12-05T10:03:05.637614+08:00",
+      "articles": [
+        {
+          "sourceId": "01 New Cars from China/03_company_fleet_car_selection.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/01 New Cars from China/03_company_fleet_car_selection.md",
+          "sourceSha256": "f4450213225e2ff607381992603fc2803ce85152749a7668b68e01b1f6ad0d2e",
+          "topic": "Company fleets",
+          "sourceTopic": "01 New Cars from China",
+          "slug": "new-cars-for-company-fleets",
+          "title": "New Cars for Company Fleets: Petrol, Hybrid or Electric?",
+          "seoTitle": "New Cars for Company Fleets: Petrol, Hybrid or Electric?",
+          "description": "Choose new cars from China for your company fleet. Compare petrol, hybrid and electric options, ownership costs, equipment and language checks before ordering.",
+          "href": "/guides/comparisons/new-cars-for-company-fleets/",
+          "image": "quote",
+          "action": "new",
+          "status": "published",
+          "keywords": [
+            "**Primary Keyword:** new cars for company fleets",
+            "**Supporting Keywords:** fuel efficient new cars from China; new petrol vs hybrid cars; new electric vs petrol cars; new car trim equipment checklist; China market car infotainment language"
+          ],
+          "publishedOn": "2026-12-05",
+          "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+          "urls": [
+            "https://keeyakauto.com/guides/comparisons/new-cars-for-company-fleets/",
+            "https://keeyakauto.com/es/guides/comparisons/new-cars-for-company-fleets/"
+          ]
+        },
+        {
+          "sourceId": "04 Car Sourcing Services/04_01_choose_car_sourcing_agent_china.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/04 Car Sourcing Services/04_01_choose_car_sourcing_agent_china.md",
+          "sourceSha256": "290d19a8a1798c83a88e4e4bff1a3223dd027ad98a64219d340fc9ed9be435e9",
+          "topic": "Sourcing services",
+          "sourceTopic": "04 Car Sourcing Services",
+          "slug": "choose-car-sourcing-agent-china",
+          "title": "How to Choose a Car Sourcing Agent in China",
+          "seoTitle": "Car Sourcing Agent in China: Roles, Fees and Contracts",
+          "description": "Compare car sourcing roles, check exporter identity, normalize service fees and agree written responsibilities before appointing a partner in China.",
+          "href": "/export-services/buying-guide/choose-car-sourcing-agent-china/",
+          "image": "quote",
+          "action": "new",
+          "status": "published",
+          "keywords": [
+            "- Primary Keyword: car sourcing agent China",
+            "- Supporting Keywords: china car sourcing; car sourcing service fees; verify a car exporter in China; car sourcing contract China; dealer vs sourcing agent China; car sourcing quote validity"
+          ],
+          "publishedOn": "2026-12-05",
+          "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/choose-car-sourcing-agent-china/",
+            "https://keeyakauto.com/es/export-services/buying-guide/choose-car-sourcing-agent-china/"
+          ]
+        },
+        {
+          "sourceId": "29 Car Shipping from China/29_02_roro_container_loading_ev.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/29 Car Shipping from China/29_02_roro_container_loading_ev.md",
+          "sourceSha256": "6e5fbc04d1c25bbb9ab3af5728b00937b05167b0d717ed1d6bb320c68a86eb3b",
+          "topic": "Shipping and documents",
+          "sourceTopic": "29 Car Shipping from China",
+          "slug": "container-vs-roro-car-shipping",
+          "title": "RoRo vs Container Car Shipping from China",
+          "seoTitle": "RoRo vs Container Car Shipping from China: Buyer Guide",
+          "description": "Compare RoRo and container car shipping from China. Check loading capacity, securing, used EV acceptance and battery charge before committing to a booking.",
+          "href": "/export-services/buying-guide/container-vs-roro-car-shipping/",
+          "image": "ports",
+          "action": "update",
+          "status": "published",
+          "keywords": [
+            "- Primary Keyword: container vs RoRo car shipping",
+            "- Supporting Keywords: RoRo shipping from China; container car shipping from China; shipping a used electric car from China; vehicle container loading plan; cars per 40 foot container; car lashing in container; EV shipping state of charge requirements; used EV shipping carrier acceptance; RoRo vehicle preparation checklist; car shipping booking cancellation"
+          ],
+          "publishedOn": "2026-12-05",
+          "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/container-vs-roro-car-shipping/",
+            "https://keeyakauto.com/es/export-services/buying-guide/container-vs-roro-car-shipping/"
+          ]
+        },
+        {
+          "sourceId": "33 Imported Car After-Sales Support/33_02_diagnostics_parts_software_support.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/33 Imported Car After-Sales Support/33_02_diagnostics_parts_software_support.md",
+          "sourceSha256": "7a2d1bc6af4019df24124bbaf9b9761056d216cc03bde0ca3c9702933f4e2c91",
+          "topic": "Arrival and after-sales",
+          "sourceTopic": "33 Imported Car After-Sales Support",
+          "slug": "chinese-car-diagnostics-parts-software",
+          "title": "Chinese Car Diagnostics, Parts and Software Support Abroad",
+          "seoTitle": "Chinese Car Parts, Diagnostics and Software Support",
+          "description": "Build a workable support plan for imported Chinese cars: verify workshop diagnostics, match parts by VIN, check app functions and retain service records.",
+          "href": "/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+          "image": "inspection",
+          "action": "new",
+          "status": "published",
+          "keywords": [
+            "- Primary Keyword: Chinese car spare parts availability",
+            "- Supporting Keywords: imported car support request checklist; overseas diagnostics for Chinese cars; Chinese car parts by VIN; Chinese car software support abroad; Chinese car maintenance requirements abroad; imported Chinese car parts lead time; vehicle fault evidence for warranty claim; Chinese car diagnostic tool compatibility; Chinese car OEM part number matching; Chinese car app region compatibility; imported car service history requirements."
+          ],
+          "publishedOn": "2026-12-05",
+          "deploymentId": "5cdeec73-2558-4557-8667-a4550101ea0a",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/chinese-car-diagnostics-parts-software/",
+            "https://keeyakauto.com/es/export-services/buying-guide/chinese-car-diagnostics-parts-software/"
+          ]
+        }
+      ],
+      "localValidation": {
+        "pages": 8,
+        "en": 294,
+        "es": 294,
+        "removedUrls": 0,
+        "check": "passed",
+        "build": "passed",
+        "seo": "passed",
+        "responsiveWidths": [
+          1280,
+          390
+        ]
+      },
+      "deployment": {
+        "id": "5cdeec73-2558-4557-8667-a4550101ea0a",
+        "url": "https://5cdeec73.keeyakauto.pages.dev",
+        "status": "success",
+        "environment": "production",
+        "createdOn": "2026-12-05T02:22:01.8602Z",
+        "previous": "f112804c-9226-4107-af8a-e37a0bed4d61",
+        "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+        "unchangedRuntimeBindings": true
+      },
+      "publishedAt": "2026-12-05T02:22:01.8602Z",
+      "liveValidation": {
+        "pages": 8,
+        "canonicalUrls": 588,
+        "en": 294,
+        "es": 294,
+        "status": "passed",
+        "evidence": "docs/daily-articles/runs/2026-12-05/live-verification.json"
+      },
+      "gsc": {
+        "confirmedRequests": 2,
+        "sitemap": {
+          "url": "https://keeyakauto.com/sitemap.xml",
+          "status": "Success",
+          "receipt": "Sitemap submitted successfully",
+          "submittedAt": "2026-12-05T02:23:49.333Z",
+          "lastRead": "Dec 5, 2026",
+          "submittedDate": "Dec 5, 2026",
+          "discoveredPages": 588
+        },
+        "remaining": 0,
+        "blocker": {
+          "type": "GOOGLE_DAILY_REQUEST_QUOTA",
+          "url": "https://keeyakauto.com/export-services/buying-guide/choose-car-sourcing-agent-china/",
+          "visibleTitle": "Quota Exceeded",
+          "visibleMessage": "Sorry--we couldn't process this request because you've exceeded your daily quota. Please try submitting this again tomorrow.",
+          "action": "Stopped further indexing requests. Preserve six pending URLs and resume with fresh Inspection/Live Test next run."
+        },
+        "resolvedOn": "2026-12-06"
+      },
+      "completedPublishingAt": "2026-12-05T02:28:36.692Z"
+    },
+    {
+      "date": "2026-12-06",
+      "status": "complete",
+      "selectedAt": "2026-12-06T02:08:46.676Z",
+      "articles": [
+        {
+          "sourceId": "03 Wholesale Car Procurement/03_01_wholesale_car_supplier_rfq.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/03 Wholesale Car Procurement/03_01_wholesale_car_supplier_rfq.md",
+          "sourceSha256": "be95948d13ab6d6de29879d91dab3eb7eff1c0527cd3017a813c10e74ca61688",
+          "sourceTopic": "03 Wholesale Car Procurement",
+          "slug": "request-wholesale-car-quote",
+          "href": "/export-services/buying-guide/request-wholesale-car-quote/",
+          "topic": "Wholesale procurement",
+          "image": "quote",
+          "action": "update",
+          "title": "Wholesale Cars from China: Supplier Checks and RFQ Guide",
+          "seoTitle": "Wholesale Cars from China: Supplier Checks and RFQ Guide",
+          "description": "Build a dealer RFQ for wholesale cars from China. Check supplier roles, compare new and used stock, size a trial order and request a clear, dated quote.",
+          "keywords": [
+            "- **Primary Keyword：** wholesale cars from China",
+            "- **Supporting Keywords：** bulk car purchase quote from China; car wholesale supplier verification in China; car wholesale RFQ template; minimum order for cars from China; small batch car orders from China; new vs used wholesale cars from China; new and used car dealer stock mix; wholesale car quote validity"
+          ],
+          "status": "published",
+          "publishedOn": "2026-12-06",
+          "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/request-wholesale-car-quote/",
+            "https://keeyakauto.com/es/export-services/buying-guide/request-wholesale-car-quote/"
+          ]
+        },
+        {
+          "sourceId": "07 Hybrid Cars from China/07_02_Full_Hybrid_vs_Mild_Hybrid.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/07 Hybrid Cars from China/07_02_Full_Hybrid_vs_Mild_Hybrid.md",
+          "sourceSha256": "2fb6f270b03b1fbb09c67138bbbd9f06b8a384913a722765b87cbda029904366",
+          "sourceTopic": "07 Hybrid Cars from China",
+          "slug": "full-hybrid-vs-mild-hybrid",
+          "href": "/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+          "topic": "Hybrid powertrains",
+          "image": "inspection",
+          "action": "new",
+          "title": "Full Hybrid vs Mild Hybrid: Comparing HEV Specifications",
+          "seoTitle": "Full Hybrid vs Mild Hybrid: HEV Specs for Car Importers",
+          "description": "Compare full and mild hybrids, e-CVT and DHT systems, power ratings, boot space and equipment before specifying a non-plug-in hybrid order from China.",
+          "keywords": [
+            "primary_keyword: \"full hybrid vs mild hybrid\"",
+            "supporting_keywords: [\"hybrid cars without charging\", \"self charging hybrid cars\", \"full hybrid electric driving capability\", \"hybrid e CVT vs DHT\", \"hybrid transmission service requirements\", \"hybrid combined system power\", \"hybrid engine vs motor output\", \"hybrid vs petrol boot space\", \"hybrid car kerb weight\", \"hybrid trim equipment comparison\"]"
+          ],
+          "status": "published",
+          "publishedOn": "2026-12-06",
+          "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+          "urls": [
+            "https://keeyakauto.com/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+            "https://keeyakauto.com/es/guides/comparisons/full-hybrid-vs-mild-hybrid/"
+          ]
+        },
+        {
+          "sourceId": "11 Seven-Seater SUVs from China/11_02_third_row_space_and_layout.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/11 Seven-Seater SUVs from China/11_02_third_row_space_and_layout.md",
+          "sourceSha256": "e9dff15c63b5db02bd3980374ad28ebc407369276fa48677d8aa33098e8b6bfe",
+          "sourceTopic": "11 Seven-Seater SUVs from China",
+          "slug": "seven-seat-suv-third-row-space",
+          "href": "/guides/comparisons/seven-seat-suv-third-row-space/",
+          "topic": "Passenger space",
+          "image": "inspection",
+          "action": "new",
+          "title": "Choosing a Seven-Seater SUV for Adults and Family Use",
+          "seoTitle": "Seven-Seater SUV Space: Adults, Luggage and Seat Layouts",
+          "description": "Compare third-row adult comfort, six- and seven-seat layouts, luggage space, rear air conditioning and seat access before sourcing a family SUV from China.",
+          "keywords": [
+            "- **Primary Keyword:** seven seater SUV for adults",
+            "- **Supporting Keywords:** SUV third row legroom; six seat vs seven seat SUV; seven seat SUV seating layout; seven seater SUV boot space third row up; seven seat SUV cargo dimensions; seven seater SUV rear air conditioning; SUV third row comfort features; SUV third row access; seven seater SUV folding seats; seven seat SUV second row sliding seats"
+          ],
+          "status": "published",
+          "publishedOn": "2026-12-06",
+          "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+          "urls": [
+            "https://keeyakauto.com/guides/comparisons/seven-seat-suv-third-row-space/",
+            "https://keeyakauto.com/es/guides/comparisons/seven-seat-suv-third-row-space/"
+          ]
+        },
+        {
+          "sourceId": "30 Car Import Costs/30_01_car_import_costs.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/30 Car Import Costs/30_01_car_import_costs.md",
+          "sourceSha256": "ab2530ea59cb9df652da1a4adcab0d67832df8cfe0c1c612fa6d26326eb54c02",
+          "sourceTopic": "30 Car Import Costs",
+          "slug": "calculate-car-landed-cost",
+          "href": "/export-services/buying-guide/calculate-car-landed-cost/",
+          "topic": "Import costs",
+          "image": "documents",
+          "action": "update",
+          "title": "Car Import Cost Calculator: Landed Cost from China",
+          "seoTitle": "Car Import Cost Calculator: Landed Cost from China",
+          "description": "Calculate a car's landed cost from China, verify tax inputs, allocate batch freight, and compare import budgets with local buying at the same delivery point.",
+          "keywords": [
+            "- **Primary Keyword：** car import cost calculator",
+            "- **Supporting Keywords：** landed cost of a car from China; importing a car vs buying locally cost; FOB vs CIF car prices; EXW car price vs total import cost; car import taxes Peru; car import taxes Algeria; car import budget contingency; car import exchange rate costs; car import payment bank charges; car import customs valuation; car import duty calculation; car import VAT calculation; car export port charges; vehicle inland transport cost China; marine cargo insurance cost car import; destination port charges car import; car customs broker fees; imported car registration costs; car freight cost per vehicle; mixed car shipment cost allocation; car export quote exclusions; car export quote validity; deposit and balance payment car import; landed cost per car vs batch total."
+          ],
+          "status": "published",
+          "publishedOn": "2026-12-06",
+          "deploymentId": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/calculate-car-landed-cost/",
+            "https://keeyakauto.com/es/export-services/buying-guide/calculate-car-landed-cost/"
+          ]
+        }
+      ],
+      "deployment": {
+        "id": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+        "url": "https://47ec067b.keeyakauto.pages.dev",
+        "status": "success",
+        "environment": "production",
+        "createdOn": "2026-12-06T02:34:54.052846Z",
+        "previous": "5cdeec73-2558-4557-8667-a4550101ea0a",
+        "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+        "unchangedRuntimeBindings": true
+      },
+      "publishedAt": "2026-12-06T02:34:54.052846Z",
+      "completedPublishingAt": "2026-12-06T02:36:12.228Z",
+      "localValidation": {
+        "pages": 8,
+        "en": 296,
+        "es": 296,
+        "removedUrls": 0,
+        "check": "passed",
+        "build": "passed",
+        "seo": "passed",
+        "responsiveWidths": [
+          1280,
+          390
+        ]
+      },
+      "liveValidation": {
+        "pages": 8,
+        "canonicalUrls": 592,
+        "en": 296,
+        "es": 296,
+        "status": "passed",
+        "evidence": "docs/daily-articles/runs/2026-12-06/live-verification.json"
+      },
+      "gsc": {
+        "confirmedRequests": 10,
+        "currentBatchRequested": 5,
+        "currentBatchIndexed": 2,
+        "sitemap": {
+          "url": "https://keeyakauto.com/sitemap.xml",
+          "receipt": "Sitemap submitted successfully",
+          "submittedAt": "2026-12-06T02:37:40.031Z",
+          "submittedDate": "Dec 6, 2026",
+          "status": "Success",
+          "lastRead": "Dec 6, 2026",
+          "discoveredPages": 592,
+          "liveSitemapCanonicalUrls": 592,
+          "note": "Visible GSC report now confirms Dec 6 read and all 592 canonical pages.",
+          "verifiedAt": "2026-12-06T02:42:37.000Z"
+        },
+        "remaining": 0,
+        "blocker": {
+          "type": "SHARED_DAILY_CAP",
+          "limit": 10,
+          "googleQuotaErrorObserved": false,
+          "url": "https://keeyakauto.com/es/export-services/buying-guide/calculate-car-landed-cost/",
+          "resume": "Fresh Inspection and Live Test next eligible day; do not redeploy the already verified articles."
+        },
+        "resolvedOn": "2026-12-07"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "status": "complete",
+      "selectedAt": "2026-12-07T02:00:14.427Z",
+      "articles": [
+        {
+          "sourceId": "09 Sedans from China/09_02_sedan_space_comfort_safety.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/09 Sedans from China/09_02_sedan_space_comfort_safety.md",
+          "sourceSha256": "23fcdaec5dd47d41a4295372b7f2b5913eafb3325931aa3b3a5daa5b470e426d",
+          "sourceTopic": "09 Sedans from China",
+          "slug": "sedan-size-space-clearance-safety",
+          "href": "/guides/comparisons/sedan-size-space-clearance-safety/",
+          "topic": "Sedan space and safety",
+          "image": "inspection",
+          "action": "new",
+          "title": "Compact vs Midsize Sedans: Space, Luggage and Safety",
+          "seoTitle": "Compact vs Midsize Sedans: Space, Luggage and Safety",
+          "description": "Compare China-sourced sedans by usable rear-seat room, luggage access, loaded clearance and verified safety equipment before choosing an import specification.",
+          "keywords": [
+            "- Primary Keyword: compact vs midsize sedan",
+            "- Supporting Keywords: sedans with spacious rear seats; sedan rear legroom comparison; sedan dimensions comparison; sedan boot capacity; sedan trunk opening dimensions; sedan ground clearance; sedan suspension comfort; sedan safety equipment comparison; sedan airbag configuration; sedan child seat anchors"
+          ],
+          "status": "published",
+          "publishedOn": "2026-12-07",
+          "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+          "urls": [
+            "https://keeyakauto.com/guides/comparisons/sedan-size-space-clearance-safety/",
+            "https://keeyakauto.com/es/guides/comparisons/sedan-size-space-clearance-safety/"
+          ]
+        },
+        {
+          "sourceId": "14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/14 Cargo Vans from China/14_02_cargo_van_payload_dimensions.md",
+          "sourceSha256": "d98d9530926e038ffe53f875d5a7b00d922dcfd880ce6f723e5756298746e787",
+          "sourceTopic": "14 Cargo Vans from China",
+          "slug": "cargo-van-payload-dimensions",
+          "href": "/export-services/buying-guide/cargo-van-payload-dimensions/",
+          "topic": "Cargo van loading",
+          "image": "ports",
+          "action": "new",
+          "title": "Cargo Van Payload and Dimensions for Urban Deliveries",
+          "seoTitle": "Cargo Van Payload and Dimensions for Urban Deliveries",
+          "description": "Match cargo van payload, door openings, wheelbase and roof height to your delivery route. Use weight calculations and loading checks before ordering.",
+          "keywords": [
+            "- Primary Keyword: cargo van payload capacity",
+            "- Supporting Keywords: cargo vans for urban delivery; compact delivery vans from China; cargo van load volume; cargo van cargo area dimensions; cargo van door opening dimensions; cargo van long vs short wheelbase; high roof cargo van dimensions; cargo van sliding doors; cargo van load securing points; cargo van flat load floor"
+          ],
+          "status": "published",
+          "publishedOn": "2026-12-07",
+          "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/cargo-van-payload-dimensions/",
+            "https://keeyakauto.com/es/export-services/buying-guide/cargo-van-payload-dimensions/"
+          ]
+        },
+        {
+          "sourceId": "22 Changan Cars/22_03_changan_version_verification.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/22 Changan Cars/22_03_changan_version_verification.md",
+          "sourceSha256": "d5068f43ec361ae4e230cf91a063c0b572a9769e431efe5700662e7a243df120",
+          "sourceTopic": "22 Changan Cars",
+          "slug": "changan-version-verification",
+          "href": "/export-services/buying-guide/changan-version-verification/",
+          "topic": "Changan specifications",
+          "image": "inspection",
+          "action": "new",
+          "title": "Changan CS75 PLUS Version Check: Generation, Gearbox and Overseas Features",
+          "seoTitle": "Changan CS75 PLUS: Check Generation, Gearbox and Features",
+          "description": "Verify a Changan CS75 PLUS quotation by generation, build date and powertrain, then check cabin language and safety equipment before approving export stock.",
+          "keywords": [
+            "- **Primary Keyword:** Changan CS75 PLUS generation comparison",
+            "- **Supporting Keywords:** Changan CS75 PLUS production date check; Changan automatic transmission comparison; Changan CS75 PLUS DHT transmission; Changan China infotainment language; Changan China safety equipment"
+          ],
+          "status": "published",
+          "publishedOn": "2026-12-07",
+          "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/changan-version-verification/",
+            "https://keeyakauto.com/es/export-services/buying-guide/changan-version-verification/"
+          ]
+        },
+        {
+          "sourceId": "32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/32 Chinese EV Charging Compatibility/32_01_ports_cables_adapters.md",
+          "sourceSha256": "4327b404b3bbaaf34f32bc3455594883afe4fb2741c8d84508cc3859905d4f1a",
+          "sourceTopic": "32 Chinese EV Charging Compatibility",
+          "slug": "chinese-ev-charging-standards",
+          "href": "/export-services/buying-guide/chinese-ev-charging-standards/",
+          "topic": "EV charging compatibility",
+          "image": "charging",
+          "action": "update",
+          "title": "Chinese EV Charging Compatibility: Ports, Cables and Adapters",
+          "seoTitle": "Chinese EV Charging Compatibility: Ports and Adapters",
+          "description": "Verify Chinese EV charging ports, AC cables, CCS2-to-GB/T adapter direction, electrical limits and firmware support before choosing an import vehicle version.",
+          "keywords": [
+            "- Primary Keyword：Chinese EV charging compatibility。",
+            "- Supporting Keywords：GB/T vs CCS2; GB/T AC vs DC charging; CCS2 to GB/T adapter compatibility; China spec vs export spec EV charging; Chinese EV charging cable compatibility; Chinese EV onboard charger power; Chinese EV charging protocol compatibility; Chinese EV charger firmware compatibility; Chinese EV DC charging current limits。其余分配词见核验表。"
+          ],
+          "status": "published",
+          "publishedOn": "2026-12-07",
+          "deploymentId": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/chinese-ev-charging-standards/",
+            "https://keeyakauto.com/es/export-services/buying-guide/chinese-ev-charging-standards/"
+          ]
+        }
+      ],
+      "deployment": {
+        "id": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+        "url": "https://71d6d96c.keeyakauto.pages.dev",
+        "status": "success",
+        "environment": "production",
+        "createdOn": "2026-12-07T02:20:09.9199Z",
+        "previous": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+        "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+        "unchangedRuntimeBindings": true
+      },
+      "publishedAt": "2026-12-07T02:20:09.9199Z",
+      "completedPublishingAt": "2026-12-07T02:23:16.243Z",
+      "localValidation": {
+        "pages": 8,
+        "en": 299,
+        "es": 299,
+        "removedUrls": 0,
+        "check": "passed",
+        "build": "passed",
+        "seo": "passed",
+        "responsiveWidths": [
+          1280,
+          390
+        ]
+      },
+      "liveValidation": {
+        "pages": 8,
+        "canonicalUrls": 598,
+        "en": 299,
+        "es": 299,
+        "status": "passed",
+        "evidence": "docs/daily-articles/runs/2026-12-07/live-verification.json"
+      },
+      "gsc": {
+        "confirmedRequests": 3,
+        "sitemap": {
+          "url": "https://keeyakauto.com/sitemap.xml",
+          "status": "success",
+          "submittedAt": "2026-12-07T02:24:00+00:00",
+          "submissionTimePrecision": "approximate; between production verification and 10:26 live test",
+          "evidence": "Visible Sitemap submitted successfully dialog; Submitted sitemaps table: Dec 7, 2026 / Dec 7, 2026 / Success / 598 pages / 0 videos.",
+          "expectedCanonicalUrls": 598,
+          "submittedDate": "Dec 7, 2026",
+          "lastRead": "Dec 7, 2026",
+          "discoveredPages": 598,
+          "discoveredVideos": 0,
+          "verifiedAt": "2026-12-07T02:30:12.921Z"
+        },
+        "remaining": 0,
+        "quotaExhausted": true,
+        "blockedUrl": "https://keeyakauto.com/export-services/buying-guide/cargo-van-payload-dimensions/",
+        "resumeOnOrAfterBeijingDate": "2026-12-08",
+        "resolvedOn": "2026-12-08"
+      },
+      "report": "docs/daily-articles/runs/2026-12-07.md",
+      "lastUpdatedAt": "2026-12-07T02:31:16.189Z"
+    },
+    {
+      "date": "2026-12-08",
+      "status": "complete",
+      "selectedAt": "2026-12-08T02:03:37.920Z",
+      "articles": [
+        {
+          "sourceId": "02 Used Cars from China/02_used_car_inspection.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/02 Used Cars from China/02_used_car_inspection.md",
+          "sourceSha256": "eb78e85d8f547a67c9f54d2a29e6676d3449a301a603ca1f75a75ac3f8fbb78b",
+          "sourceTopic": "02 Used Cars from China",
+          "slug": "inspect-a-used-car-from-china",
+          "href": "/export-services/buying-guide/inspect-a-used-car-from-china/",
+          "topic": "Used car inspection",
+          "image": "inspection",
+          "action": "update",
+          "title": "Used Car Inspection in China: Mileage, History and Equipment",
+          "seoTitle": "Used Car Inspection in China: Mileage, History and Trim",
+          "description": "Check mileage, registration, accident and flood evidence, mechanical condition and exact equipment before approving a used car from China for your import order.",
+          "status": "published",
+          "publishedOn": "2026-12-08",
+          "deploymentId": "530bd403-021b-416c-8272-080c52431479",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/inspect-a-used-car-from-china/",
+            "https://keeyakauto.com/es/export-services/buying-guide/inspect-a-used-car-from-china/"
+          ]
+        },
+        {
+          "sourceId": "12 Pickup Trucks from China/12_02_pickup_payload_crew_and_cargo.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/12 Pickup Trucks from China/12_02_pickup_payload_crew_and_cargo.md",
+          "sourceSha256": "418c513417526e159651bd77fc6cf3167cdb24f9e7996a1177a81ff521ac10a8",
+          "sourceTopic": "12 Pickup Trucks from China",
+          "slug": "pickup-payload-crew-cargo",
+          "href": "/guides/comparisons/pickup-payload-crew-cargo/",
+          "topic": "Pickup payload and crew fit",
+          "image": "inspection",
+          "action": "new",
+          "title": "Pickup Trucks for Work Crews: Payload, Cab and Cargo Fit",
+          "seoTitle": "Pickup Trucks for Work Crews: Payload, Cab and Cargo Fit",
+          "description": "Match a Chinese pickup to your crew and equipment. Calculate usable payload, compare cab layouts, and check cargo-bed dimensions, restraints and clearance.",
+          "status": "published",
+          "publishedOn": "2026-12-08",
+          "deploymentId": "530bd403-021b-416c-8272-080c52431479",
+          "urls": [
+            "https://keeyakauto.com/guides/comparisons/pickup-payload-crew-cargo/",
+            "https://keeyakauto.com/es/guides/comparisons/pickup-payload-crew-cargo/"
+          ]
+        },
+        {
+          "sourceId": "13 Passenger Vans from China/13_02_airport_transfer_configuration.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/13 Passenger Vans from China/13_02_airport_transfer_configuration.md",
+          "sourceSha256": "95f2e39c8a2ef32f2a8588c43a91d70d9656e40ee837ae6b8f16c2b0406de73e",
+          "sourceTopic": "13 Passenger Vans from China",
+          "slug": "passenger-vans-china-airport-hotel-transfers",
+          "href": "/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+          "topic": "Airport and hotel transfers",
+          "image": "inspection",
+          "action": "update",
+          "title": "Choosing Passenger Vans from China for Airport and Hotel Transfers",
+          "seoTitle": "Passenger Vans for Airport Transfers: Seats, Bags and Fit",
+          "description": "Choose passenger vans from China for airport and hotel transfers. Compare seat layouts, luggage loads, wheelbase, roof height, rear cooling and access.",
+          "status": "published",
+          "publishedOn": "2026-12-08",
+          "deploymentId": "530bd403-021b-416c-8272-080c52431479",
+          "urls": [
+            "https://keeyakauto.com/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+            "https://keeyakauto.com/es/guides/comparisons/passenger-vans-china-airport-hotel-transfers/"
+          ]
+        },
+        {
+          "sourceId": "21 Geely Cars/21_03_geely_software_parts_warranty.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/21 Geely Cars/21_03_geely_software_parts_warranty.md",
+          "sourceSha256": "2b710cdff153a332956157f21e47c121b4fd6009c264a2f5fa844ba51c9feeae",
+          "sourceTopic": "21 Geely Cars",
+          "slug": "geely-china-software-parts-warranty",
+          "href": "/export-services/buying-guide/geely-china-software-parts-warranty/",
+          "topic": "Geely software and after-sales",
+          "image": "inspection",
+          "action": "new",
+          "title": "Geely China Imports: English Software, Parts and Warranty",
+          "seoTitle": "Geely China Imports: English Software, Parts and Warranty",
+          "description": "Check English menus, overseas connected services, VIN-matched parts and written warranty terms before importing China-market Geely cars for your fleet.",
+          "status": "published",
+          "publishedOn": "2026-12-08",
+          "deploymentId": "530bd403-021b-416c-8272-080c52431479",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/geely-china-software-parts-warranty/",
+            "https://keeyakauto.com/es/export-services/buying-guide/geely-china-software-parts-warranty/"
+          ]
+        }
+      ],
+      "gsc": {
+        "confirmedRequests": 10,
+        "sitemap": {
+          "url": "https://keeyakauto.com/sitemap.xml",
+          "status": "success",
+          "verifiedAt": "2026-12-08T02:25:28.115Z",
+          "submittedDate": "Dec 8, 2026",
+          "lastRead": "Dec 8, 2026",
+          "discoveredPages": 602,
+          "discoveredVideos": 0,
+          "evidence": "Visible Sitemap submitted successfully dialog; table: Submitted Dec8, Last read Dec8, Success, 602 discovered pages, 0 videos. Submitted current build once."
+        },
+        "remaining": 0,
+        "dailyLimitReached": true,
+        "quotaExhausted": false,
+        "nextUrl": "https://keeyakauto.com/export-services/buying-guide/geely-china-software-parts-warranty/",
+        "resumeOnOrAfterBeijingDate": "2026-12-09",
+        "resolvedOn": "2026-12-09"
+      },
+      "localValidation": {
+        "check": "passed",
+        "build": "passed",
+        "seo": "passed",
+        "pages": 8,
+        "en": 301,
+        "es": 301,
+        "removedUrls": 0,
+        "responsiveWidths": [
+          1280,
+          390
+        ]
+      },
+      "releaseDirectory": "D:/keeyak/keeyakauto/checkpoints/cloudflare-keeyakauto-20261208-daily-articles",
+      "deployment": {
+        "id": "530bd403-021b-416c-8272-080c52431479",
+        "url": "https://530bd403.keeyakauto.pages.dev",
+        "status": "success",
+        "environment": "production",
+        "createdOn": "2026-12-08T02:23:53.204553Z",
+        "previous": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+        "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+        "unchangedRuntimeBindings": true
+      },
+      "publishedAt": "2026-12-08T02:23:53.204553Z",
+      "completedPublishingAt": "2026-12-08T02:25:00.058Z",
+      "liveValidation": {
+        "status": "passed",
+        "pages": 8,
+        "canonicalUrls": 602,
+        "en": 301,
+        "es": 301,
+        "evidence": "docs/daily-articles/runs/2026-12-08/live-verification.json"
+      },
+      "report": "docs/daily-articles/runs/2026-12-08.md",
+      "lastUpdatedAt": "2026-12-08T02:31:01.732Z"
+    },
+    {
+      "date": "2026-12-09",
+      "status": "complete",
+      "selectedAt": "2026-12-09T02:11:49.905773+00:00",
+      "articles": [
+        {
+          "sourceId": "06 Plug-in Hybrid Cars from China/06_01_phev_fleet_costs_and_powertrain_choice.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/06 Plug-in Hybrid Cars from China/06_01_phev_fleet_costs_and_powertrain_choice.md",
+          "sourceSha256": "f17629e4cd09aa05d6913f87efcbb5dcb80029e6033216623ddd546f74b59969",
+          "sourceTopic": "06 Plug-in Hybrid Cars from China",
+          "slug": "phev-fleet-running-costs",
+          "href": "/export-services/buying-guide/phev-fleet-running-costs/",
+          "topic": "PHEV fleet costs",
+          "image": "charging",
+          "action": "new",
+          "title": "Is a Plug-in Hybrid from China Worth It for Your Fleet?",
+          "seoTitle": "Plug-in Hybrids from China: Fleet Costs and Charging",
+          "description": "Compare PHEV, HEV and electric fleet options using charging access, landed purchase costs and a clear running-cost calculation before importing from China.",
+          "status": "published",
+          "publishedOn": "2026-12-09",
+          "publishedAt": "2026-12-09T02:29:07.93408Z",
+          "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/phev-fleet-running-costs/",
+            "https://keeyakauto.com/es/export-services/buying-guide/phev-fleet-running-costs/"
+          ]
+        },
+        {
+          "sourceId": "15 Mini Trucks from China/15_02_mini_truck_cab_bed_route_selection.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/15 Mini Trucks from China/15_02_mini_truck_cab_bed_route_selection.md",
+          "sourceSha256": "1789609b663b40e6520ad8c0f6feccc8ce9c5174bd61a52127591dea87a3f8d5",
+          "sourceTopic": "15 Mini Trucks from China",
+          "slug": "choose-mini-truck-cab-bed-delivery",
+          "href": "/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+          "topic": "Mini truck delivery access",
+          "image": "inspection",
+          "action": "new",
+          "title": "Choose a Mini Truck for Delivery: Cab, Cargo Bed and Access",
+          "seoTitle": "Choose a Mini Truck: Cab, Cargo Bed and Delivery Access",
+          "description": "Choose a mini truck for local deliveries by comparing cab seating, bed dimensions, loading access and route clearance before requesting a specific version.",
+          "status": "published",
+          "publishedOn": "2026-12-09",
+          "publishedAt": "2026-12-09T02:29:07.93408Z",
+          "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+            "https://keeyakauto.com/es/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/"
+          ]
+        },
+        {
+          "sourceId": "17 MPVs from China/17_02_family_mpv_space_seating.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/17 MPVs from China/17_02_family_mpv_space_seating.md",
+          "sourceSha256": "73086da77a629a4407646dfaed6ccb8f950f4a7588c480e2d56c7becf76c49b3",
+          "sourceTopic": "17 MPVs from China",
+          "slug": "family-mpv-vs-seven-seat-suv",
+          "href": "/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+          "topic": "Family MPV seating and access",
+          "image": "inspection",
+          "action": "new",
+          "title": "Family MPVs from China: Seating, Access and Luggage",
+          "seoTitle": "Family MPVs from China: Seats, Access and Luggage Guide",
+          "description": "Compare family MPVs from China with seven-seat SUVs. Check seating layouts, child-seat fit, sliding doors, luggage space and payload before choosing a car.",
+          "status": "published",
+          "publishedOn": "2026-12-09",
+          "publishedAt": "2026-12-09T02:29:07.93408Z",
+          "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+          "urls": [
+            "https://keeyakauto.com/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+            "https://keeyakauto.com/es/guides/comparisons/family-mpv-vs-seven-seat-suv/"
+          ]
+        },
+        {
+          "sourceId": "18 BYD Cars/18_01_byd_export_supplier.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/18 BYD Cars/18_01_byd_export_supplier.md",
+          "sourceSha256": "07b8e6af653a8c318cf6cec08b645c8b0c0f3b7b5747be3309f51ee3faad0989",
+          "sourceTopic": "18 BYD Cars",
+          "slug": "byd-export-supplier",
+          "href": "/export-services/buying-guide/byd-export-supplier/",
+          "topic": "BYD supplier and batch orders",
+          "image": "quote",
+          "action": "new",
+          "title": "How to Choose a BYD Export Supplier and Structure an Order",
+          "seoTitle": "BYD Export Supplier Guide: Quotes, Batches and Documents",
+          "description": "Compare a BYD export supplier, build a Seagull quotation, plan mixed-model orders and check the documents needed for your exact vehicles and destination.",
+          "status": "published",
+          "publishedOn": "2026-12-09",
+          "publishedAt": "2026-12-09T02:29:07.93408Z",
+          "deploymentId": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/byd-export-supplier/",
+            "https://keeyakauto.com/es/export-services/buying-guide/byd-export-supplier/"
+          ]
+        }
+      ],
+      "deployment": {
+        "id": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+        "url": "https://b874abda.keeyakauto.pages.dev",
+        "status": "success",
+        "environment": "production",
+        "createdOn": "2026-12-09T02:29:07.93408Z",
+        "previous": "530bd403-021b-416c-8272-080c52431479",
+        "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+        "unchangedRuntimeBindings": true
+      },
+      "liveVerification": "runs/2026-12-09/live-verification.json",
+      "publishedAt": "2026-12-09T02:29:07.93408Z",
+      "gsc": {
+        "confirmedRequests": 10,
+        "sitemap": {
+          "url": "https://keeyakauto.com/sitemap.xml",
+          "submittedAt": "2026-12-09T02:30:38.770566+00:00",
+          "status": "Sitemap submitted successfully",
+          "tableStatus": "Success",
+          "submittedDate": "Dec 9, 2026",
+          "lastRead": "Dec 9, 2026",
+          "discoveredPages": 610,
+          "discoveredVideos": 0,
+          "sitemapSha256": "9d23dc33f3274e798b6a3cb0f2e0eb748aab871da5d5fd4b7a38bff67f0a72d1",
+          "evidence": "Wang Chrome3 accountkeeyaktech@gmail.com resourceAuto; visible success dialog then updated table row610pages."
+        },
+        "remaining": 0,
+        "newBatchConfirmedRequests": 8,
+        "carryoverConfirmedRequests": 2,
+        "googleQuotaErrorObserved": false,
+        "dailySiteLimitReached": true
+      },
+      "report": "runs/2026-12-09.md"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "complete",
+      "selectedAt": "2026-12-10T02:06:40.423133+00:00",
+      "articles": [
+        {
+          "sourceId": "05 Electric Cars from China/05_02_ev_fleet_range_battery_selection.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/05 Electric Cars from China/05_02_ev_fleet_range_battery_selection.md",
+          "sourceSha256": "db29002faf1703b7c45a31b1e3ecac645baa7b83d2fb5fdec4a04a794627f50d",
+          "sourceTopic": "05 Electric Cars from China",
+          "slug": "electric-car-fleet-range-battery-selection",
+          "href": "/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+          "topic": "EV fleet range and batteries",
+          "image": "battery",
+          "action": "new",
+          "title": "Electric Cars for Fleet Use: Choosing Models from China",
+          "seoTitle": "Electric Cars for Fleet Use: Choosing Models from China",
+          "description": "Compare electric cars from China for fleet routes using usable battery capacity, range cycles, energy consumption, battery chemistry and drive requirements.",
+          "status": "published",
+          "publishedOn": "2026-12-10",
+          "publishedAt": "2026-12-10T02:26:04.469688Z",
+          "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+            "https://keeyakauto.com/es/export-services/buying-guide/electric-car-fleet-range-battery-selection/"
+          ]
+        },
+        {
+          "sourceId": "20 Volkswagen Cars from China/20_01_volkswagen_china_procurement.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/20 Volkswagen Cars from China/20_01_volkswagen_china_procurement.md",
+          "sourceSha256": "225fc3f67607ad5cc8783e13ad12a98bdc2b71f2bc7c973673c2b49b510e9540",
+          "sourceTopic": "20 Volkswagen Cars from China",
+          "slug": "volkswagen-cars-china-procurement",
+          "href": "/export-services/buying-guide/volkswagen-cars-china-procurement/",
+          "topic": "Volkswagen procurement",
+          "image": "quote",
+          "action": "new",
+          "title": "Volkswagen Cars from China: A Procurement Guide for Importers",
+          "seoTitle": "Volkswagen Cars from China: Importer Procurement Guide",
+          "description": "Source Volkswagen cars from China with a clear supplier role, consistent fleet specifications, import documents, software checks and written after-sales terms.",
+          "status": "published",
+          "publishedOn": "2026-12-10",
+          "publishedAt": "2026-12-10T02:26:04.469688Z",
+          "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/volkswagen-cars-china-procurement/",
+            "https://keeyakauto.com/es/export-services/buying-guide/volkswagen-cars-china-procurement/"
+          ]
+        },
+        {
+          "sourceId": "26 Wuling Cars/26_02_wuling_passenger_ev_selection.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/26 Wuling Cars/26_02_wuling_passenger_ev_selection.md",
+          "sourceSha256": "e1a11951b67cd376bb0daa7cd370e895d62e3057c79dd5f29d0847c33b4cd40a",
+          "sourceTopic": "26 Wuling Cars",
+          "slug": "wuling-passenger-car-selection",
+          "href": "/export-services/buying-guide/wuling-passenger-car-selection/",
+          "topic": "Wuling passenger car selection",
+          "image": "charging",
+          "action": "new",
+          "title": "Choosing Wuling Passenger Cars: Bingo, MINI EV and Xingguang",
+          "seoTitle": "Wuling Cars: Passenger Space, Charging and Used Checks",
+          "description": "Compare Wuling Bingo, MINI EV and Xingguang for passenger use. Check seating, PHEV range, charging functions and used Bingo PLUS condition before ordering.",
+          "status": "published",
+          "publishedOn": "2026-12-10",
+          "publishedAt": "2026-12-10T02:26:04.469688Z",
+          "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/wuling-passenger-car-selection/",
+            "https://keeyakauto.com/es/export-services/buying-guide/wuling-passenger-car-selection/"
+          ]
+        },
+        {
+          "sourceId": "28 Pre-Purchase Car Inspection/28_01_pre_purchase_car_inspection_china.md",
+          "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/28 Pre-Purchase Car Inspection/28_01_pre_purchase_car_inspection_china.md",
+          "sourceSha256": "46c1b9901daaf7b41e461f14e67d3428924e5e8cb47855c1b1e2945f623e132f",
+          "sourceTopic": "28 Pre-Purchase Car Inspection",
+          "slug": "verify-chinese-used-car-before-payment",
+          "href": "/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+          "topic": "Inspection booking and evidence",
+          "image": "inspection",
+          "action": "update",
+          "title": "Pre-Purchase Car Inspection in China: Booking and Evidence",
+          "seoTitle": "Pre-Purchase Car Inspection China: Scope, Costs & Reports",
+          "description": "Arrange a car inspection in China with a clear scope, comparable fees, VIN-linked evidence and agreed repair, reinspection and vehicle release decisions.",
+          "status": "published",
+          "publishedOn": "2026-12-10",
+          "publishedAt": "2026-12-10T02:26:04.469688Z",
+          "deploymentId": "30a12604-39a1-4c83-95b1-4ed224c77165",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+            "https://keeyakauto.com/es/export-services/buying-guide/verify-chinese-used-car-before-payment/"
+          ]
+        }
+      ],
+      "deployment": {
+        "id": "30a12604-39a1-4c83-95b1-4ed224c77165",
+        "url": "https://30a12604.keeyakauto.pages.dev",
+        "status": "success",
+        "environment": "production",
+        "createdOn": "2026-12-10T02:26:04.469688Z",
+        "previous": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+        "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+        "unchangedRuntimeBindings": true
+      },
+      "gsc": {
+        "confirmedRequests": 7,
+        "sitemap": {
+          "url": "https://keeyakauto.com/sitemap.xml",
+          "status": "submitted-success",
+          "sha256": "6bb8610d74f3e413b2df9c4ab2c0048aebd2d9808a7337197211ace599b521b3",
+          "canonicalUrls": 616,
+          "submittedAt": "2026-12-10T02:27:45.533456+00:00",
+          "receipt": "Sitemap submitted successfully",
+          "submitted": "Dec 10, 2026",
+          "lastRead": "Dec 10, 2026",
+          "gscStatus": "Success",
+          "discoveredPages": 616,
+          "discoveredVideos": 0
+        },
+        "remaining": 0,
+        "indexedSkipped": 1,
+        "actualIndexingNotGuaranteed": true
+      },
+      "completedAt": "2026-12-10T02:34:23.572033+00:00"
+    }
+  ],
+  "pendingGsc": [],
+  "topicRotation": [
+    {
+      "topic": "01 New Cars from China",
+      "lastPublishedOn": "2026-12-05"
+    },
+    {
+      "topic": "04 Car Sourcing Services",
+      "lastPublishedOn": "2026-12-05"
+    },
+    {
+      "topic": "29 Car Shipping from China",
+      "lastPublishedOn": "2026-12-05"
+    },
+    {
+      "topic": "33 Imported Car After-Sales Support",
+      "lastPublishedOn": "2026-12-05"
+    },
+    {
+      "topic": "03 Wholesale Car Procurement",
+      "lastPublishedOn": "2026-12-06"
+    },
+    {
+      "topic": "07 Hybrid Cars from China",
+      "lastPublishedOn": "2026-12-06"
+    },
+    {
+      "topic": "11 Seven-Seater SUVs from China",
+      "lastPublishedOn": "2026-12-06"
+    },
+    {
+      "topic": "30 Car Import Costs",
+      "lastPublishedOn": "2026-12-06"
+    },
+    {
+      "topic": "09 Sedans from China",
+      "lastPublishedOn": "2026-12-07"
+    },
+    {
+      "topic": "14 Cargo Vans from China",
+      "lastPublishedOn": "2026-12-07"
+    },
+    {
+      "topic": "22 Changan Cars",
+      "lastPublishedOn": "2026-12-07"
+    },
+    {
+      "topic": "32 Chinese EV Charging Compatibility",
+      "lastPublishedOn": "2026-12-07"
+    },
+    {
+      "topic": "02 Used Cars from China",
+      "lastPublishedOn": "2026-12-08"
+    },
+    {
+      "topic": "12 Pickup Trucks from China",
+      "lastPublishedOn": "2026-12-08"
+    },
+    {
+      "topic": "13 Passenger Vans from China",
+      "lastPublishedOn": "2026-12-08"
+    },
+    {
+      "topic": "21 Geely Cars",
+      "lastPublishedOn": "2026-12-08"
+    },
+    {
+      "topic": "06 Plug-in Hybrid Cars from China",
+      "lastPublishedOn": "2026-12-09"
+    },
+    {
+      "topic": "15 Mini Trucks from China",
+      "lastPublishedOn": "2026-12-09"
+    },
+    {
+      "topic": "17 MPVs from China",
+      "lastPublishedOn": "2026-12-09"
+    },
+    {
+      "topic": "18 BYD Cars",
+      "lastPublishedOn": "2026-12-09"
+    },
+    {
+      "topic": "05 Electric Cars from China",
+      "lastPublishedOn": "2026-12-10"
+    },
+    {
+      "topic": "20 Volkswagen Cars from China",
+      "lastPublishedOn": "2026-12-10"
+    },
+    {
+      "topic": "26 Wuling Cars",
+      "lastPublishedOn": "2026-12-10"
+    },
+    {
+      "topic": "28 Pre-Purchase Car Inspection",
+      "lastPublishedOn": "2026-12-10"
+    }
+  ],
+  "automationId": "keeyak-auto-4-gsc",
+  "gscSetupVerification": {
+    "verifiedOn": "2026-12-04",
+    "browserProfile": "Wang",
+    "account": "keeyaktech@gmail.com",
+    "property": "sc-domain:keeyakauto.com",
+    "basis": "Visible Chrome account and resource selector",
+    "recheckEveryRun": true
+  },
+  "contentOwnershipNotes": [
+    {
+      "href": "/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+      "sourceId": "28 Pre-Purchase Car Inspection/28_01_pre_purchase_car_inspection_china.md",
+      "reviewedOn": "2026-12-10",
+      "note": "Inspection commissioning and report acceptance. Source02A01 proposes same URL but must reconcile broader used-car buying intent before any future replacement; separate source02 condition checklist remains."
+    }
+  ]
+}

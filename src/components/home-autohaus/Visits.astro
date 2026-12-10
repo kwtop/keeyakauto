@@ -1,4 +1,5 @@
 ---
+import {spanishMessages} from '../../i18n/server';
 import VisitCarousel from './VisitCarousel.jsx';
 import {visits} from '../../data/homeRelationships.json';
 ---
@@ -6,6 +7,6 @@ import {visits} from '../../data/homeRelationships.json';
  <div class="ah-container ah-visits-heading">
   <h2 id="ah-visits-title">Life at KEEYAK</h2>
  </div>
- <VisitCarousel items={visits} client:visible={{rootMargin:'300px'}}/>
+ <VisitCarousel messages={spanishMessages(Astro.url.pathname)} items={visits} client:visible={{rootMargin:'300px'}}/>
  <noscript><div class="ah-visits-fallback">{visits.map(photo=><img src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} loading="lazy"/>)}</div></noscript>
 </section>

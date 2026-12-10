@@ -1,6 +1,9 @@
 import {vehicles,type Vehicle} from './catalog';
 import {vehicleCategory} from './vehicleCategories';
-export type DetailRecommendation=Pick<Vehicle,'kind'|'brandSlug'|'slug'|'name'|'image'|'body'|'powertrain'|'year'|'presentationImage'>&{mileageKm?:number};
+export type DetailRecommendation = Pick<Vehicle, 'kind' | 'brandSlug' | 'slug' | 'name' | 'image' | 'body' | 'powertrain' | 'year'> & {
+  presentationImage?: {src: string};
+  mileageKm?: number;
+};
 
 // These records include the trim in the model name.
 const usedModelAliases:Partial<Record<string,string>>={
@@ -27,7 +30,10 @@ export function detailRecommendations(vehicle:Vehicle):DetailRecommendation[]{
   const sameBrand=candidates.filter(v=>v.brandSlug===vehicle.brandSlug&&!sameBody.includes(v));
   return [...sameBody,...sameBrand]
    .slice(0,3)
-   .map(({kind,brandSlug,slug,name,image,body,powertrain,year,presentationImage,usedRecord})=>({kind,brandSlug,slug,name,image,body,powertrain,year,presentationImage,mileageKm:usedRecord?.mileageKm}));
+   .map(({kind,brandSlug,slug,name,image,body,powertrain,year,presentationImage,usedRecord})=>({
+    kind,brandSlug,slug,name,image,body,powertrain,year,
+    presentationImage:presentationImage?{src:presentationImage.src}:undefined,mileageKm:usedRecord?.mileageKm
+   }));
  }
  const candidates=vehicles.filter(v=>v.kind==='new'&&v.body===vehicle.body&&v.brandSlug!==vehicle.brandSlug);
  if(vehicle.powertrain!=='To confirm'){
@@ -35,10 +41,10 @@ export function detailRecommendations(vehicle:Vehicle):DetailRecommendation[]{
  }
  const brands=new Set<string>();
  const recommendations:DetailRecommendation[]=[];
- for(const {kind,brandSlug,slug,name,image,body,powertrain,year,presentationImage} of candidates){
+ for(const {kind,brandSlug,slug,name,image,body,powertrain,year} of candidates){
   if(brands.has(brandSlug)) continue;
   brands.add(brandSlug);
-  recommendations.push({kind,brandSlug,slug,name,image,body,powertrain,year,presentationImage});
+  recommendations.push({kind,brandSlug,slug,name,image,body,powertrain,year});
   if(recommendations.length===4) break;
  }
  return recommendations;

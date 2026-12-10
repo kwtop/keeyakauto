@@ -1,0 +1,80 @@
+{
+  "verifiedAt": "2026-12-08T02:20:49.314Z",
+  "viewports": [
+    1280,
+    390
+  ],
+  "pages": [
+    {
+      "href": "/export-services/buying-guide/inspect-a-used-car-from-china/",
+      "title": "Used Car Inspection in China: Mileage, History and Equipment",
+      "paragraphs": 48,
+      "tables": 1,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/es/export-services/buying-guide/inspect-a-used-car-from-china/",
+      "title": "Inspección de autos usados en China: kilometraje, historial y equipamiento",
+      "paragraphs": 48,
+      "tables": 1,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/guides/comparisons/pickup-payload-crew-cargo/",
+      "title": "Pickup Trucks for Work Crews: Payload, Cab and Cargo Fit",
+      "paragraphs": 50,
+      "tables": 3,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/es/guides/comparisons/pickup-payload-crew-cargo/",
+      "title": "Pickups para cuadrillas: carga útil, cabina y espacio de carga",
+      "paragraphs": 50,
+      "tables": 3,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+      "title": "Choosing Passenger Vans from China for Airport and Hotel Transfers",
+      "paragraphs": 40,
+      "tables": 4,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/es/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+      "title": "Cómo elegir vans de China para traslados de aeropuerto y hotel",
+      "paragraphs": 40,
+      "tables": 4,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/export-services/buying-guide/geely-china-software-parts-warranty/",
+      "title": "Geely China Imports: English Software, Parts and Warranty",
+      "paragraphs": 35,
+      "tables": 1,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    },
+    {
+      "href": "/es/export-services/buying-guide/geely-china-software-parts-warranty/",
+      "title": "Geely del mercado chino: software en inglés, repuestos y garantía",
+      "paragraphs": 35,
+      "tables": 1,
+      "coverLoaded": true,
+      "horizontalOverflow": false
+    }
+  ],
+  "fullBodyAndSpanishText": "reviewed in actual rendered pages",
+  "viewportReset": true,
+  "legacyAnchors": [
+    "used-car-checks",
+    "source-used-export",
+    "source-inspection-scope"
+  ]
+}

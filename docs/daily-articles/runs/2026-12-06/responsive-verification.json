@@ -1,0 +1,72 @@
+{
+  "verifiedAt": "2026-12-06T02:32:41.004Z",
+  "viewports": [
+    390,
+    1280
+  ],
+  "pages": [
+    {
+      "href": "/export-services/buying-guide/request-wholesale-car-quote/",
+      "horizontalOverflow": false,
+      "coverLoaded": true,
+      "tables": 2
+    },
+    {
+      "href": "/es/export-services/buying-guide/request-wholesale-car-quote/",
+      "horizontalOverflow": false,
+      "coverLoaded": true,
+      "tables": 2
+    },
+    {
+      "href": "/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+      "horizontalOverflow": false,
+      "coverLoaded": true,
+      "tables": 3
+    },
+    {
+      "href": "/es/guides/comparisons/full-hybrid-vs-mild-hybrid/",
+      "horizontalOverflow": false,
+      "coverLoaded": true,
+      "tables": 3
+    },
+    {
+      "href": "/guides/comparisons/seven-seat-suv-third-row-space/",
+      "horizontalOverflow": false,
+      "coverLoaded": true,
+      "tables": 3
+    },
+    {
+      "href": "/es/guides/comparisons/seven-seat-suv-third-row-space/",
+      "horizontalOverflow": false,
+      "coverLoaded": true,
+      "tables": 3
+    },
+    {
+      "href": "/export-services/buying-guide/calculate-car-landed-cost/",
+      "horizontalOverflow": false,
+      "coverLoaded": true,
+      "tables": 4
+    },
+    {
+      "href": "/es/export-services/buying-guide/calculate-car-landed-cost/",
+      "horizontalOverflow": false,
+      "coverLoaded": true,
+      "tables": 4
+    }
+  ],
+  "calculator": {
+    "spanishLabels": "pass after explicit server translation",
+    "oneCar": 17871.5,
+    "fourCarPerUnit": 17871.5,
+    "fourCarTotal": 71486,
+    "invalidZeroQuantity": "Both results show dash",
+    "freightAndTaxScenario": 18377.5
+  },
+  "rfqTemplate": {
+    "paragraphs": 10,
+    "mobileWidth": "334.67px, matches text column after removing default blockquote margins"
+  },
+  "limitations": [],
+  "connectionRecovery": "Fresh browser tabs restored browser control. Final production Spanish calculator visually read; default viewport reset confirmed at 1280px.",
+  "viewportReset": true
+}

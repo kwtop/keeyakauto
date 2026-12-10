@@ -1,0 +1,112 @@
+{
+  "verifiedAt": "2026-12-07T02:20:38.852Z",
+  "deployment": {
+    "id": "71d6d96c-3636-4a92-8d32-267df318c3a0",
+    "url": "https://71d6d96c.keeyakauto.pages.dev",
+    "status": "success",
+    "environment": "production",
+    "createdOn": "2026-12-07T02:20:09.9199Z",
+    "previous": "47ec067b-deef-4d9f-a03d-6dde7a2ba3d1",
+    "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+    "unchangedRuntimeBindings": true
+  },
+  "sitemap": {
+    "status": 200,
+    "sha256": "861d7765db0362421619d4478b3e589ffe7d46043dc761e8c9f2746a2ba8cfe0",
+    "canonicalUrls": 598,
+    "en": 299,
+    "es": 299,
+    "removed": []
+  },
+  "pages": [
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/sedan-size-space-clearance-safety/",
+      "status": 200,
+      "articleTextSha256": "92de61ec264412342e0c9602590ff9e052b5c6d291c43d5461901fe26e09e750",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/sedan-size-space-clearance-safety/",
+      "status": 200,
+      "articleTextSha256": "52b34e0c76b5518e120cc76600eab192ea517cbd26923f5ca229106becb545c4",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "status": 200,
+      "articleTextSha256": "9bff9ecd86511ffa0a0c688a6c2b4212f1679ae02b913f94ff01f8a9cfdd2a03",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/cargo-van-payload-dimensions/",
+      "status": 200,
+      "articleTextSha256": "fa9ef614cb5d2b9655c115a3828333b8f44604681c5b51b3cbcc721fcaf4550b",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/changan-version-verification/",
+      "status": 200,
+      "articleTextSha256": "a6b8da6f03a042bdf552f1cd77fa3c76ce00bcf550a79a4ba05faa56804b1356",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/changan-version-verification/",
+      "status": 200,
+      "articleTextSha256": "b4bc7f33deac3419b513d92bbbfea5e05327eee0b6d5c7c57985991d6d2d6a1b",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/chinese-ev-charging-standards/",
+      "status": 200,
+      "articleTextSha256": "c53de07660ae8a001d81639c88c7f566ee3456b051287adb8636ad9b2fc51217",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/chinese-ev-charging-standards/",
+      "status": 200,
+      "articleTextSha256": "108ce799bfdb9655cc3d37abb9976c2e20cb5edff710a520c90b131fdeaed524",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    }
+  ],
+  "collectionEntrances": "pass"
+}

@@ -5,6 +5,8 @@ import Footer from '../components/Footer.astro';
 import SharedHeader from '../components/home-autohaus/Header.astro';
 import SharedFooter from '../components/home-autohaus/Footer.astro';
 import Measurement from '../components/Measurement.astro';
+import LocaleAlternates from '../components/LocaleAlternates.astro';
+import {englishPath, localeFromPath} from '../i18n/locale';
 
 
 
@@ -26,8 +28,8 @@ import '../styles/site-spacing.css';
 import '../styles/image-frame-fit.css';
 interface Props { title: string; description?: string; image?: string; aboutPage?: boolean; cinematicHome?: boolean; homeCoral?:boolean; nestHome?:boolean; socialType?:'website'|'article'; }
 const {title,description='Explore passenger-car models, review the details and prepare your vehicle requirements with KEEYAK Auto.',image='/images/scene-diversity-20261020/toyota-camry-business-district.webp',cinematicHome=false,homeCoral=false,nestHome=false,socialType='website'}=Astro.props;
-const path=Astro.url.pathname;
-const canonical=new URL(path==='/404/'?'/404.html':path,Astro.site).href;
+const path=englishPath(Astro.url.pathname);
+const canonical=new URL(path==='/404/'?'/404.html':Astro.url.pathname,Astro.site).href;
 const socialImage=new URL(image,Astro.site).href;
 const isHome=path==='/';
 const isCatalog=['/new-cars/','/used-cars/','/new-cars/brands/','/used-cars/brands/'].includes(path)||/\/(new-cars|used-cars)\/page\//.test(path);
@@ -39,10 +41,11 @@ const innerEditorial=nestSite&&!isHome;
 const redesignedInner=innerEditorial&&!/^\/(?:new-cars|used-cars|admin)(?:\/|$)/.test(path);
 ---
 <!doctype html>
-<html lang="en"><head>
+<html lang={localeFromPath(Astro.url.pathname)}><head>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#ffffff" /><meta name="robots" content={path==='/quote/thank-you/'?'noindex,follow':'index,follow,max-image-preview:large'} /><meta name="description" content={description} />
 <link rel="canonical" href={canonical}/>
+<LocaleAlternates {canonical}/>
 {path.startsWith('/about/news/')&&<link rel="alternate" type="application/rss+xml" title="KEEYAK News &amp; Events" href="/rss.xml"/>}
 <meta property="og:url" content={canonical}/><meta property="og:type" content={socialType} /><meta property="og:title" content={`${title} | KEEYAK Auto`} /><meta property="og:description" content={description} /><meta property="og:image" content={socialImage} />
 <link rel="icon" href="/favicon.png" type="image/png" sizes="256x256" /><link rel="preload" href={innerEditorial?'/fonts/InterDisplay-Medium.woff2':'/fonts/InterVariable.woff2'} as="font" type="font/woff2" crossorigin />

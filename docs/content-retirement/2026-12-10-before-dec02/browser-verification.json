@@ -1,0 +1,35 @@
+{
+  "verifiedAt": "2026-12-10T10:00:24.801564+00:00",
+  "viewports": [
+    1280,
+    390
+  ],
+  "locales": [
+    "en",
+    "es-419"
+  ],
+  "hubArticleLinksPerLocale": 17,
+  "topicGroups": 6,
+  "featuredCards": 3,
+  "countrySection": false,
+  "horizontalOverflow": false,
+  "hubImagesLoaded": true,
+  "hydratedVehiclePages": [
+    {
+      "path": "/new-cars/toyota/corolla/",
+      "pendingIslands": 0,
+      "retainedLinks": [
+        "/export-services/buying-guide/request-wholesale-car-quote/"
+      ]
+    },
+    {
+      "path": "/es/used-cars/byd/seagull/",
+      "pendingIslands": 0,
+      "retainedLinks": [
+        "/es/export-services/buying-guide/verify-chinese-used-car-before-payment/"
+      ]
+    }
+  ],
+  "initialSandboxPreview": "Could not connect from browser; verified successfully after authorized localhost-only preview outside sandbox.",
+  "previewTabClosed": true
+}

@@ -47,7 +47,7 @@ body.about-profile #main .about-page .ap-intro-details h2{margin-bottom:12px;fon
 body.about-profile #main .about-page .ap-intro-details p{font-weight:400;line-height:1.75}
 body.about-profile #main .about-page .ap-button{display:inline-flex;align-items:center;justify-content:center;gap:24px;min-height:52px;padding:12px 24px;border:0;border-radius:999px;background:#222422;color:#fff;font:500 16px/24px var(--body);box-shadow:0 1px 2px #20232014,0 4px 8px #2023200f,0 12px 24px #20232008;transition:background-color 180ms,box-shadow 180ms}
 .about-page .ap-button svg{flex:0 0 auto}
-body.about-profile #main .about-page :is(.ap-button,.ap-text-link,.ap-photo figcaption,.cp-document-viewer footer) svg{display:block}
+body.about-profile #main .about-page :is(.ap-button,.ap-photo figcaption,.cp-document-viewer footer) svg{display:block}
 .about-page .ap-photo{min-width:0}
 .about-page .ap-photo-mat{display:block;padding:8px;background:#fff;border-radius:24px;box-shadow:var(--ap-photo-shadow)}
 .about-page .ap-photo img{display:block;width:100%;height:auto;border-radius:16px;object-fit:contain}
@@ -59,9 +59,14 @@ body.about-profile #main .about-page .ap-facts{display:grid;grid-template-column
 .about-page .ap-facts>div+div{box-shadow:-1px 0 0 #dcded6}
 .about-page .ap-facts dt{font:var(--ap-caption);color:var(--ap-muted);max-width:240px}
 body.about-profile #main .about-page .ap-facts dd{order:-1;font:var(--ap-heading-3);letter-spacing:-.04em;white-space:nowrap}
-.about-page .ap-text-link{display:inline-flex;align-items:center;gap:12px;min-height:44px}
-.about-page .ap-people-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.about-page .ap-people-photos .ap-photo img{aspect-ratio:4/3;object-fit:cover;object-position:center 60%}
+.about-page .ap-text-link{display:inline-flex;align-items:center;min-height:44px}
+.about-page .ap-news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.about-page .ap-news-card{display:block;border-radius:24px}
+.about-page .ap-news-card img{aspect-ratio:4/3;object-fit:cover;object-position:center 60%}
+.about-page .ap-news-card-copy{display:grid;gap:4px;padding:12px 8px 0;text-align:center}
+body.about-profile #main .about-page .ap-news-card h3{font:500 17px/1.4 var(--body);letter-spacing:-.02em}
+.about-page .ap-news-card time{font:var(--ap-caption);color:var(--ap-muted)}
+.about-page .ap-news-card:is(:hover,:focus-visible) h3{text-decoration:underline;text-underline-offset:3px}
 .about-page .ap-news-link{display:flex;width:fit-content;margin:24px auto 0;font:var(--ap-caption)}
 body.about-profile #main .about-page .ap-faq{max-width:880px;padding-block:64px 96px}
 .about-page .ap-faq>details{box-shadow:0 1px 0 #e5e7e2}
@@ -115,7 +120,6 @@ body.about-profile #main .about-page .cp-document-viewer>header p{font:var(--ap-
  .about-page .ap-news-link{margin-left:0}
  .about-page .ap-photo-mat{padding:5px;border-radius:25px;box-shadow:var(--tc-photo-shadow)}
  .about-page .ap-photo img{border-radius:20px}
- .about-page .ap-people-photos .ap-photo img{aspect-ratio:4/3;object-fit:cover}
  body.about-profile #main .about-page .ap-facts{margin-top:36px}
  .about-page .cp-document-list{
   display:grid;
@@ -189,7 +193,7 @@ body.about-profile #main .about-page .cp-document-viewer>header p{font:var(--ap-
  body.about-profile #main .about-page .ap-wrap{width:calc(100% - 64px)}
  .about-page .ap-section{padding-top:80px}
  body.about-profile #main .about-page #team{padding-top:80px}
- .about-page .ap-people-photos{gap:16px}
+ .about-page .ap-news-grid{gap:16px}
  .about-page .cp-document-well{height:224px}
  .about-page .cp-document-caption{padding-inline:4px}
  .about-page .cp-record-grid{gap:16px}
@@ -223,8 +227,8 @@ body.about-profile #main .about-page .cp-document-viewer>header p{font:var(--ap-
  body.about-profile #main .about-page #team{padding-top:64px}
  .about-page .ap-heading{margin-bottom:32px}
  body.about-profile #main .ap-heading>p{margin-top:16px}
- .about-page .ap-people-photos{grid-template-columns:1fr;gap:32px}
- .about-page .ap-people-photos .ap-photo img{aspect-ratio:auto;object-fit:contain}
+ .about-page .ap-news-grid{grid-template-columns:1fr;gap:32px}
+ .about-page .ap-news-card img{aspect-ratio:auto;object-fit:contain}
  body.about-profile #main .about-page .ap-faq{padding-block:40px 64px}
  .about-page .ap-faq summary{font:500 16px/24px var(--body);padding-block:24px;gap:16px}
  .about-page .ap-faq-answer{padding-right:0}

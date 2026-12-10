@@ -1,0 +1,29 @@
+{
+  "verifiedAt": "2026-12-10T02:34:23.572033+00:00",
+  "date": "2026-12-10",
+  "dailyArticles": 4,
+  "distinctTopics": 4,
+  "newEnglishArticles": 3,
+  "updatedEnglishArticles": 1,
+  "fullSpanishPairs": 4,
+  "canonicalUrls": 616,
+  "en": 308,
+  "es": 308,
+  "allPriorCanonicalUrlsPreserved": true,
+  "productionDeployment": "30a12604-39a1-4c83-95b1-4ed224c77165",
+  "runtimeConfigUnchanged": true,
+  "sitemapSubmission": "Sitemap submitted successfully",
+  "gscDiscoveredPages": 616,
+  "confirmedIndexingRequests": 7,
+  "alreadyIndexedSkipped": 1,
+  "pendingGsc": 0,
+  "sharedLedgerMatches": true,
+  "sourceHashesUnchanged": true,
+  "unselectedSpanishRecordsUnchanged": true,
+  "automation": {
+    "id": "keeyak-auto-4-gsc",
+    "status": "ACTIVE",
+    "rrule": "FREQ=DAILY;BYHOUR=10;BYMINUTE=0;BYSECOND=0",
+    "timezone": "Asia/Shanghai"
+  }
+}

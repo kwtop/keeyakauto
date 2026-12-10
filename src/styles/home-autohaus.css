@@ -63,6 +63,11 @@ html:has(body.autohaus-home){scroll-padding-top:90px}.autohaus-home [id]{scroll-
 .ah-model-tabs a:not([data-active=true]):hover{background:#e8e8e4;color:var(--ah-ink)}
 .ah-model-tabs a:focus-visible{outline:2px solid #8b6b00;outline-offset:3px}
 
-/* The hero's single action uses the brand yellow so it stands out against the dark photograph. */
-.ah-hero-copy>.ah-action{min-height:56px;padding:16px 28px;background:var(--brand-yellow,#f5c400);color:#212121;font-size:16px;font-weight:600}
-.ah-hero-copy>.ah-action:hover{background:#ffd633}
+.ah-hero-copy > .ah-action {
+  background: #484a4e;
+  box-shadow: var(--ah-button-shadow), inset 0 0 0 1px #ffffff2b;
+}
+.ah-hero-copy > .ah-action:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}

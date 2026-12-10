@@ -1,7 +1,9 @@
+import {useSiteCopy} from "../../i18n/react";
 import {useEffect,useState} from 'react';
 
 /** Sticky jump links below the overview; keeps the quote action in reach on long detail pages. */
 export default function SectionNav({name,links,quoteHref,quoteLabel}:{name:string;links:{id:string;label:string;short:string}[];quoteHref:string;quoteLabel:string}){
+ const {href: localeHref, t} = useSiteCopy();
  const [active,setActive]=useState(''),[pinned,setPinned]=useState(false);
  useEffect(()=>{
   const update=()=>{
@@ -14,9 +16,9 @@ export default function SectionNav({name,links,quoteHref,quoteLabel}:{name:strin
   };
   update();window.addEventListener('scroll',update,{passive:true});return()=>window.removeEventListener('scroll',update);
  },[links]);
- return <nav className={'vd-section-nav'+(pinned?' vd-section-nav--pinned':'')} aria-label={name+' sections'}>
+ return <nav className={'vd-section-nav'+(pinned?' vd-section-nav--pinned':'')} aria-label={t('Sections for {model}', {model:name})}>
   <span className="vd-section-nav-name">{name}</span>
-  <div className="vd-section-nav-links">{links.map(link=><a key={link.id} href={'#'+link.id} aria-current={active===link.id?'location':undefined}><span className="vd-section-nav-full">{link.label}</span><span className="vd-section-nav-short" aria-hidden="true">{link.short}</span></a>)}</div>
-  <div className="vd-section-nav-end"><a className="vd-action vd-section-nav-action" href={quoteHref} tabIndex={pinned?undefined:-1} aria-hidden={pinned?undefined:true}>{quoteLabel}</a></div>
+  <div className="vd-section-nav-links">{links.map(link=><a key={link.id} href={'#'+link.id} aria-current={active===link.id?'location':undefined}><span className="vd-section-nav-full">{t(link.label)}</span><span className="vd-section-nav-short" aria-hidden="true">{t(link.short)}</span></a>)}</div>
+  <div className="vd-section-nav-end"><a className="vd-action vd-section-nav-action" href={localeHref(quoteHref)} tabIndex={pinned?undefined:-1} aria-hidden={pinned?undefined:true}>{t(quoteLabel)}</a></div>
  </nav>;
 }

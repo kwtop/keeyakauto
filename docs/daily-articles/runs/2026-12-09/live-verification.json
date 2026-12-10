@@ -1,0 +1,112 @@
+{
+  "verifiedAt": "2026-12-09T02:29:34.504Z",
+  "deployment": {
+    "id": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+    "url": "https://b874abda.keeyakauto.pages.dev",
+    "status": "success",
+    "environment": "production",
+    "createdOn": "2026-12-09T02:29:07.93408Z",
+    "previous": "530bd403-021b-416c-8272-080c52431479",
+    "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+    "unchangedRuntimeBindings": true
+  },
+  "sitemap": {
+    "status": 200,
+    "sha256": "9d23dc33f3274e798b6a3cb0f2e0eb748aab871da5d5fd4b7a38bff67f0a72d1",
+    "canonicalUrls": 610,
+    "en": 305,
+    "es": 305,
+    "removed": []
+  },
+  "pages": [
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/phev-fleet-running-costs/",
+      "status": 200,
+      "articleTextSha256": "a3c28abe5a3f35c1732d4f485a3e9cabc19f9daaf79bd6d86e7483ae389df6f7",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/phev-fleet-running-costs/",
+      "status": 200,
+      "articleTextSha256": "9cee2a5e0f609b0c5af6d216ffb17dd1b35fc94eb2b17e5867e200884909167f",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+      "status": 200,
+      "articleTextSha256": "88c4d98e560a8ee64c5adffa8412c26d0afa65d20b301c37b4e61f84a46a088b",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/choose-mini-truck-cab-bed-delivery/",
+      "status": 200,
+      "articleTextSha256": "a8f9df4386a41f9779e377f888e6d7fd773c9b7aef4357081f06bb27c3e886cd",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+      "status": 200,
+      "articleTextSha256": "6f0bfadd221c28330614fbc13fba556bd21440384f70fe0a4433e72dddbef761",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/family-mpv-vs-seven-seat-suv/",
+      "status": 200,
+      "articleTextSha256": "845948e3ed91b4dc752255c1c966df4a3106ff20a1cb65a193f9325abbdbec05",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/byd-export-supplier/",
+      "status": 200,
+      "articleTextSha256": "a77477e4b2367144683b8ac460f225dd13d5bd4b4b1f64039240d92f2eb6308c",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/byd-export-supplier/",
+      "status": 200,
+      "articleTextSha256": "1d71c108527724a3cd02335331ca4a122a9b1babc836232ce3cc0caf9ea78a17",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    }
+  ],
+  "collectionEntrances": "pass"
+}

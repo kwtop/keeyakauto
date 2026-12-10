@@ -1,27 +1,25 @@
 ---
-import {ArrowUpRight} from '@lucide/astro';
 import TrustLayout from '../../layouts/TrustLayout.astro';
 import {aboutLinks} from '../../data/company';
-import {trustMedia} from '../../data/trustMedia';
+import {aboutCardPhotos} from '../../data/aboutCardPhotos';
 
-const photos = [trustMedia('office-original'), trustMedia('vietnam-original')];
 const summaries = [
   'Meet the Hangzhou team and view our company credentials and records.',
   'See reports and photographs from exhibitions, office gatherings and team trips.'
 ];
 ---
-<TrustLayout title="About KEEYAK Auto" description="Meet the team behind KEEYAK Auto, view company records and explore news and events." group="about" label="About Us" image={photos[0].src} pageType="CollectionPage" collection={aboutLinks.map(link => ({name: link.label, url: link.href}))}>
+<TrustLayout title="About KEEYAK Auto" description="Meet the team behind KEEYAK Auto, view company records and explore news and events." group="about" label="About Us" image={aboutCardPhotos['/about/company-profile/'].src} pageType="CollectionPage" collection={aboutLinks.map(link => ({name: link.label, url: link.href}))}>
   <header class="tc-wrap tc-opening about-overview-heading">
     <h1>About KEEYAK</h1>
-    <div><p>Get to know the people behind your vehicle export. Explore our company, credentials and stories from the team.</p><a class="about-contact-link" href="/contact/">Talk to our team<ArrowUpRight size={18} aria-hidden="true"/></a></div>
+    <div><p>Get to know the people behind your vehicle export. Explore our company, credentials and stories from the team.</p><a class="about-contact-link" href="/contact/">Talk to our team</a></div>
   </header>
   <section class="tc-wrap about-overview-grid" aria-label="Explore KEEYAK">
     {aboutLinks.map((link, index) => {
-      const photo = photos[index];
-      return <a class="about-overview-card" href={link.href} aria-labelledby={`about-entry-${index}`}>
-        <img src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} decoding="async" fetchpriority={index===0?'high':'auto'}/>
+      const photo = aboutCardPhotos[link.href];
+      return <a class:list={['about-overview-card', { 'about-overview-card--profile': link.href === '/about/company-profile/' }]} href={link.href} aria-labelledby={`about-entry-${index}`}>
+        <img src={photo.src} srcset={photo.srcset} sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1439px) 44vw, 640px" width={photo.width} height={photo.height} alt={photo.alt} decoding="async" fetchpriority={index===0?'high':'auto'}/>
         <div class="about-overview-copy">
-          <div class="about-card-title"><h2 id={`about-entry-${index}`}>{link.label}</h2><span class="about-card-arrow"><ArrowUpRight size={21} aria-hidden="true"/></span></div>
+          <h2 id={`about-entry-${index}`}>{link.label}</h2>
           <p>{summaries[index]}</p>
         </div>
       </a>;
@@ -47,7 +45,7 @@ const summaries = [
   }
   :global(body.inner-autohaus #main) .about-overview-heading h1 { margin: 0 auto; }
   :global(body.inner-autohaus #main) .about-overview-heading p { max-width: 52ch; margin: 0 auto; color: #606060; font-size: 18px; line-height: 1.8; }
-  .about-contact-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 6px; padding: 0 22px; border-radius: 999px; background: #212121; color: #fff !important; font-size: 14px; font-weight: 500; text-decoration: none !important; }
+  .about-contact-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 6px; padding: 0 22px; border-radius: 999px; background: #212121; color: #fff !important; font-size: 14px; font-weight: 500; text-decoration: none !important; }
   .about-contact-link:hover { background: #000; }
   .about-overview-grid {
     display: grid;
@@ -78,6 +76,7 @@ const summaries = [
     object-position: center 44%;
     border-radius: 20px;
   }
+  .about-overview-card--profile img { object-position: 33% center; }
   :global(body.inner-autohaus #main) .about-overview-copy {
     position: absolute;
     inset: auto 4px 4px;
@@ -87,8 +86,6 @@ const summaries = [
     border-radius: 0 0 20px 20px;
     background: linear-gradient(to top, #000000d6 0%, #00000080 55%, #0000 100%);
   }
-  .about-card-title { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-  .about-card-arrow { display: grid; flex: none; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #f5c400; color: #212121; }
   :global(body.inner-autohaus #main) .about-overview-copy h2 { margin: 0; color: #fff; font-size: clamp(24px, 2.2vw, 32px); line-height: 1.15; }
   :global(body.inner-autohaus #main) .about-overview-copy p { max-width: 46ch; margin: 0; color: #ffffffd9; font-size: 16px; line-height: 1.6; }
   @media (max-width: 809px) {
@@ -97,7 +94,7 @@ const summaries = [
   }
   @media (max-width: 639px) {
     .about-overview-grid { grid-template-columns: minmax(0, 1fr); }
-    .about-overview-card img { aspect-ratio: 4 / 5; }
+    .about-overview-card img { aspect-ratio: 1; }
     :global(body.inner-autohaus #main) .about-overview-copy h2 { font-size: 24px; }
   }
   @media (prefers-reduced-motion: reduce) { .about-overview-card { transition: none; } }

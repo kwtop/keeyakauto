@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-10",
+  "account": "keeyaktech@gmail.com",
+  "property": "sc-domain:keeyakauto.com",
+  "dailyLimit": 10,
+  "confirmedRequests": [
+    "https://keeyakauto.com/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+    "https://keeyakauto.com/es/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+    "https://keeyakauto.com/export-services/buying-guide/volkswagen-cars-china-procurement/",
+    "https://keeyakauto.com/es/export-services/buying-guide/volkswagen-cars-china-procurement/",
+    "https://keeyakauto.com/export-services/buying-guide/wuling-passenger-car-selection/",
+    "https://keeyakauto.com/es/export-services/buying-guide/wuling-passenger-car-selection/",
+    "https://keeyakauto.com/es/export-services/buying-guide/verify-chinese-used-car-before-payment/"
+  ],
+  "sitemap": {
+    "url": "https://keeyakauto.com/sitemap.xml",
+    "status": "submitted-success",
+    "sha256": "6bb8610d74f3e413b2df9c4ab2c0048aebd2d9808a7337197211ace599b521b3",
+    "canonicalUrls": 616,
+    "submittedAt": "2026-12-10T02:27:45.533456+00:00",
+    "receipt": "Sitemap submitted successfully",
+    "submitted": "Dec 10, 2026",
+    "lastRead": "Dec 10, 2026",
+    "gscStatus": "Success",
+    "discoveredPages": 616,
+    "discoveredVideos": 0
+  },
+  "urls": [
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+      "date": "2026-12-10",
+      "sourceId": "05 Electric Cars from China/05_02_ev_fleet_range_battery_selection.md",
+      "locale": "en",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-10T02:27:45.582Z",
+          "status": "pending",
+          "evidence": "Production full text verified; sitemap visible submitted-success and616 discovered pages. URL Inspection not yet performed."
+        },
+        {
+          "at": "2026-12-10T02:28:28.404Z",
+          "status": "requested",
+          "evidence": "Inspection: URL is unknown to Google. Fresh live test Dec10 10:28AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog: URL added to priority crawl queue."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+      "date": "2026-12-10",
+      "sourceId": "05 Electric Cars from China/05_02_ev_fleet_range_battery_selection.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-10T02:29:09.346Z",
+          "status": "requested",
+          "evidence": "Inspection: Discovered currently not indexed. Fresh live test Dec10 10:28AM: URL is available to Google; Page can be indexed. Visible Indexing requested receipt: URL added to priority crawl queue."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/volkswagen-cars-china-procurement/",
+      "date": "2026-12-10",
+      "sourceId": "20 Volkswagen Cars from China/20_01_volkswagen_china_procurement.md",
+      "locale": "en",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-10T02:29:50.929Z",
+          "status": "requested",
+          "evidence": "Inspection: Discovered currently not indexed. Fresh live test Dec10 10:29AM: URL is available to Google; Page can be indexed. Visible Indexing requested receipt: URL added to priority crawl queue."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/volkswagen-cars-china-procurement/",
+      "date": "2026-12-10",
+      "sourceId": "20 Volkswagen Cars from China/20_01_volkswagen_china_procurement.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-10T02:30:36.931Z",
+          "status": "requested",
+          "evidence": "Inspection: Discovered currently not indexed. Fresh live test Dec10 10:30AM: URL is available to Google; Page can be indexed. Visible Indexing requested receipt: URL added to priority crawl queue."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/wuling-passenger-car-selection/",
+      "date": "2026-12-10",
+      "sourceId": "26 Wuling Cars/26_02_wuling_passenger_ev_selection.md",
+      "locale": "en",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-10T02:31:18.439Z",
+          "status": "requested",
+          "evidence": "Inspection: Discovered currently not indexed. Fresh live test Dec10 10:30AM: URL is available to Google; Page can be indexed. Visible Indexing requested receipt: URL added to priority crawl queue."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/wuling-passenger-car-selection/",
+      "date": "2026-12-10",
+      "sourceId": "26 Wuling Cars/26_02_wuling_passenger_ev_selection.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-10T02:31:59.957Z",
+          "status": "requested",
+          "evidence": "Inspection: URL is unknown to Google. Fresh live test Dec10 10:31AM: URL is available to Google; Page can be indexed. Visible Indexing requested receipt: URL added to priority crawl queue."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+      "date": "2026-12-10",
+      "sourceId": "28 Pre-Purchase Car Inspection/28_01_pre_purchase_car_inspection_china.md",
+      "locale": "en",
+      "status": "indexed",
+      "events": [
+        {
+          "at": "2026-12-10T02:32:18.121Z",
+          "status": "indexed",
+          "evidence": "Current URL Inspection Dec10: URL is on Google; Page is indexed; HTTPS and one valid Breadcrumbs. Skipped Request indexing according to workflow; revised page included in new sitemap."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+      "date": "2026-12-10",
+      "sourceId": "28 Pre-Purchase Car Inspection/28_01_pre_purchase_car_inspection_china.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-10T02:33:02.711Z",
+          "status": "requested",
+          "evidence": "Inspection: URL is unknown to Google. Fresh live test Dec10 10:32AM: URL is available to Google; Page can be indexed. Visible Indexing requested receipt: URL added to priority crawl queue."
+        }
+      ]
+    }
+  ],
+  "browserVerification": {
+    "checkedOn": "2026-12-10",
+    "browser": "Wang Chrome",
+    "account": "keeyaktech@gmail.com",
+    "property": "sc-domain:keeyakauto.com"
+  }
+}

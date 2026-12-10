@@ -1,0 +1,112 @@
+{
+  "verifiedAt": "2026-12-10T02:26:51.317Z",
+  "deployment": {
+    "id": "30a12604-39a1-4c83-95b1-4ed224c77165",
+    "url": "https://30a12604.keeyakauto.pages.dev",
+    "status": "success",
+    "environment": "production",
+    "createdOn": "2026-12-10T02:26:04.469688Z",
+    "previous": "b874abda-97f6-4547-9b9a-4f786a4150a9",
+    "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+    "unchangedRuntimeBindings": true
+  },
+  "sitemap": {
+    "status": 200,
+    "sha256": "6bb8610d74f3e413b2df9c4ab2c0048aebd2d9808a7337197211ace599b521b3",
+    "canonicalUrls": 616,
+    "en": 308,
+    "es": 308,
+    "removed": []
+  },
+  "pages": [
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+      "status": 200,
+      "articleTextSha256": "da84e9a4394d06ba3ca1bae0dd8a415bfe06a9c24ff5fed805d8cb3bcdd04571",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/electric-car-fleet-range-battery-selection/",
+      "status": 200,
+      "articleTextSha256": "ccf33e6b7787198d765861a020a21c0dc0129cf47fe9770d78036e628f948de1",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/volkswagen-cars-china-procurement/",
+      "status": 200,
+      "articleTextSha256": "418476898f7df1f4546f051584d57f12a48ad3c785e3dca2725563b088bcbae2",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/volkswagen-cars-china-procurement/",
+      "status": 200,
+      "articleTextSha256": "bcfd8e481655a59872214d565ea4bdcd5de2179cd4d0c71600dd002c568069ea",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/wuling-passenger-car-selection/",
+      "status": 200,
+      "articleTextSha256": "35f83f1ab8955191d06f63150a13d5f373d01e8c9deb13f90107bc0ffb91a2f3",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/wuling-passenger-car-selection/",
+      "status": 200,
+      "articleTextSha256": "fb4839793237fb4aee1a46ce830e1cf939afff1a91d39b69f0bc30ac9f555c72",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+      "status": 200,
+      "articleTextSha256": "5340682a7a9ac25d2f5411f963a34981157a27f5e510dffe233a068cb909ec17",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/verify-chinese-used-car-before-payment/",
+      "status": 200,
+      "articleTextSha256": "50f596c0cccb5f50dbd5d77c979d796bb3cd41de4a78b38de228b0178bfe679f",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    }
+  ],
+  "collectionEntrances": "pass"
+}

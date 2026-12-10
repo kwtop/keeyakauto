@@ -1,9 +1,11 @@
 import { buyingGuide, servicePages, afterSalesPage, type EditorialPage, type EditorialSection } from './editorial';
+import { caseStudiesLink } from './exportCaseStudies';
 
 export const exportLinks = [
   { label: 'Buying Guide', href: '/export-services/buying-guide/', summary: 'Compare offers and see what to check before placing an order.' },
   { label: 'Sourcing & Inspection', href: '/export-services/sourcing-inspection/', summary: 'See how we find cars and arrange inspections before release.' },
   { label: 'Shipping & Delivery', href: '/export-services/shipping-support/', summary: 'Plan the route, shipping documents and vehicle handover.' },
+  caseStudiesLink,
   { label: 'After-sales Support', href: '/export-services/after-sales/', summary: 'Get help with a vehicle issue or parts request after delivery.' },
   { label: 'FAQ', href: '/export-services/faq/', summary: 'Get answers about stock, payment, inspections and shipping.' }
 ];

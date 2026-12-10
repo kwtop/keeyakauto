@@ -1,0 +1,34 @@
+{
+  "articles": [
+    {
+      "slug": "electric-car-fleet-range-battery-selection",
+      "sectionCount": 9,
+      "blockShapes": "equal",
+      "orderedLinks": "equal",
+      "faq": 5
+    },
+    {
+      "slug": "volkswagen-cars-china-procurement",
+      "sectionCount": 7,
+      "blockShapes": "equal",
+      "orderedLinks": "equal",
+      "faq": 5
+    },
+    {
+      "slug": "wuling-passenger-car-selection",
+      "sectionCount": 7,
+      "blockShapes": "equal",
+      "orderedLinks": "equal",
+      "faq": 5
+    },
+    {
+      "slug": "verify-chinese-used-car-before-payment",
+      "sectionCount": 15,
+      "blockShapes": "equal",
+      "orderedLinks": "equal",
+      "faq": 5
+    }
+  ],
+  "unselectedEnglishRecords": "unchanged",
+  "numericReview": "Formulas, model years, range cycles, charging intervals and vehicle table values reviewed against English"
+}

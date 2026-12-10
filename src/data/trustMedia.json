@@ -1,4 +1,19 @@
 {
+  "yunnan-lijiang-team": {
+    "src": "/images/company/yunnan-2026/lijiang-team-at-snow-mountain.webp",
+    "srcset": "/images/company/yunnan-2026/lijiang-team-at-snow-mountain-640.webp 640w, /images/company/yunnan-2026/lijiang-team-at-snow-mountain.webp 1080w",
+    "width": 1080,
+    "height": 810,
+    "original": "/images/company/yunnan-2026/lijiang-team-at-snow-mountain-full.webp",
+    "kind": "original"
+  },
+  "yunnan-kunming-dali-team": {
+    "src": "/images/company/yunnan-2026/team-by-the-lake.webp",
+    "srcset": "/images/company/yunnan-2026/team-by-the-lake-640.webp 640w, /images/company/yunnan-2026/team-by-the-lake.webp 1620w",
+    "width": 1620,
+    "height": 1080,
+    "kind": "original"
+  },
   "sourcing-branded": {
     "src": "/images/export-variety-20261030/sourcing-branded-1440.webp",
     "srcset": "/images/export-variety-20261030/sourcing-branded-480.webp 480w, /images/export-variety-20261030/sourcing-branded-960.webp 960w, /images/export-variety-20261030/sourcing-branded-1440.webp 1440w",
@@ -78,6 +93,13 @@
     "height": 1448,
     "kind": "refined",
     "original": "/images/company/records/algeria-2026-01.webp"
+  },
+  "algeria-wide-booth-2026": {
+    "src": "/images/company/news-archive/algeria-2026-wide-booth.webp",
+    "srcset": "/images/company/news-archive/algeria-2026-wide-booth.webp 1500w",
+    "width": 1500,
+    "height": 1125,
+    "kind": "original"
   },
   "team": {
     "src": "/images/trust-20261021/team-1440.webp",

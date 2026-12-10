@@ -1,9 +1,11 @@
 import {trustPages, type TrustBlock, type TrustIconName} from './trustContent';
 import type {GuideEditorial} from './guideEditorial';
 import {procurementGuides} from './procurementGuides';
+import {vehicleBuyingArticles} from './vehicleBuyingArticles';
+import {isWithdrawnGuideHref} from './guidePublication';
 
 export const buyingGuidePath = '/export-services/buying-guide/';
-export const buyingGuideUpdated = '2026-11-06';
+export const buyingGuideUpdated = '2026-12-10';
 export const buyingGuideInquiry = '/quote/?service=buying-guide';
 export const guideArticlePath = (slug: string) => buyingGuidePath + slug + '/';
 
@@ -38,6 +40,8 @@ const categories: GuideCategory[] = [
   {
     id: 'getting-started', name: 'Getting started', icon: 'car',
     entries: [
+      {slug: 'volkswagen-cars-china-procurement', title: 'Volkswagen Cars from China: A Procurement Guide for Importers', description: 'Specify Volkswagen versions, mixed-model order checks, import documents and support responsibilities.'},
+      {slug: 'choose-car-sourcing-agent-china', title: 'How to choose a car sourcing agent in China', description: 'Compare responsibilities, service fees and contract terms for a vehicle sourcing appointment.'},
       {
         slug: 'how-to-buy-cars-from-china', title: 'How to buy cars from China in six steps',
         description: 'Follow a vehicle order from the first sourcing brief to arrival. See what records to review before moving to the next step.',
@@ -64,6 +68,12 @@ const categories: GuideCategory[] = [
   {
     id: 'vehicle-and-destination', name: 'Vehicle and destination', icon: 'globe',
     entries: [
+      {slug: 'electric-car-fleet-range-battery-selection', title: 'Electric Cars for Fleet Use: Choosing Models from China', description: 'Match usable battery energy, range cycles and drivetrain versions to your fleet routes.'},
+      {slug: 'wuling-passenger-car-selection', title: 'Choosing Wuling Passenger Cars: Bingo, MINI EV and Xingguang', description: 'Compare seats, luggage fit, electric range and charging on the exact passenger-car versions.'},
+      {slug: 'choose-mini-truck-cab-bed-delivery', title: 'Choose a Mini Truck for Delivery: Cab, Cargo Bed and Access', description: 'Compare cab seating, usable bed dimensions and access on the delivery route.'},
+      {slug: 'geely-china-software-parts-warranty', title: 'Geely China Imports: English Software, Parts and Warranty', description: 'Verify software functions, VIN-matched parts and the provider behind repair cover.'},
+      {slug: 'cargo-van-payload-dimensions', title: 'Cargo Van Payload and Dimensions for Urban Deliveries', description: 'Match payload, door openings and body dimensions to the route and load.'},
+      {slug: 'changan-version-verification', title: 'Changan CS75 PLUS Version Check', description: 'Match generation, powertrain, build date and equipment to the quoted vehicles.'},
       {
         slug: 'check-car-import-eligibility', title: 'Can you import and register this version?',
         description: 'Check a China-market car against local requirements for registration, equipment, charging and connected features.',
@@ -80,6 +90,8 @@ const categories: GuideCategory[] = [
   {
     id: 'pricing-and-payment', name: 'Quotes, costs and payment', icon: 'wallet',
     entries: [
+      {slug: 'phev-fleet-running-costs', title: 'Is a Plug-in Hybrid from China Worth It for Your Fleet?', description: 'Calculate fleet energy costs and payback using realistic charging access and route data.'},
+      {slug: 'byd-export-supplier', title: 'How to Choose a BYD Export Supplier and Structure an Order', description: 'Compare exact trims, supplier responsibilities and the cost of mixed-model batches.'},
       {
         slug: 'compare-car-export-quotes', title: 'How to compare car export quotes',
         description: 'Review the vehicle, seller, price, inspection terms and handover details on competing written offers.',
@@ -181,6 +193,7 @@ const categories: GuideCategory[] = [
   {
     id: 'arrival-and-support', name: 'Arrival and after-sales', icon: 'support',
     entries: [
+      {slug: 'chinese-car-diagnostics-parts-software', title: 'Chinese car diagnostics, parts and software support', description: 'Prepare workshop diagnostics, VIN-based parts orders and supported software handover.'},
       {
         slug: 'vehicle-arrival-checklist', title: 'What to check when your cars arrive',
         description: 'Prepare for collection, compare the cars with the departure records and document any discrepancies.',
@@ -206,11 +219,13 @@ const categories: GuideCategory[] = [
 
 export const buyingGuideCategories = categories.map(category => ({
   ...category,
-  entries: category.entries.map(entry => {
+  entries: category.entries.filter(entry => !isWithdrawnGuideHref(entry.href ?? guideArticlePath(entry.slug))).map(entry => {
+    const article = vehicleBuyingArticles.find(article => article.slug === entry.slug);
+    if (article) return {...entry, title: article.title, description: article.description};
     const editorial = procurementGuides[entry.slug];
     return editorial ? {...entry, title: editorial.title, description: editorial.description} : entry;
   }),
-}));
+})).filter(category => category.entries.length > 0);
 
 export function guideEntryHref(entry: GuideEntry) {
   return entry.href ?? guideArticlePath(entry.slug);
@@ -220,6 +235,6 @@ type BuyingGuideArticle = GuideEntry & {category: GuideCategory; editorial?: Gui
 export const buyingGuideArticles = buyingGuideCategories.flatMap(category =>
   category.entries.flatMap((entry): BuyingGuideArticle[] => {
     const editorial = procurementGuides[entry.slug];
-    return editorial || entry.block ? [{...entry, editorial, category}] : [];
+    return editorial || entry.block || vehicleBuyingArticles.some(article => article.slug === entry.slug) ? [{...entry, editorial, category}] : [];
   }),
 );

@@ -1,0 +1,58 @@
+[
+  {
+    "sourceId": "02 Used Cars from China/02_used_car_inspection.md",
+    "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/02 Used Cars from China/02_used_car_inspection.md",
+    "sourceSha256": "eb78e85d8f547a67c9f54d2a29e6676d3449a301a603ca1f75a75ac3f8fbb78b",
+    "sourceTopic": "02 Used Cars from China",
+    "slug": "inspect-a-used-car-from-china",
+    "href": "/export-services/buying-guide/inspect-a-used-car-from-china/",
+    "topic": "Used car inspection",
+    "image": "inspection",
+    "action": "update",
+    "title": "Used Car Inspection in China: Mileage, History and Equipment",
+    "seoTitle": "Used Car Inspection in China: Mileage, History and Trim",
+    "description": "Check mileage, registration, accident and flood evidence, mechanical condition and exact equipment before approving a used car from China for your import order."
+  },
+  {
+    "sourceId": "12 Pickup Trucks from China/12_02_pickup_payload_crew_and_cargo.md",
+    "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/12 Pickup Trucks from China/12_02_pickup_payload_crew_and_cargo.md",
+    "sourceSha256": "418c513417526e159651bd77fc6cf3167cdb24f9e7996a1177a81ff521ac10a8",
+    "sourceTopic": "12 Pickup Trucks from China",
+    "slug": "pickup-payload-crew-cargo",
+    "href": "/guides/comparisons/pickup-payload-crew-cargo/",
+    "topic": "Pickup payload and crew fit",
+    "image": "inspection",
+    "action": "new",
+    "title": "Pickup Trucks for Work Crews: Payload, Cab and Cargo Fit",
+    "seoTitle": "Pickup Trucks for Work Crews: Payload, Cab and Cargo Fit",
+    "description": "Match a Chinese pickup to your crew and equipment. Calculate usable payload, compare cab layouts, and check cargo-bed dimensions, restraints and clearance."
+  },
+  {
+    "sourceId": "13 Passenger Vans from China/13_02_airport_transfer_configuration.md",
+    "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/13 Passenger Vans from China/13_02_airport_transfer_configuration.md",
+    "sourceSha256": "95f2e39c8a2ef32f2a8588c43a91d70d9656e40ee837ae6b8f16c2b0406de73e",
+    "sourceTopic": "13 Passenger Vans from China",
+    "slug": "passenger-vans-china-airport-hotel-transfers",
+    "href": "/guides/comparisons/passenger-vans-china-airport-hotel-transfers/",
+    "topic": "Airport and hotel transfers",
+    "image": "inspection",
+    "action": "update",
+    "title": "Choosing Passenger Vans from China for Airport and Hotel Transfers",
+    "seoTitle": "Passenger Vans for Airport Transfers: Seats, Bags and Fit",
+    "description": "Choose passenger vans from China for airport and hotel transfers. Compare seat layouts, luggage loads, wheelbase, roof height, rear cooling and access."
+  },
+  {
+    "sourceId": "21 Geely Cars/21_03_geely_software_parts_warranty.md",
+    "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/21 Geely Cars/21_03_geely_software_parts_warranty.md",
+    "sourceSha256": "2b710cdff153a332956157f21e47c121b4fd6009c264a2f5fa844ba51c9feeae",
+    "sourceTopic": "21 Geely Cars",
+    "slug": "geely-china-software-parts-warranty",
+    "href": "/export-services/buying-guide/geely-china-software-parts-warranty/",
+    "topic": "Geely software and after-sales",
+    "image": "inspection",
+    "action": "new",
+    "title": "Geely China Imports: English Software, Parts and Warranty",
+    "seoTitle": "Geely China Imports: English Software, Parts and Warranty",
+    "description": "Check English menus, overseas connected services, VIN-matched parts and written warranty terms before importing China-market Geely cars for your fleet."
+  }
+]

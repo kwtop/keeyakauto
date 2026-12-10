@@ -214,6 +214,7 @@ const CircularCarousel = ({
   controllerRef,
   fitMode = 'contain',
   ariaLabel = 'Image carousel',
+  spanish = false,
   id
 }) => {
   const incoming = items && items.length ? items : DEFAULT_ITEMS;
@@ -847,7 +848,7 @@ const CircularCarousel = ({
   };
 
   const current = list[active] || list[0];
-  const label = current ? current.title || current.alt || `Image ${active + 1}` : '';
+  const label = current ? current.title || current.alt || `${spanish ? "Imagen" : "Image"} ${active + 1}` : '';
 
   const renderTile = (item, tile, back, index) => {
     const strip = back ? tile.total - 1 - tile.index : tile.index;
@@ -960,7 +961,7 @@ const CircularCarousel = ({
                   data-cc-index={index}
                   role="group"
                   aria-roledescription="slide"
-                  aria-label={`${item.title || item.alt || `Image ${index + 1}`}, ${index + 1} of ${count}`}
+                  aria-label={`${item.title || item.alt || `${spanish ? "Imagen" : "Image"} ${index + 1}`}, ${index + 1} ${spanish ? "de" : "of"} ${count}`}
                 >
                   {tiles.map(tile => renderTile(item, tile, false, index))}
                   {layout.backfaces && tiles.map(tile => renderTile(item, tile, true, index))}

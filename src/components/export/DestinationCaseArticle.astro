@@ -1,0 +1,69 @@
+---
+import {ArrowLeft, ArrowRight, Check} from '@lucide/astro';
+import TrustLayout from '../../layouts/TrustLayout.astro';
+import {caseStudies, caseStudiesLink, caseStudiesPath, caseStudyUrl} from '../../data/exportCaseStudies';
+import {destinationCases} from '../../data/destinationCaseStudies';
+import {localeFromPath, SPANISH} from '../../i18n/locale';
+import '../../styles/export-case-studies.css';
+
+interface Props {
+  study: (typeof destinationCases)[number];
+}
+const {study} = Astro.props;
+const locale = localeFromPath(Astro.url.pathname);
+const es = locale === SPANISH;
+const copy = study.text[locale];
+const caseLabel = es ? 'Pedido de ejemplo' : 'Example order';
+const description = caseLabel + '. ' + copy.summary;
+const cover = study.cover;
+const record = caseStudies.find(item => item.slug === study.loadingRecord)!;
+const article = {
+  section: caseStudiesLink.label,
+  collectionUrl: caseStudiesPath,
+  images: [cover.src],
+  subject: {'@type': 'Country' as const, name: copy.country},
+};
+const quoteHref = '/quote/?' + new URLSearchParams({service: 'destination', country: study.text.en.country}).toString();
+---
+<TrustLayout title={copy.title} {description} label={copy.country} group="export" image={cover.src}
+  pageType="Article" parents={[{name: caseStudiesLink.label, url: caseStudiesPath}]} {article}>
+  <article class="tc-wrap export-case-page export-destination-article">
+    <header class="export-case-heading export-case-heading--split">
+      <div>
+        <h1>{copy.title}</h1>
+        <p class="export-case-credit">{caseLabel}</p>
+        <p>{copy.intro}</p>
+      </div>
+      <figure class="export-country-cover">
+        <img src={cover.src} width={cover.width} height={cover.height} alt={cover.caption}
+          fetchpriority="high" decoding="async" data-sitemap-image={cover.src}/>
+      </figure>
+    </header>
+
+    <div class="export-case-story">
+      <div class="export-case-prose">
+        {copy.sections.map(section => <section>
+          <h2>{section.title}</h2>
+          {section.paragraphs.map(body => <p>{body}</p>)}
+        </section>)}
+      </div>
+      <aside class="export-case-brief" aria-labelledby="destination-brief">
+        <h2 id="destination-brief">{es ? 'Lo que confirmó el comprador' : 'What the buyer confirmed'}</h2>
+        <ul class="export-case-checklist">
+          {copy.agreed.map(item => <li><Check size={16} aria-hidden="true"/><span>{item}</span></li>)}
+        </ul>
+        <a class="tc-button" href={quoteHref}>{es ? 'Solicitar cotización' : 'Request a quote'}</a>
+        {study.guide && <a class="export-case-brief-link" href={study.guide}>{es ? 'Consultar la guía de importación' : 'Read the country import guide'}<ArrowRight size={16} aria-hidden="true"/></a>}
+      </aside>
+    </div>
+
+    <section class="export-case-next" aria-labelledby="related-loading-record">
+      <div>
+        <h2 id="related-loading-record">{es ? 'Vea un registro real de carga' : 'See a container loading record'}</h2>
+        <p>{record.title}</p>
+      </div>
+      <a class="tc-text-link" href={caseStudyUrl(record.slug)}>{es ? 'Ver las fotos de carga' : 'View the loading photos'} <ArrowRight size={16} aria-hidden="true"/></a>
+    </section>
+    <p class="export-case-return"><a class="tc-text-link" href={caseStudiesPath}><ArrowLeft size={16} aria-hidden="true"/>{es ? 'Todos los casos de exportación' : 'All export case studies'}</a></p>
+  </article>
+</TrustLayout>

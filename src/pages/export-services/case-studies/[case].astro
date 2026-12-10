@@ -1,0 +1,24 @@
+---
+import DestinationCaseArticle from '../../../components/export/DestinationCaseArticle.astro';
+import ExportLoadingRecord from '../../../components/export/ExportLoadingRecord.astro';
+import {caseStudies} from '../../../data/exportCaseStudies';
+import {destinationCases} from '../../../data/destinationCaseStudies';
+
+export function getStaticPaths() {
+  return [
+    ...caseStudies.map(study => ({params: {case: study.slug}, props: {kind: 'loading' as const, study}})),
+    ...destinationCases.map(study => ({params: {case: study.slug}, props: {kind: 'destination' as const, study}})),
+  ];
+}
+
+type Props = {
+  kind: 'loading';
+  study: (typeof caseStudies)[number];
+} | {
+  kind: 'destination';
+  study: (typeof destinationCases)[number];
+};
+
+const item = Astro.props;
+---
+{item.kind === 'destination' ? <DestinationCaseArticle study={item.study}/> : <ExportLoadingRecord study={item.study}/>}

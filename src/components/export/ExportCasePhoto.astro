@@ -1,0 +1,18 @@
+---
+import {Maximize2} from '@lucide/astro';
+import type {CasePhoto} from '../../data/exportCaseStudies';
+
+interface Props {
+  photo: CasePhoto;
+  priority?: boolean;
+}
+const {photo, priority = false} = Astro.props;
+---
+<figure class="export-case-photo">
+  <a class="export-case-photo-link" href={photo.src} data-export-photo>
+    <img src={photo.src} width={photo.width} height={photo.height} alt={photo.caption}
+      loading={priority ? 'eager' : 'lazy'} fetchpriority={priority ? 'high' : undefined} decoding="async" data-sitemap-image={photo.src}/>
+    <span class="export-case-photo-expand" aria-hidden="true"><Maximize2 size={17}/></span>
+  </a>
+  <figcaption>{photo.caption}</figcaption>
+</figure>
