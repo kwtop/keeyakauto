@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-10T10:14:27.930Z",
+  "frozenRoot": "D:/keeyak/keeyakauto/checkpoints/cloudflare-keeyakauto-20261210-guide-retirement",
+  "staticFiles": 7479,
+  "sitemapUrls": 576,
+  "sitemapSha256": "14779bc65e223663c2f6a06bc97c72b95ce523eb2fbfb8cdeb379bf59dfdfdf5",
+  "workerBytes": 325370,
+  "workerSha256": "8b785ff31d71709a02b866d891d1cdfd33faa3a0d2bfd5baae96dcae5ea39e06",
+  "fullSiteRouting": true,
+  "excludedNonpublic": [
+    "design",
+    "design-preview",
+    "_qa"
+  ],
+  "finalWorkerSha256": "7248213b7396f12fc915646728ed1ba5c5744b2b776b63e332e931428e8b8cab",
+  "finalWorkerBytes": 327770,
+  "codeCommit": "863496f1aee745aff8e59e09e60b8de2cb53798f",
+  "withdrawnRuntimeRegression": "pass",
+  "markdownRegressionTests": 9
+}

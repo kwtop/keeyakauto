@@ -1,0 +1,7 @@
+{
+  "checkedAt": "2026-12-10T10:24:25.898Z",
+  "id": "7f40405c-5fa7-4e47-b795-20cf7f7ac849",
+  "url": "https://7f40405c.keeyakauto.pages.dev",
+  "status": "success",
+  "observation": "Retired pages correctly absent from deployment; some ordinary custom-domain URLs still serve cached asset bodies. Runtime withdrawal guard added."
+}

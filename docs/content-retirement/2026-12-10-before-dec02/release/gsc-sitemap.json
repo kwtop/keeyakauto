@@ -1,0 +1,16 @@
+{
+  "submittedAt": "2026-12-10T10:28:29.408Z",
+  "account": "keeyaktech@gmail.com",
+  "property": "sc-domain:keeyakauto.com",
+  "url": "https://keeyakauto.com/sitemap.xml",
+  "sha256": "14779bc65e223663c2f6a06bc97c72b95ce523eb2fbfb8cdeb379bf59dfdfdf5",
+  "canonicalUrls": 576,
+  "receipt": "Sitemap submitted successfully",
+  "submitted": "Dec 10, 2026",
+  "lastRead": "Dec 10, 2026",
+  "gscStatus": "Success",
+  "discoveredPages": 576,
+  "discoveredVideos": 0,
+  "additionalIndexingRequests": 0,
+  "observation": "Visible Google Search Console submission dialog followed by sitemap table with Success and 576 discovered pages. No removal-tool or URL indexing requests were submitted."
+}

@@ -13,17 +13,21 @@
     "https://keeyakauto.com/es/export-services/buying-guide/verify-chinese-used-car-before-payment/"
   ],
   "sitemap": {
+    "submittedAt": "2026-12-10T10:28:29.408Z",
+    "account": "keeyaktech@gmail.com",
+    "property": "sc-domain:keeyakauto.com",
     "url": "https://keeyakauto.com/sitemap.xml",
-    "status": "submitted-success",
-    "sha256": "6bb8610d74f3e413b2df9c4ab2c0048aebd2d9808a7337197211ace599b521b3",
-    "canonicalUrls": 616,
-    "submittedAt": "2026-12-10T02:27:45.533456+00:00",
+    "sha256": "14779bc65e223663c2f6a06bc97c72b95ce523eb2fbfb8cdeb379bf59dfdfdf5",
+    "canonicalUrls": 576,
     "receipt": "Sitemap submitted successfully",
     "submitted": "Dec 10, 2026",
     "lastRead": "Dec 10, 2026",
     "gscStatus": "Success",
-    "discoveredPages": 616,
-    "discoveredVideos": 0
+    "discoveredPages": 576,
+    "discoveredVideos": 0,
+    "additionalIndexingRequests": 0,
+    "observation": "Visible Google Search Console submission dialog followed by sitemap table with Success and 576 discovered pages. No removal-tool or URL indexing requests were submitted.",
+    "status": "submitted-success"
   },
   "urls": [
     {
@@ -149,5 +153,43 @@
     "browser": "Wang Chrome",
     "account": "keeyaktech@gmail.com",
     "property": "sc-domain:keeyakauto.com"
+  },
+  "sitemapSubmissions": [
+    {
+      "url": "https://keeyakauto.com/sitemap.xml",
+      "status": "submitted-success",
+      "sha256": "6bb8610d74f3e413b2df9c4ab2c0048aebd2d9808a7337197211ace599b521b3",
+      "canonicalUrls": 616,
+      "submittedAt": "2026-12-10T02:27:45.533456+00:00",
+      "receipt": "Sitemap submitted successfully",
+      "submitted": "Dec 10, 2026",
+      "lastRead": "Dec 10, 2026",
+      "gscStatus": "Success",
+      "discoveredPages": 616,
+      "discoveredVideos": 0
+    },
+    {
+      "submittedAt": "2026-12-10T10:28:29.408Z",
+      "account": "keeyaktech@gmail.com",
+      "property": "sc-domain:keeyakauto.com",
+      "url": "https://keeyakauto.com/sitemap.xml",
+      "sha256": "14779bc65e223663c2f6a06bc97c72b95ce523eb2fbfb8cdeb379bf59dfdfdf5",
+      "canonicalUrls": 576,
+      "receipt": "Sitemap submitted successfully",
+      "submitted": "Dec 10, 2026",
+      "lastRead": "Dec 10, 2026",
+      "gscStatus": "Success",
+      "discoveredPages": 576,
+      "discoveredVideos": 0,
+      "additionalIndexingRequests": 0,
+      "observation": "Visible Google Search Console submission dialog followed by sitemap table with Success and 576 discovered pages. No removal-tool or URL indexing requests were submitted."
+    }
+  ],
+  "contentRetirement": {
+    "removedLocaleUrls": 40,
+    "removedFromSitemap": true,
+    "live404Verified": true,
+    "deployment": "a00c425a-983a-4350-a8f6-087d4d3464b5",
+    "additionalIndexingRequests": 0
   }
 }

@@ -963,7 +963,20 @@
     "https://keeyakauto.com/used-cars/wuling/starlight-730-ev/"
   ],
   "baselineSitemapSha256": "6bb8610d74f3e413b2df9c4ab2c0048aebd2d9808a7337197211ace599b521b3",
-  "status": "local-verified-not-deployed",
+  "status": "deployed-verified",
   "completedAt": "2026-12-10T10:00:24.802169+00:00",
-  "verificationFile": "build-verification.json"
+  "verificationFile": "build-verification.json",
+  "productionVerifiedAt": "2026-12-10T10:25:26.095Z",
+  "deployment": {
+    "id": "a00c425a-983a-4350-a8f6-087d4d3464b5",
+    "url": "https://a00c425a.keeyakauto.pages.dev",
+    "status": "success",
+    "environment": "production",
+    "createdOn": "2026-12-10T10:24:40.079267Z",
+    "previous": "30a12604-39a1-4c83-95b1-4ed224c77165",
+    "commitHash": "863496f1aee745aff8e59e09e60b8de2cb53798f",
+    "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+    "unchangedRuntimeBindings": true
+  },
+  "releaseVerificationFile": "release/live-verification.json"
 }

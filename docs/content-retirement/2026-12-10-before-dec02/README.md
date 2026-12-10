@@ -1,6 +1,6 @@
 # Buying Guide 旧文删除 — 2026-12-10
 
-**本地已完成：撤下20篇文章，英文和西语合计40个网址；保留17篇近期文章。此次没有上传Cloudflare，没有提交GSC删除请求。**
+**已上传GitHub和Cloudflare，并通过正式域名验收：撤下20篇文章，英文和西语合计40个网址；保留17篇近期文章。新版sitemap已提交GSC，显示Success及576个发现页面。没有提交GSC临时删除请求。**
 
 日期边界为2026-12-02，不含当天。现有旧文没有独立的datePublished，按页面实际标注的dateModified识别，20篇均为2026-11-16；12月2日及之后新增或重写的文章保留。
 
@@ -63,4 +63,8 @@
 - `src/i18n/es.json`：同步目录description；`public/_redirects`：旧国家目录别名不再指向已移除锚点。
 - 每日导入/验收脚本、流程README与既有SEO回归检查随本次发布范围同步。
 
-此次为本地修改。正式站是否仍提供旧页，需要后续发布后验收，不能把本报告的本地404当作正式站404。
+正式发布记录见 [release/README.md](release/README.md)。40个旧地址已从正式域名分别验证HTML和Markdown均为404；34个保留页面均为200，正文、canonical、hreflang、schema及完整Markdown与发布包一致。
+
+## 正式运行时修复
+
+部署后发现少数普通旧网址仍可由上游静态缓存返回旧正文。限定清理40个旧网址及英西目录缓存后，增加Functions运行时的精确撤下清单拦截，在静态回退之前返回404、no-store和noindex。英西GET/HEAD与HTML/Markdown组合、编码路径、无尾斜线及现有页面通行回归均通过；原有9项Markdown检查通过。Markdown集成检查的示例已改为仍在发布的文章。

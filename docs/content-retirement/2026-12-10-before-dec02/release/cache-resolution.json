@@ -1,0 +1,62 @@
+{
+  "observedAt": "2026-12-10T10:28:29.408Z",
+  "initialDeployment": "7f40405c",
+  "observation": "An ordinary retired URL returned old static HTML after the deployment while the deployment URL and query variant returned404.",
+  "apiPurge": {
+    "status": 401,
+    "reason": "Existing Pages OAuth profile has no Cache Purge permission"
+  },
+  "dashboardPurge": {
+    "scope": [
+      "https://keeyakauto.com/export-services/buying-guide/car-import-documents-checklist/",
+      "https://keeyakauto.com/es/export-services/buying-guide/car-import-documents-checklist/",
+      "https://keeyakauto.com/export-services/buying-guide/car-order-payment-and-changes/",
+      "https://keeyakauto.com/es/export-services/buying-guide/car-order-payment-and-changes/",
+      "https://keeyakauto.com/export-services/buying-guide/car-warranty-and-after-sales/",
+      "https://keeyakauto.com/es/export-services/buying-guide/car-warranty-and-after-sales/",
+      "https://keeyakauto.com/export-services/buying-guide/check-car-import-eligibility/",
+      "https://keeyakauto.com/es/export-services/buying-guide/check-car-import-eligibility/",
+      "https://keeyakauto.com/export-services/buying-guide/compare-car-export-quotes/",
+      "https://keeyakauto.com/es/export-services/buying-guide/compare-car-export-quotes/",
+      "https://keeyakauto.com/export-services/buying-guide/countries/algeria/",
+      "https://keeyakauto.com/es/export-services/buying-guide/countries/algeria/",
+      "https://keeyakauto.com/export-services/buying-guide/countries/bolivia/",
+      "https://keeyakauto.com/es/export-services/buying-guide/countries/bolivia/",
+      "https://keeyakauto.com/export-services/buying-guide/countries/chile/",
+      "https://keeyakauto.com/es/export-services/buying-guide/countries/chile/",
+      "https://keeyakauto.com/export-services/buying-guide/countries/colombia/",
+      "https://keeyakauto.com/es/export-services/buying-guide/countries/colombia/",
+      "https://keeyakauto.com/export-services/buying-guide/countries/ecuador/",
+      "https://keeyakauto.com/es/export-services/buying-guide/countries/ecuador/",
+      "https://keeyakauto.com/export-services/buying-guide/countries/egypt/",
+      "https://keeyakauto.com/es/export-services/buying-guide/countries/egypt/",
+      "https://keeyakauto.com/export-services/buying-guide/countries/mexico/",
+      "https://keeyakauto.com/es/export-services/buying-guide/countries/mexico/",
+      "https://keeyakauto.com/export-services/buying-guide/countries/morocco/",
+      "https://keeyakauto.com/es/export-services/buying-guide/countries/morocco/",
+      "https://keeyakauto.com/export-services/buying-guide/countries/peru/",
+      "https://keeyakauto.com/es/export-services/buying-guide/countries/peru/",
+      "https://keeyakauto.com/export-services/buying-guide/countries/tunisia/",
+      "https://keeyakauto.com/es/export-services/buying-guide/countries/tunisia/",
+      "https://keeyakauto.com/export-services/buying-guide/exw-fob-cif-car-shipping/",
+      "https://keeyakauto.com/es/export-services/buying-guide/exw-fob-cif-car-shipping/",
+      "https://keeyakauto.com/export-services/buying-guide/how-to-buy-cars-from-china/",
+      "https://keeyakauto.com/es/export-services/buying-guide/how-to-buy-cars-from-china/",
+      "https://keeyakauto.com/export-services/buying-guide/new-vs-used-cars/",
+      "https://keeyakauto.com/es/export-services/buying-guide/new-vs-used-cars/",
+      "https://keeyakauto.com/export-services/buying-guide/used-ev-battery-report/",
+      "https://keeyakauto.com/es/export-services/buying-guide/used-ev-battery-report/",
+      "https://keeyakauto.com/export-services/buying-guide/vehicle-arrival-checklist/",
+      "https://keeyakauto.com/es/export-services/buying-guide/vehicle-arrival-checklist/",
+      "https://keeyakauto.com/export-services/buying-guide/",
+      "https://keeyakauto.com/es/export-services/buying-guide/"
+    ],
+    "batches": [
+      30,
+      12
+    ],
+    "observation": "Custom URL forms completed; recent URL list showed submitted targets. Whole-zone purge was rejected by automatic approval review and was not executed."
+  },
+  "resolution": "Runtime exact-path withdrawal guard before static fallback; formal-domain40URLs verified404 for HTML and Markdown.",
+  "productionDeployment": "a00c425a-983a-4350-a8f6-087d4d3464b5"
+}
