@@ -57,7 +57,7 @@ for (const [accept, expected] of [
   await response.arrayBuffer();
   report.negotiation.push({accept, expected});
 }
-const example = '/export-services/buying-guide/how-to-buy-cars-from-china/';
+const example = '/export-services/buying-guide/byd-export-supplier/';
 const page = pages[example];
 const head = await get(example, 'text/markdown', {method: 'HEAD'});
 assert.equal(head.status, 200);
