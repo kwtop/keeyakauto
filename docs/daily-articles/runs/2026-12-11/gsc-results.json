@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-11",
+  "account": "keeyaktech@gmail.com",
+  "property": "sc-domain:keeyakauto.com",
+  "dailyLimit": 10,
+  "confirmedRequests": [
+    "https://keeyakauto.com/export-services/buying-guide/erev-vs-phev-long-trips/",
+    "https://keeyakauto.com/es/export-services/buying-guide/erev-vs-phev-long-trips/",
+    "https://keeyakauto.com/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+    "https://keeyakauto.com/es/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+    "https://keeyakauto.com/export-services/buying-guide/jetour-suv-export-supplier/",
+    "https://keeyakauto.com/es/export-services/buying-guide/jetour-suv-export-supplier/",
+    "https://keeyakauto.com/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+    "https://keeyakauto.com/es/export-services/buying-guide/gwm-pickup-payload-towing-shipping/"
+  ],
+  "sitemap": {
+    "submittedAt": "2026-12-11T02:32:24.928Z",
+    "account": "keeyaktech@gmail.com",
+    "property": "sc-domain:keeyakauto.com",
+    "url": "https://keeyakauto.com/sitemap.xml",
+    "sha256": "3588ae48f08da2d76386afddbceda374cff7199b46e12d11684cefd2e2557472",
+    "canonicalUrls": 582,
+    "receipt": "Sitemap submitted successfully",
+    "submitted": "Dec 11,2026",
+    "lastRead": "Dec 11,2026",
+    "gscStatus": "Success",
+    "discoveredPages": 582,
+    "discoveredVideos": 0,
+    "status": "submitted-success",
+    "observation": "Visible submission success followed by refreshed table: submittedDec11, last readDec11, Success,582 discovered pages,0 videos.",
+    "finalReportVerifiedAt": "2026-12-11T02:42:38.428Z"
+  },
+  "urls": [
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/erev-vs-phev-long-trips/",
+      "date": "2026-12-11",
+      "sourceId": "08 Range-Extended Electric Vehicles/08_02_erev_architecture_long_trips.md",
+      "locale": "en",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-11T02:31:08.217Z",
+          "status": "pending",
+          "evidence": "Production full body, SEO, images and Markdown verified; GitHub and deployed code match. GSC actions not yet performed."
+        },
+        {
+          "at": "2026-12-11T02:33:15.087Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: URL unknown to Google. Fresh live test Dec11 10:32AM: URL is available to Google; Page can be indexed. Request indexing followed by visible Indexing requested dialog and priority crawl queue text."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/erev-vs-phev-long-trips/",
+      "date": "2026-12-11",
+      "sourceId": "08 Range-Extended Electric Vehicles/08_02_erev_architecture_long_trips.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-11T02:31:08.217Z",
+          "status": "pending",
+          "evidence": "Production full body, SEO, images and Markdown verified; GitHub and deployed code match. GSC actions not yet performed."
+        },
+        {
+          "at": "2026-12-11T02:34:51.280Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: URL unknown to Google. Fresh live test Dec11 10:33AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog with priority crawl queue text after request."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+      "date": "2026-12-11",
+      "sourceId": "16 Electric Hatchbacks from China/16_02_range_and_charging.md",
+      "locale": "en",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-11T02:31:08.217Z",
+          "status": "pending",
+          "evidence": "Production full body, SEO, images and Markdown verified; GitHub and deployed code match. GSC actions not yet performed."
+        },
+        {
+          "at": "2026-12-11T02:35:59.946Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: Discovered - currently not indexed. Fresh live test Dec11 10:35AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog and priority crawl queue text after request."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+      "date": "2026-12-11",
+      "sourceId": "16 Electric Hatchbacks from China/16_02_range_and_charging.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-11T02:31:08.217Z",
+          "status": "pending",
+          "evidence": "Production full body, SEO, images and Markdown verified; GitHub and deployed code match. GSC actions not yet performed."
+        },
+        {
+          "at": "2026-12-11T02:36:59.975Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: Discovered - currently not indexed. Fresh live test Dec11 10:36AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog with priority crawl queue text."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/jetour-suv-export-supplier/",
+      "date": "2026-12-11",
+      "sourceId": "24 Jetour SUVs/24_01_jetour_suv_export_procurement.md",
+      "locale": "en",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-11T02:31:08.217Z",
+          "status": "pending",
+          "evidence": "Production full body, SEO, images and Markdown verified; GitHub and deployed code match. GSC actions not yet performed."
+        },
+        {
+          "at": "2026-12-11T02:38:15.154Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: URL unknown to Google. Fresh live test Dec11 10:37AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog and priority crawl queue text."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/jetour-suv-export-supplier/",
+      "date": "2026-12-11",
+      "sourceId": "24 Jetour SUVs/24_01_jetour_suv_export_procurement.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-11T02:31:08.217Z",
+          "status": "pending",
+          "evidence": "Production full body, SEO, images and Markdown verified; GitHub and deployed code match. GSC actions not yet performed."
+        },
+        {
+          "at": "2026-12-11T02:39:15.027Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: URL unknown to Google. Fresh live test Dec11 10:38AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog with priority crawl queue text."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+      "date": "2026-12-11",
+      "sourceId": "25 GWM Pickups/25_03_gwm_pickup_payload_towing_shipping.md",
+      "locale": "en",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-11T02:31:08.217Z",
+          "status": "pending",
+          "evidence": "Production full body, SEO, images and Markdown verified; GitHub and deployed code match. GSC actions not yet performed."
+        },
+        {
+          "at": "2026-12-11T02:40:14.323Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: Discovered - currently not indexed. Fresh live test Dec11 10:39AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog with priority crawl queue text."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+      "date": "2026-12-11",
+      "sourceId": "25 GWM Pickups/25_03_gwm_pickup_payload_towing_shipping.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-11T02:31:08.217Z",
+          "status": "pending",
+          "evidence": "Production full body, SEO, images and Markdown verified; GitHub and deployed code match. GSC actions not yet performed."
+        },
+        {
+          "at": "2026-12-11T02:41:09.742Z",
+          "status": "requested",
+          "evidence": "Fresh Inspection: Discovered - currently not indexed. Fresh live test Dec11 10:40AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog with priority crawl queue text."
+        }
+      ]
+    }
+  ]
+}

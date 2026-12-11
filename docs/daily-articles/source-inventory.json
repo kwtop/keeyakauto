@@ -559,7 +559,15 @@
       "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/08 Range-Extended Electric Vehicles/08_02_erev_architecture_long_trips.md",
       "sourceSha256": "f50d47246073fe3bf9047c3ecf95826384d98244464670f5bca8f2f1be355abf",
       "bodyStartMarker": "ARTICLE_BODY_START",
-      "publicationStatus": "unassessed"
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-11",
+      "href": "/export-services/buying-guide/erev-vs-phev-long-trips/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/erev-vs-phev-long-trips/",
+        "https://keeyakauto.com/es/export-services/buying-guide/erev-vs-phev-long-trips/"
+      ],
+      "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+      "publishedSourceSha256": "f50d47246073fe3bf9047c3ecf95826384d98244464670f5bca8f2f1be355abf"
     },
     {
       "sourceId": "08 Range-Extended Electric Vehicles/08_03_erev_range_charging_drive.md",
@@ -823,7 +831,15 @@
       "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/16 Electric Hatchbacks from China/16_02_range_and_charging.md",
       "sourceSha256": "7e7937f76b437470d690d95dc4d5d27b32e2d9f890e8cbccd5bf76f76595c136",
       "bodyStartMarker": "ARTICLE_START",
-      "publicationStatus": "unassessed"
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-11",
+      "href": "/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+        "https://keeyakauto.com/es/guides/comparisons/electric-hatchback-charging-running-costs-import/"
+      ],
+      "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+      "publishedSourceSha256": "7e7937f76b437470d690d95dc4d5d27b32e2d9f890e8cbccd5bf76f76595c136"
     },
     {
       "sourceId": "17 MPVs from China/17_01_used_mpv_procurement_inspection.md",
@@ -1061,7 +1077,15 @@
       "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/24 Jetour SUVs/24_01_jetour_suv_export_procurement.md",
       "sourceSha256": "67908c2b896dc2a19c3cadfa15efdfbfd2322676e6ad7ef3dedef4d45e669d2e",
       "bodyStartMarker": "ARTICLE_BODY_START",
-      "publicationStatus": "unassessed"
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-11",
+      "href": "/export-services/buying-guide/jetour-suv-export-supplier/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/jetour-suv-export-supplier/",
+        "https://keeyakauto.com/es/export-services/buying-guide/jetour-suv-export-supplier/"
+      ],
+      "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+      "publishedSourceSha256": "67908c2b896dc2a19c3cadfa15efdfbfd2322676e6ad7ef3dedef4d45e669d2e"
     },
     {
       "sourceId": "24 Jetour SUVs/24_02_jetour_x_series_dashing_selection.md",
@@ -1106,7 +1130,15 @@
       "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/25 GWM Pickups/25_03_gwm_pickup_payload_towing_shipping.md",
       "sourceSha256": "2615a0ba89ec7b4236fbbc98b54b06b6ce72da0482b6acb8002195be8e9e4e64",
       "bodyStartMarker": "ARTICLE_START",
-      "publicationStatus": "unassessed"
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-11",
+      "href": "/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+        "https://keeyakauto.com/es/export-services/buying-guide/gwm-pickup-payload-towing-shipping/"
+      ],
+      "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+      "publishedSourceSha256": "2615a0ba89ec7b4236fbbc98b54b06b6ce72da0482b6acb8002195be8e9e4e64"
     },
     {
       "sourceId": "26 Wuling Cars/26_01_wuling_export_procurement.md",
@@ -1713,5 +1745,5 @@
       "reason": "editorial_reference"
     }
   ],
-  "lastPublicationReconciledAt": "2026-12-10T02:27:12.913258+00:00"
+  "lastPublicationReconciledAt": "2026-12-11T02:31:08.215Z"
 }

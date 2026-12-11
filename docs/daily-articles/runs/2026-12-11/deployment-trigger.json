@@ -1,0 +1,16 @@
+{
+  "id": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+  "url": "https://2d753a04.keeyakauto.pages.dev",
+  "environment": "production",
+  "status": "success",
+  "createdAt": "2026-12-11T02:28:20.333891Z",
+  "trigger": {
+    "type": "ad_hoc",
+    "metadata": {
+      "branch": "main",
+      "commit_hash": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+      "commit_message": "December 11 bilingual daily buyer guides",
+      "commit_dirty": true
+    }
+  }
+}

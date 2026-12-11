@@ -1,0 +1,10 @@
+{
+  "verifiedAt": "2026-12-11T02:27:33.927Z",
+  "repository": "https://github.com/kwtop/keeyakauto.git",
+  "branch": "main",
+  "codeCommit": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+  "remoteMain": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+  "method": "normal push followed by git ls-remote origin refs/heads/main",
+  "stagedScope": "git-stage-verification.json",
+  "unrelatedUntrackedFilesNotStaged": true
+}

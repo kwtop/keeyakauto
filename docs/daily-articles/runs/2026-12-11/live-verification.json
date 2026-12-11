@@ -1,0 +1,112 @@
+{
+  "verifiedAt": "2026-12-11T02:30:32.808Z",
+  "deployment": {
+    "id": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+    "url": "https://2d753a04.keeyakauto.pages.dev",
+    "status": "success",
+    "environment": "production",
+    "createdOn": "2026-12-11T02:28:20.333891Z",
+    "previous": "a00c425a-983a-4350-a8f6-087d4d3464b5",
+    "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+    "unchangedRuntimeBindings": true
+  },
+  "sitemap": {
+    "status": 200,
+    "sha256": "3588ae48f08da2d76386afddbceda374cff7199b46e12d11684cefd2e2557472",
+    "canonicalUrls": 582,
+    "en": 291,
+    "es": 291,
+    "removed": []
+  },
+  "pages": [
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/erev-vs-phev-long-trips/",
+      "status": 200,
+      "articleTextSha256": "eb4e5434a1e6825519b630ed531a43c1656b231d341bc5511d35d7bd75dffb89",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/erev-vs-phev-long-trips/",
+      "status": 200,
+      "articleTextSha256": "43f6ba64f2ff8794f0d60fd7df83671756bbecd39752351281d89c5c79bcb0d3",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+      "status": 200,
+      "articleTextSha256": "f60b5a525c2d60188561f0e2564694f32b0e85ece20d199302fac5213ec51c26",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+      "status": 200,
+      "articleTextSha256": "ee8f541302d05a8780c376a7a370e8fc84478eb4b31855e6000212397325edc4",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/jetour-suv-export-supplier/",
+      "status": 200,
+      "articleTextSha256": "1ec3d665d8b1fc05e9ef26593f4a19dae433c084819f89b5d20a512eb460120b",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/jetour-suv-export-supplier/",
+      "status": 200,
+      "articleTextSha256": "a0a1efcd84d2a0da63a48df131aa093b7050e8000437d4e95447fe4fc3f773c7",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+      "status": 200,
+      "articleTextSha256": "da6ce076e1e53db2145534f465589f68a933b2d904da588e8d18fa768d219c6e",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+      "status": 200,
+      "articleTextSha256": "e256a4226e0a363a16e3806c0915ca5c85e118e5949731234a11694eb02b572d",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    }
+  ],
+  "collectionEntrances": "pass"
+}

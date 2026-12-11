@@ -492,6 +492,107 @@
         "https://keeyakauto.com/export-services/buying-guide/verify-chinese-used-car-before-payment/",
         "https://keeyakauto.com/es/export-services/buying-guide/verify-chinese-used-car-before-payment/"
       ]
+    },
+    {
+      "sourceId": "08 Range-Extended Electric Vehicles/08_02_erev_architecture_long_trips.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/08 Range-Extended Electric Vehicles/08_02_erev_architecture_long_trips.md",
+      "sourceSha256": "f50d47246073fe3bf9047c3ecf95826384d98244464670f5bca8f2f1be355abf",
+      "sourceTopic": "08 Range-Extended Electric Vehicles",
+      "slug": "erev-vs-phev-long-trips",
+      "href": "/export-services/buying-guide/erev-vs-phev-long-trips/",
+      "topic": "EREV sustained operation",
+      "image": "battery",
+      "action": "new",
+      "title": "EREV vs PHEV: Long Trips and Low-Battery Performance",
+      "seoTitle": "EREV vs PHEV: Long Trips and Low-Battery Performance",
+      "description": "Compare EREV and PHEV drivetrains for long routes. Check generator output, low-battery performance and fuel use before selecting a vehicle from China.",
+      "editorialChanges": [],
+      "status": "published",
+      "publishedOn": "2026-12-11",
+      "publishedAt": "2026-12-11T02:28:20.333891Z",
+      "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+      "codeCommit": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/erev-vs-phev-long-trips/",
+        "https://keeyakauto.com/es/export-services/buying-guide/erev-vs-phev-long-trips/"
+      ]
+    },
+    {
+      "sourceId": "16 Electric Hatchbacks from China/16_02_range_and_charging.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/16 Electric Hatchbacks from China/16_02_range_and_charging.md",
+      "sourceSha256": "7e7937f76b437470d690d95dc4d5d27b32e2d9f890e8cbccd5bf76f76595c136",
+      "sourceTopic": "16 Electric Hatchbacks from China",
+      "slug": "electric-hatchback-charging-running-costs-import",
+      "href": "/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+      "topic": "Small EV home charging and range",
+      "image": "charging",
+      "action": "update",
+      "title": "Small Electric Car Home Charging and Range for Buyers",
+      "seoTitle": "Small Electric Car Home Charging and Range for Buyers",
+      "description": "Check small EV battery versions, daily range, home charging and DC charging times before importing electric hatchbacks from China for city customers.",
+      "editorialChanges": [
+        "Preserve existing comparison canonical and original valid fleet cost, depot, tariff, used-condition and support sections; new source supplies full home-charging and usable-energy decision."
+      ],
+      "status": "published",
+      "publishedOn": "2026-12-11",
+      "publishedAt": "2026-12-11T02:28:20.333891Z",
+      "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+      "codeCommit": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+        "https://keeyakauto.com/es/guides/comparisons/electric-hatchback-charging-running-costs-import/"
+      ]
+    },
+    {
+      "sourceId": "24 Jetour SUVs/24_01_jetour_suv_export_procurement.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/24 Jetour SUVs/24_01_jetour_suv_export_procurement.md",
+      "sourceSha256": "67908c2b896dc2a19c3cadfa15efdfbfd2322676e6ad7ef3dedef4d45e669d2e",
+      "sourceTopic": "24 Jetour SUVs",
+      "slug": "jetour-suv-export-supplier",
+      "href": "/export-services/buying-guide/jetour-suv-export-supplier/",
+      "topic": "Jetour supplier and export orders",
+      "image": "quote",
+      "action": "new",
+      "title": "How to Source Jetour SUVs from China for a Dealer Order",
+      "seoTitle": "Jetour SUV Export Supplier: Quotes, Documents & Support",
+      "description": "Source Jetour SUVs from China with comparable quotes, mixed-model order terms, vehicle documents, VIN-based parts checks and written overseas support terms.",
+      "editorialChanges": [
+        "Replace link to retired generic checklist with active sourcing and inspection page; keep the new Jetour-specific procurement article and its documentary guidance.",
+        "Replace unavailable regular/Champion JSON trim-specific engine and gearbox values with an explicit factory-table evidence request; no unverified configuration values published."
+      ],
+      "status": "published",
+      "publishedOn": "2026-12-11",
+      "publishedAt": "2026-12-11T02:28:20.333891Z",
+      "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+      "codeCommit": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/jetour-suv-export-supplier/",
+        "https://keeyakauto.com/es/export-services/buying-guide/jetour-suv-export-supplier/"
+      ]
+    },
+    {
+      "sourceId": "25 GWM Pickups/25_03_gwm_pickup_payload_towing_shipping.md",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/25 GWM Pickups/25_03_gwm_pickup_payload_towing_shipping.md",
+      "sourceSha256": "2615a0ba89ec7b4236fbbc98b54b06b6ce72da0482b6acb8002195be8e9e4e64",
+      "sourceTopic": "25 GWM Pickups",
+      "slug": "gwm-pickup-payload-towing-shipping",
+      "href": "/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+      "topic": "GWM work loads and towing",
+      "image": "ports",
+      "action": "new",
+      "title": "GWM Pickup Payload, Towing and Shipping Measurements",
+      "seoTitle": "GWM Poer Towing Capacity, Payload and Shipping Guide",
+      "description": "Match GWM Poer and Fengjun 5 pickups to cargo, trailers and shipping plans. Check usable payload, bed dimensions, tow equipment and container clearances.",
+      "editorialChanges": [],
+      "status": "published",
+      "publishedOn": "2026-12-11",
+      "publishedAt": "2026-12-11T02:28:20.333891Z",
+      "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+      "codeCommit": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+        "https://keeyakauto.com/es/export-services/buying-guide/gwm-pickup-payload-towing-shipping/"
+      ]
     }
   ],
   "batches": [
@@ -1386,7 +1487,7 @@
     },
     {
       "date": "2026-12-11",
-      "status": "validated-ready-for-github",
+      "status": "complete",
       "selectedAt": "2026-12-11T01:59:03.473Z",
       "articles": [
         {
@@ -1402,7 +1503,16 @@
           "title": "EREV vs PHEV: Long Trips and Low-Battery Performance",
           "seoTitle": "EREV vs PHEV: Long Trips and Low-Battery Performance",
           "description": "Compare EREV and PHEV drivetrains for long routes. Check generator output, low-battery performance and fuel use before selecting a vehicle from China.",
-          "editorialChanges": []
+          "editorialChanges": [],
+          "status": "published",
+          "publishedOn": "2026-12-11",
+          "publishedAt": "2026-12-11T02:28:20.333891Z",
+          "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+          "codeCommit": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/erev-vs-phev-long-trips/",
+            "https://keeyakauto.com/es/export-services/buying-guide/erev-vs-phev-long-trips/"
+          ]
         },
         {
           "sourceId": "16 Electric Hatchbacks from China/16_02_range_and_charging.md",
@@ -1419,6 +1529,15 @@
           "description": "Check small EV battery versions, daily range, home charging and DC charging times before importing electric hatchbacks from China for city customers.",
           "editorialChanges": [
             "Preserve existing comparison canonical and original valid fleet cost, depot, tariff, used-condition and support sections; new source supplies full home-charging and usable-energy decision."
+          ],
+          "status": "published",
+          "publishedOn": "2026-12-11",
+          "publishedAt": "2026-12-11T02:28:20.333891Z",
+          "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+          "codeCommit": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+          "urls": [
+            "https://keeyakauto.com/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+            "https://keeyakauto.com/es/guides/comparisons/electric-hatchback-charging-running-costs-import/"
           ]
         },
         {
@@ -1437,6 +1556,15 @@
           "editorialChanges": [
             "Replace link to retired generic checklist with active sourcing and inspection page; keep the new Jetour-specific procurement article and its documentary guidance.",
             "Replace unavailable regular/Champion JSON trim-specific engine and gearbox values with an explicit factory-table evidence request; no unverified configuration values published."
+          ],
+          "status": "published",
+          "publishedOn": "2026-12-11",
+          "publishedAt": "2026-12-11T02:28:20.333891Z",
+          "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+          "codeCommit": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/jetour-suv-export-supplier/",
+            "https://keeyakauto.com/es/export-services/buying-guide/jetour-suv-export-supplier/"
           ]
         },
         {
@@ -1452,7 +1580,16 @@
           "title": "GWM Pickup Payload, Towing and Shipping Measurements",
           "seoTitle": "GWM Poer Towing Capacity, Payload and Shipping Guide",
           "description": "Match GWM Poer and Fengjun 5 pickups to cargo, trailers and shipping plans. Check usable payload, bed dimensions, tow equipment and container clearances.",
-          "editorialChanges": []
+          "editorialChanges": [],
+          "status": "published",
+          "publishedOn": "2026-12-11",
+          "publishedAt": "2026-12-11T02:28:20.333891Z",
+          "deploymentId": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+          "codeCommit": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+            "https://keeyakauto.com/es/export-services/buying-guide/gwm-pickup-payload-towing-shipping/"
+          ]
         }
       ],
       "report": "runs/2026-12-11.md",
@@ -1466,7 +1603,52 @@
         "seoTests": 9,
         "withdrawnTests": 2,
         "responsiveViews": 16
-      }
+      },
+      "deployment": {
+        "id": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+        "url": "https://2d753a04.keeyakauto.pages.dev",
+        "status": "success",
+        "environment": "production",
+        "createdOn": "2026-12-11T02:28:20.333891Z",
+        "previous": "a00c425a-983a-4350-a8f6-087d4d3464b5",
+        "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+        "unchangedRuntimeBindings": true
+      },
+      "github": {
+        "repository": "https://github.com/kwtop/keeyakauto.git",
+        "branch": "main",
+        "codeCommit": "a92f2eb362ee778bd652ffec82491a44c8b66c13",
+        "remoteVerified": true
+      },
+      "withdrawalVerification": {
+        "localeUrls": 40,
+        "allHtmlAndMarkdown404": true,
+        "verifiedAt": "2026-12-11T02:29:09.735Z"
+      },
+      "gsc": {
+        "confirmedRequests": 8,
+        "sitemap": {
+          "submittedAt": "2026-12-11T02:32:24.928Z",
+          "account": "keeyaktech@gmail.com",
+          "property": "sc-domain:keeyakauto.com",
+          "url": "https://keeyakauto.com/sitemap.xml",
+          "sha256": "3588ae48f08da2d76386afddbceda374cff7199b46e12d11684cefd2e2557472",
+          "canonicalUrls": 582,
+          "receipt": "Sitemap submitted successfully",
+          "submitted": "Dec 11,2026",
+          "lastRead": "Dec 11,2026",
+          "gscStatus": "Success",
+          "discoveredPages": 582,
+          "discoveredVideos": 0,
+          "status": "submitted-success",
+          "observation": "Visible submission success followed by refreshed table: submittedDec11, last readDec11, Success,582 discovered pages,0 videos.",
+          "finalReportVerifiedAt": "2026-12-11T02:42:38.428Z"
+        },
+        "remaining": 0,
+        "indexedSkipped": 0,
+        "actualIndexingNotGuaranteed": true
+      },
+      "completedAt": "2026-12-11T02:42:38.433Z"
     }
   ],
   "pendingGsc": [],
@@ -1566,6 +1748,22 @@
     {
       "topic": "28 Pre-Purchase Car Inspection",
       "lastPublishedOn": "2026-12-10"
+    },
+    {
+      "topic": "08 Range-Extended Electric Vehicles",
+      "lastPublishedOn": "2026-12-11"
+    },
+    {
+      "topic": "16 Electric Hatchbacks from China",
+      "lastPublishedOn": "2026-12-11"
+    },
+    {
+      "topic": "24 Jetour SUVs",
+      "lastPublishedOn": "2026-12-11"
+    },
+    {
+      "topic": "25 GWM Pickups",
+      "lastPublishedOn": "2026-12-11"
     }
   ],
   "automationId": "keeyak-auto-4-gsc",
