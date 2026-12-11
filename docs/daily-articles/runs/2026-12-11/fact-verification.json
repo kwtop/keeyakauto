@@ -1,0 +1,58 @@
+{
+  "verifiedAt": "2026-12-11T02:15:58.141Z",
+  "sourceFilesUnchanged": true,
+  "items": [
+    {
+      "article": "erev-vs-phev-long-trips",
+      "evidence": [
+        "https://fueleconomy.gov/feg/phevtech.shtml",
+        "https://afdc.energy.gov/vehicles/electric-basics-phev",
+        "https://www.media.stellantis.com/uk-en/leapmotor/press/leapmotor-c10-uk-press-information",
+        "https://www.media.stellantis.com/at-de/corporate/press/testfahrten-mit-dem-leapmotor-c10-stilvoll-und-effizient-unterwegs-23062025"
+      ],
+      "findings": "Series taxonomy, UK158kW motor/50kW generator and Austria20.5kWh+0.4L weighted versus6.4L depleted verified. Dated market examples remain scoped. Assumed12minute power buffer and39.96/84.96USD journey calculations independently recalculated."
+    },
+    {
+      "article": "electric-hatchback-charging-running-costs-import",
+      "evidence": [
+        "https://www.sgmw.com.cn/carDetail?id=286",
+        "https://www.byd.com/eu/news-list/BYD_brings_fun_future_ready_DOLPHIN_SURF_to_European_customers",
+        "https://afdc.energy.gov/fuels/electricity-charging-home",
+        "https://www.charin.global/faq-section/"
+      ],
+      "findings": "SGMW17.3/31.9kWh,3.3kWAC and35minute30-80% normal-temperature interval verified. European BYD65/85kWDC,11kWAC and30minute10-80% retained only as European launch example. Usable versus nominal energy, charging losses and CAN/PLC limits preserved. Existing fleet/depot/tariff sections retained;27.4/34.3kWh and3.7/1.9hour hypothetical calculations recomputed."
+    },
+    {
+      "article": "jetour-suv-export-supplier",
+      "evidence": [
+        "https://www.jetour.com.cn/vehicles/X70PLUSGUANJUN26/",
+        "https://www.mofcom.gov.cn/zcfb/gfxwj/art/2024/art_6c7d121f004e4a489db0be8c3598a6c7.html",
+        "https://wms.mofcom.gov.cn/zcfb/wmzc/art/2025/art_fba9bd229a2b467b91b303bc05736612.html",
+        "https://library.iccwbo.org/content/tfb/BOOKS/BK_0049/BK_0049_05_RulesSea.htm?AGENT=ICC_HQ"
+      ],
+      "findings": "Manufacturer configuration JSON endpoints unavailable: removed specific unverified grade/powertrain mappings, requested dated factory table instead. Official used-export document and180day manufacturer letter rule verified, destination approval kept separate. CIF/FOB risk and hypothetical17770/17550USD,220USD per vehicle and1760USD per8 batch recalculated. Retired generic checklist link retargeted to active sourcing/inspection."
+    },
+    {
+      "article": "gwm-pickup-payload-towing-shipping",
+      "evidence": [
+        "https://pickup.gwm.com.cn/car5-o.html",
+        "https://pickup.gwm.com.cn/syp.html",
+        "https://assets.gwmanz.com/f/256395/x/2d4e490dc2/gwma0444-cannon-brochure-au-20261119.pdf",
+        "https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container/40-standard-high-cube.html",
+        "https://www.qld.gov.au/transport/vehicle-safety/towing/towing-vehicles-and-trailers",
+        "https://www.imo.org/en/ourwork/safety/pages/ctu-code.aspx"
+      ],
+      "findings": "China bed lengths1380/1680/1820mm,Poer1760x1520x540mm and2.0T2.5t/2.4T3t towing claims read. Australian brochure downloaded, PDF table page21 visually inspected: Premium dual3200kg/Lux3500kg kept as distinct local market examples. All hypothetical payload,ball-load transfer,GCM and726mm length gap calculations checked. No actual trailer or container loading approval claimed."
+    }
+  ],
+  "withheld": {
+    "source": "19 Toyota Cars from China/19_02_toyota_model_comparison.md",
+    "reason": "Cannot revalidate FAW Toyota CSV values; withheld and changed topic rather than publish unverified numeric recommendations."
+  },
+  "localization": {
+    "locale": "es-419",
+    "tone": "Formal B2B Spanish, full section/block/table/link structure retained",
+    "units": "Original SI and statedUSD hypothetical amounts preserved; no invented local-law substitutions"
+  },
+  "regulatoryBoundary": "Destination eligibility and installer/vehicle/trailer approval remain order-specific; article is procurement guidance."
+}

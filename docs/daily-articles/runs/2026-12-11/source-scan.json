@@ -1,0 +1,26 @@
+{
+  "scannedAt": "2026-12-11T01:59:03.459Z",
+  "topics": 33,
+  "articleCandidates": 92,
+  "referenceFiles": 98,
+  "changedSources": [],
+  "selected": [
+    {
+      "sourceId": "08 Range-Extended Electric Vehicles/08_02_erev_architecture_long_trips.md",
+      "sha256": "f50d47246073fe3bf9047c3ecf95826384d98244464670f5bca8f2f1be355abf"
+    },
+    {
+      "sourceId": "16 Electric Hatchbacks from China/16_02_range_and_charging.md",
+      "sha256": "7e7937f76b437470d690d95dc4d5d27b32e2d9f890e8cbccd5bf76f76595c136"
+    },
+    {
+      "sourceId": "24 Jetour SUVs/24_01_jetour_suv_export_procurement.md",
+      "sha256": "67908c2b896dc2a19c3cadfa15efdfbfd2322676e6ad7ef3dedef4d45e669d2e"
+    },
+    {
+      "sourceId": "25 GWM Pickups/25_03_gwm_pickup_payload_towing_shipping.md",
+      "sha256": "2615a0ba89ec7b4236fbbc98b54b06b6ce72da0482b6acb8002195be8e9e4e64"
+    }
+  ],
+  "withheld": "19_02 Toyota comparison: official CSV unavailable"
+}

@@ -1,0 +1,42 @@
+{
+  "verifiedAt": "2026-12-11T02:16:35.363Z",
+  "locale": "es-419",
+  "rows": [
+    {
+      "slug": "erev-vs-phev-long-trips",
+      "bodyBlocksAndTableCells": 79,
+      "enWords": 2551,
+      "esWords": 2776,
+      "paragraphStructure": "match",
+      "numberOccurrences": "exact-match",
+      "sourceLinks": "same-order"
+    },
+    {
+      "slug": "electric-hatchback-charging-running-costs-import",
+      "bodyBlocksAndTableCells": 122,
+      "enWords": 3888,
+      "esWords": 3646,
+      "paragraphStructure": "match",
+      "numberOccurrences": "exact-match",
+      "sourceLinks": "same-order"
+    },
+    {
+      "slug": "jetour-suv-export-supplier",
+      "bodyBlocksAndTableCells": 75,
+      "enWords": 2728,
+      "esWords": 2620,
+      "paragraphStructure": "match",
+      "numberOccurrences": "exact-match",
+      "sourceLinks": "same-order"
+    },
+    {
+      "slug": "gwm-pickup-payload-towing-shipping",
+      "bodyBlocksAndTableCells": 74,
+      "enWords": 2518,
+      "esWords": 2398,
+      "paragraphStructure": "match",
+      "numberOccurrences": "exact-match",
+      "sourceLinks": "same-order"
+    }
+  ]
+}

@@ -192,10 +192,10 @@
     "tokens": 2200
   },
   "/es/export-services/buying-guide/": {
-    "asset": "/_agent-markdown/ffcc32800b467be80e4447252f36e1ba3a92459912b7888418aca48ba54237c8.md",
+    "asset": "/_agent-markdown/80ea92655a5502d699082d921083a6dc9a23cc1bd2b42fb4f6b567651045b9ce.md",
     "canonical": "https://keeyakauto.com/es/export-services/buying-guide/",
-    "etag": "\"md-ffcc32800b467be80e4447252f36e1ba3a92459912b7888418aca48ba54237c8\"",
-    "tokens": 3065
+    "etag": "\"md-80ea92655a5502d699082d921083a6dc9a23cc1bd2b42fb4f6b567651045b9ce\"",
+    "tokens": 3395
   },
   "/es/export-services/buying-guide/byd-export-supplier/": {
     "asset": "/_agent-markdown/7dad73ff4138bb8bc872098c412f0ffe1ac2d93eaae9c22cc8489e470de1f767.md",
@@ -257,17 +257,35 @@
     "etag": "\"md-0c68b7f792d6554ab0e2afcdba22e150839ddfe7f0e9d702d68c21a2df895eb9\"",
     "tokens": 6024
   },
+  "/es/export-services/buying-guide/erev-vs-phev-long-trips/": {
+    "asset": "/_agent-markdown/19da792b0fdc4aa0c26959a2da84f4e7a3d92211df7dc5705358e331f769ce55.md",
+    "canonical": "https://keeyakauto.com/es/export-services/buying-guide/erev-vs-phev-long-trips/",
+    "etag": "\"md-19da792b0fdc4aa0c26959a2da84f4e7a3d92211df7dc5705358e331f769ce55\"",
+    "tokens": 5580
+  },
   "/es/export-services/buying-guide/geely-china-software-parts-warranty/": {
     "asset": "/_agent-markdown/070ad844900b0aa9062aceba3b83aa5dd1c9966738fdf683247abb8df44b233d.md",
     "canonical": "https://keeyakauto.com/es/export-services/buying-guide/geely-china-software-parts-warranty/",
     "etag": "\"md-070ad844900b0aa9062aceba3b83aa5dd1c9966738fdf683247abb8df44b233d\"",
     "tokens": 4880
   },
+  "/es/export-services/buying-guide/gwm-pickup-payload-towing-shipping/": {
+    "asset": "/_agent-markdown/ecff1e4bcde874923dcce6b33b627b3e573307f63506ea82e1b88f423f2205f6.md",
+    "canonical": "https://keeyakauto.com/es/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+    "etag": "\"md-ecff1e4bcde874923dcce6b33b627b3e573307f63506ea82e1b88f423f2205f6\"",
+    "tokens": 5501
+  },
   "/es/export-services/buying-guide/inspect-a-used-car-from-china/": {
     "asset": "/_agent-markdown/39478afcbad6f5530f06c521d796b6ca7fdc0d4c9a1bba10d98fc3ca7213bbb4.md",
     "canonical": "https://keeyakauto.com/es/export-services/buying-guide/inspect-a-used-car-from-china/",
     "etag": "\"md-39478afcbad6f5530f06c521d796b6ca7fdc0d4c9a1bba10d98fc3ca7213bbb4\"",
     "tokens": 5490
+  },
+  "/es/export-services/buying-guide/jetour-suv-export-supplier/": {
+    "asset": "/_agent-markdown/81d145905653581c680b766181dd112b71901dc7013c2fc27b2a9f8dc3400ece.md",
+    "canonical": "https://keeyakauto.com/es/export-services/buying-guide/jetour-suv-export-supplier/",
+    "etag": "\"md-81d145905653581c680b766181dd112b71901dc7013c2fc27b2a9f8dc3400ece\"",
+    "tokens": 5382
   },
   "/es/export-services/buying-guide/phev-fleet-running-costs/": {
     "asset": "/_agent-markdown/4aa7a668979f31b87f364eca33122c79f9f75667ed0c04c43e5e18d703120052.md",
@@ -384,10 +402,10 @@
     "tokens": 716
   },
   "/es/guides/comparisons/": {
-    "asset": "/_agent-markdown/c5145482025fd3af86dda63bf37963e461ad52b9ec52b8418aac3459ca735bc9.md",
+    "asset": "/_agent-markdown/b1b128788718264947c6247bf06ece71e94e7435473e9dc148a2073798734a2e.md",
     "canonical": "https://keeyakauto.com/es/guides/comparisons/",
-    "etag": "\"md-c5145482025fd3af86dda63bf37963e461ad52b9ec52b8418aac3459ca735bc9\"",
-    "tokens": 2662
+    "etag": "\"md-b1b128788718264947c6247bf06ece71e94e7435473e9dc148a2073798734a2e\"",
+    "tokens": 2837
   },
   "/es/guides/comparisons/choose-chinese-electric-hatchbacks-city-fleets/": {
     "asset": "/_agent-markdown/64abf341690e98695d97fc38a875430f3315a91fac043dbc56c772b2c3c5df9e.md",
@@ -396,10 +414,10 @@
     "tokens": 4657
   },
   "/es/guides/comparisons/electric-hatchback-charging-running-costs-import/": {
-    "asset": "/_agent-markdown/4a9c8509dc65248341f305f878ed17b2e99984dc5cbc71a10a85056b93ed9b33.md",
+    "asset": "/_agent-markdown/0349b41650b87b142329f2b3ad752f0d178d75d19167e81bf5ec924062f7fd18.md",
     "canonical": "https://keeyakauto.com/es/guides/comparisons/electric-hatchback-charging-running-costs-import/",
-    "etag": "\"md-4a9c8509dc65248341f305f878ed17b2e99984dc5cbc71a10a85056b93ed9b33\"",
-    "tokens": 5033
+    "etag": "\"md-0349b41650b87b142329f2b3ad752f0d178d75d19167e81bf5ec924062f7fd18\"",
+    "tokens": 7153
   },
   "/es/guides/comparisons/electric-used-sedans-china-fleet-buyers/": {
     "asset": "/_agent-markdown/74af0818c6b21ccbe97310b9ffcbdb5b032c4cbaa4fd4ee2788532082464cebd.md",
@@ -1830,10 +1848,10 @@
     "tokens": 1982
   },
   "/export-services/buying-guide/": {
-    "asset": "/_agent-markdown/94cd09bb102dfc67f4b6dd3fb8ce829eaed49001f34747dfdfe0295a6ac86840.md",
+    "asset": "/_agent-markdown/de0907b6a5f60efc851892c199f264e9a9d462e6cfebbc6888fb33de7083aa72.md",
     "canonical": "https://keeyakauto.com/export-services/buying-guide/",
-    "etag": "\"md-94cd09bb102dfc67f4b6dd3fb8ce829eaed49001f34747dfdfe0295a6ac86840\"",
-    "tokens": 2891
+    "etag": "\"md-de0907b6a5f60efc851892c199f264e9a9d462e6cfebbc6888fb33de7083aa72\"",
+    "tokens": 3207
   },
   "/export-services/buying-guide/byd-export-supplier/": {
     "asset": "/_agent-markdown/41dd5766e3648e6cbac4a626779c5cca5d50678d563c9b854a48767fbbbe3ed1.md",
@@ -1895,17 +1913,35 @@
     "etag": "\"md-753535f9cad8c091c64e1848a696ab574e0e8e75b7bbbd377be88fce23bbcdf3\"",
     "tokens": 5471
   },
+  "/export-services/buying-guide/erev-vs-phev-long-trips/": {
+    "asset": "/_agent-markdown/10d07dc8627444c5a0cc8ebf9cd90b46ba5bb13cbfdc63ea22c5a866f7cf9360.md",
+    "canonical": "https://keeyakauto.com/export-services/buying-guide/erev-vs-phev-long-trips/",
+    "etag": "\"md-10d07dc8627444c5a0cc8ebf9cd90b46ba5bb13cbfdc63ea22c5a866f7cf9360\"",
+    "tokens": 5018
+  },
   "/export-services/buying-guide/geely-china-software-parts-warranty/": {
     "asset": "/_agent-markdown/e441c9275ec58e1b6ba27d3d1abbaf4d3c4b403b7ab2eb2e4990c01f3ceeb872.md",
     "canonical": "https://keeyakauto.com/export-services/buying-guide/geely-china-software-parts-warranty/",
     "etag": "\"md-e441c9275ec58e1b6ba27d3d1abbaf4d3c4b403b7ab2eb2e4990c01f3ceeb872\"",
     "tokens": 4800
   },
+  "/export-services/buying-guide/gwm-pickup-payload-towing-shipping/": {
+    "asset": "/_agent-markdown/bb6f08f7c8717d1b4bac8c22517f64e9b225101b96371d0889a7352fb0d66b4f.md",
+    "canonical": "https://keeyakauto.com/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+    "etag": "\"md-bb6f08f7c8717d1b4bac8c22517f64e9b225101b96371d0889a7352fb0d66b4f\"",
+    "tokens": 5122
+  },
   "/export-services/buying-guide/inspect-a-used-car-from-china/": {
     "asset": "/_agent-markdown/7e85f8d7bf90fa8d6e83ed369791b260d870a8c281d0d7aa4106d3be49fa5dec.md",
     "canonical": "https://keeyakauto.com/export-services/buying-guide/inspect-a-used-car-from-china/",
     "etag": "\"md-7e85f8d7bf90fa8d6e83ed369791b260d870a8c281d0d7aa4106d3be49fa5dec\"",
     "tokens": 5014
+  },
+  "/export-services/buying-guide/jetour-suv-export-supplier/": {
+    "asset": "/_agent-markdown/1c857a9419f00eb611243e67a1f83bfc251d3cb6d6b851c42d2c00c4089dd557.md",
+    "canonical": "https://keeyakauto.com/export-services/buying-guide/jetour-suv-export-supplier/",
+    "etag": "\"md-1c857a9419f00eb611243e67a1f83bfc251d3cb6d6b851c42d2c00c4089dd557\"",
+    "tokens": 5093
   },
   "/export-services/buying-guide/phev-fleet-running-costs/": {
     "asset": "/_agent-markdown/03c62aa6ad5f9613d02cd21fa82c6f95df22179b638a5e8c633fdf5f478e78fe.md",
@@ -2022,10 +2058,10 @@
     "tokens": 659
   },
   "/guides/comparisons/": {
-    "asset": "/_agent-markdown/227f9783e597b565e1c459e16382a6abd154c6c9d23454a4ce69859afa694b84.md",
+    "asset": "/_agent-markdown/662975e1957222d084adad9efbf02e6f8b87ebebf5b18f5fedb939d6bdf9a01f.md",
     "canonical": "https://keeyakauto.com/guides/comparisons/",
-    "etag": "\"md-227f9783e597b565e1c459e16382a6abd154c6c9d23454a4ce69859afa694b84\"",
-    "tokens": 2370
+    "etag": "\"md-662975e1957222d084adad9efbf02e6f8b87ebebf5b18f5fedb939d6bdf9a01f\"",
+    "tokens": 2520
   },
   "/guides/comparisons/choose-chinese-electric-hatchbacks-city-fleets/": {
     "asset": "/_agent-markdown/057dc0b25468dca1aefe06daf1d7773d13d0f2dbf09731a48446d9ec5859240e.md",
@@ -2034,10 +2070,10 @@
     "tokens": 4461
   },
   "/guides/comparisons/electric-hatchback-charging-running-costs-import/": {
-    "asset": "/_agent-markdown/37b22aee786dc47e85f89d869b3b3a374e95e3bc1facc36870f75a8e048fe611.md",
+    "asset": "/_agent-markdown/1aaf8f2cc434a019032966d1435bc2f4f03d376f2d5a84e3825c500559a408e3.md",
     "canonical": "https://keeyakauto.com/guides/comparisons/electric-hatchback-charging-running-costs-import/",
-    "etag": "\"md-37b22aee786dc47e85f89d869b3b3a374e95e3bc1facc36870f75a8e048fe611\"",
-    "tokens": 4762
+    "etag": "\"md-1aaf8f2cc434a019032966d1435bc2f4f03d376f2d5a84e3825c500559a408e3\"",
+    "tokens": 6863
   },
   "/guides/comparisons/electric-used-sedans-china-fleet-buyers/": {
     "asset": "/_agent-markdown/6c4642b56614531cd862af934231a0e560d653bd3f759abf8077a9a04f333ffb.md",

@@ -1,0 +1,16 @@
+{
+  "sourceId": "19 Toyota Cars from China/19_02_toyota_model_comparison.md",
+  "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/19 Toyota Cars from China/19_02_toyota_model_comparison.md",
+  "sourceSha256": "a1ca144a1864f1011113b992aa7ec9b29e5aa091ec2329c06b033d307365949e",
+  "sourceTopic": "19 Toyota Cars from China",
+  "slug": "toyota-china-model-comparison",
+  "href": "/guides/comparisons/toyota-china-model-comparison/",
+  "topic": "Toyota powertrains and equipment",
+  "image": "inspection",
+  "action": "new",
+  "title": "Toyota China Model Comparison: Choosing Powertrains, Space and Trims",
+  "seoTitle": "Toyota China Model Comparison: Engines, Space and Trims",
+  "description": "Compare China-market Corolla engines, RAV4 and Corolla Cross space, and Camry hybrid trims using version-specific data and practical dealer selection rules.",
+  "editorialChanges": [],
+  "reason": "Toyota factory CSV TLS endpoints unavailable; cannot revalidate the version-specific figures in this source. Camry PDF is image-only. Switched to a different unused source topic, no Toyota article published."
+}

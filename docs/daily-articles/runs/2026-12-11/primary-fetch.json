@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-11T01:59:46.249Z",
+  "results": [
+    {
+      "file": "corolla.csv",
+      "url": "https://operate-static.ftms.com.cn/operate/c179be87f3154597a1d5229a167c691a.csv",
+      "error": "fetch failed"
+    },
+    {
+      "file": "cross.csv",
+      "url": "https://operate-static.ftms.com.cn/operate/6ccf801eccc647b18507df5bf11f2b3b.csv",
+      "error": "fetch failed"
+    },
+    {
+      "file": "rav4.csv",
+      "url": "https://operate-static.ftms.com.cn/operate/4d9b68a0fc2e4295a3ffb3e1785eb390.csv",
+      "error": "fetch failed"
+    },
+    {
+      "file": "camry.pdf",
+      "url": "https://gcloudfile.gac-toyota.com.cn/library/CarComp/camry9.pdf",
+      "status": 200,
+      "bytes": 26287680,
+      "sha256": "3369a217445654113fca26476abd58ad3843059ff81a4b56f37094630e49ed2d",
+      "contentType": "application/pdf"
+    },
+    {
+      "file": "jetour-regular.json",
+      "url": "https://manager.jetour.com.cn/cmsapi/business/carModelConfig/carModelInfo/2026X70PLUS",
+      "error": "fetch failed"
+    },
+    {
+      "file": "jetour-champion.json",
+      "url": "https://manager.jetour.com.cn/cmsapi/business/carModelConfig/carModelInfo/X70PLUSGUANJUN26",
+      "error": "fetch failed"
+    },
+    {
+      "file": "cannon.pdf",
+      "url": "https://assets.gwmanz.com/f/256395/x/2d4e490dc2/gwma0444-cannon-brochure-au-20261119.pdf",
+      "status": 200,
+      "bytes": 5927665,
+      "sha256": "c0b3c6915f1adfd9e33fd97d79624993ef4b34504e3130be50312bd48e697b02",
+      "contentType": "application/pdf"
+    }
+  ]
+}

@@ -4019,95 +4019,324 @@
     ]
   },
   "electric-hatchback-charging-running-costs-import": {
-    "topic": "Hatchbacks eléctricos",
-    "title": "Cómo importar hatchbacks eléctricos y calcular los costos de carga y uso",
-    "seoTitle": "Carga y costos de los hatchbacks eléctricos",
-    "description": "Planifique la carga, los costos de uso y la compra mayorista de hatchbacks eléctricos de China. Compare con supuestos claros y pida evidencia de cada auto.",
+    "topic": "Carga doméstica y autonomía de eléctricos pequeños",
+    "seoTitle": "Carga doméstica y autonomía de eléctricos pequeños",
+    "description": "Compruebe batería, autonomía diaria, carga doméstica y tiempos DC de hatchbacks eléctricos chinos antes de elegir versiones para sus clientes.",
+    "title": "Carga doméstica y autonomía de eléctricos pequeños: guía de compra",
     "intro": [
       [
-        "Confirme la compatibilidad de carga de los hatchbacks eléctricos antes de comprometer un pedido de flota. Luego compare el costo con la energía que comprará, las horas disponibles para cargar y el trabajo que hará cada unidad. Un precio de compra bajo resulta útil si el auto puede trabajar de forma regular dentro de ese plan."
-      ],
-      [
-        "Para importadores y compradores de flotas en África y América Latina, esta revisión acompaña la selección de vehículos. El proveedor en China facilita información del hatchback. El operador de carga, el taller y el importador aportan las comprobaciones en destino. Asegúrese de que todos revisen la misma versión."
-      ],
-      [
-        "Las fichas del ",
-        {
-          "text": "BYD Seagull",
-          "href": "/new-cars/byd/seagull/"
-        },
-        ", el ",
-        {
-          "text": "Wuling Bingo",
-          "href": "/new-cars/wuling/bingo/"
-        },
-        ", el ",
-        {
-          "text": "MG4",
-          "href": "/new-cars/mg/mg4/"
-        },
-        " y el ",
-        {
-          "text": "Volkswagen ID.3",
-          "href": "/new-cars/volkswagen/id-3/"
-        },
-        " de KEEYAK Auto sirven para preparar consultas técnicas sobre versiones concretas. Complete la decisión con un plan de carga, una cotización comparable y criterios de aceptación para las unidades ofrecidas."
+        "Elija la batería más pequeña que cubra el uso habitual y el plan ante una carga omitida, una vez comprobado cómo se recargará. Para cargar un eléctrico pequeño en casa, vehículo, equipo e instalación deben funcionar juntos y reponer la energía diaria durante el estacionamiento. Antes de cotizar una versión, comparamos energía utilizable, etiquetas de los ciclos de autonomía y capacidad de carga AC. Si hace falta DC, compruebe un intervalo cronometrado en un equipo disponible para el cliente. Pague más batería si la rutina necesita mayor energía entre sesiones; una batería mayor no resuelve una toma incompatible ni un plan de carga sin verificar."
       ]
     ],
     "sections": [
       {
-        "heading": "Distinga la energía de la batería de la potencia de carga",
+        "heading": "¿Cómo es una semana normal de conducción del cliente?",
         "blocks": [
           {
             "type": "paragraph",
             "text": [
-              "La energía se expresa normalmente en kWh y la potencia de carga en kW. Los kWh indican cuánta energía se almacena. Los kW indican a qué ritmo se transfiere. Para calcular el costo de una recarga, use la energía y conserve la potencia para estimar el tiempo."
+              "Al seleccionar hatchbacks eléctricos para ciudad, preguntamos por el día completo, no solo los kilómetros hasta el trabajo. Escuela, compras y un segundo conductor suman distancia. Un viaje semanal fuera de la ciudad forma parte de la rutina; unas vacaciones anuales pueden tener su propio plan de carga. Utilice las distancias declaradas por clientes o conductores, sin sustituirlas por un promedio nacional."
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "Solicite la especificación de batería de la versión cotizada. Pregunte si la capacidad indicada es nominal o utilizable y conserve esa distinción. La capacidad utilizable le ayuda a calcular cuánta energía puede usar entre los porcentajes de carga que fije."
+              "Como concesionario, prepararíamos un perfil breve de cada grupo de compradores y lo aplicaríamos a todas las versiones. Debe incluir un día laboral normal, el día habitual más largo y una carga omitida. Un mismo vehículo puede servir a un cliente y dejar a otro buscando un enchufe cada tarde."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Qué preguntar"
+              ],
+              [
+                "Qué cambia en la selección"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Distancia diaria completa, incluidos recados"
+                ],
+                [
+                  "Energía que necesita el vehículo cada día"
+                ]
+              ],
+              [
+                [
+                  "Vías rápidas o pendientes de la ruta"
+                ],
+                [
+                  "Mediciones de consumo que conviene utilizar"
+                ]
+              ],
+              [
+                [
+                  "Dónde y cuánto tiempo permanece estacionado"
+                ],
+                [
+                  "Tiempo disponible para cargar con AC"
+                ]
+              ],
+              [
+                [
+                  "Permiso y equipo en ese estacionamiento"
+                ],
+                [
+                  "Si se puede contar con carga allí"
+                ]
+              ],
+              [
+                [
+                  "Una sesión omitida"
+                ],
+                [
+                  "Reserva o alternativa necesaria"
+                ]
+              ]
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "Para conocer la capacidad de batería del BYD Seagull, use los documentos de la versión del mercado chino que le ofrecen. El ",
-              {
-                "text": "anuncio del Dolphin Surf para Europa",
-                "href": "https://www.byd.com/eu/news-list/BYD_brings_fun_future_ready_DOLPHIN_SURF_to_European_customers.html"
-              },
-              " de BYD describe versiones europeas con cifras WLTP. Confirme por separado los datos del Seagull que pretende comprar."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              "Aplique el mismo criterio al Bingo, el MG4 y el ID.3. El nombre del modelo con su cifra de autonomía ayuda a identificar la versión. Anote además la batería, el año modelo, los modos de carga y los accesorios incluidos en una sola ficha para que pueda revisarla el equipo en destino."
+              "En vehículos urbanos con carga nocturna fiable, empiece por una batería moderada que cubra los recorridos y deje margen para una sesión perdida. Si los clientes estacionan en la calle, identifique la estación pública que usarían y compruebe vehículo, equipo y tiempo disponible. Más energía utilizable permite espaciar las visitas; no proporciona un lugar fiable para enchufarse."
             ]
           }
         ]
       },
       {
-        "heading": "Compruebe toda la conexión de carga",
+        "heading": "¿Cuánta capacidad utilizable necesita?",
         "blocks": [
           {
             "type": "paragraph",
             "text": [
-              "La compatibilidad de carga de un hatchback eléctrico depende del auto y del lugar de carga. Obtenga fotos claras de las tomas del vehículo y las especificaciones que admite. El operador en destino debe contrastar esos datos con los conectores, la comunicación y las capacidades eléctricas del equipo que va a usar."
+              "Para comparar baterías, empiece por kilovatios-hora utilizables, no por la cifra del paquete. El proveedor debe aclarar si la capacidad es bruta, nominal o utilizable y aportar la definición del fabricante. El estado de carga indica cuánto reporta el vehículo que queda en ese momento. La autonomía anunciada procede de un ensayo concreto. En usados, pida también el estado actual de la batería."
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "Compruebe por separado la corriente alterna y la continua. La carga nocturna en CA y la carga rápida en una estación de CC exigen verificaciones distintas. Si prevé usar un adaptador, pida al proveedor del equipo que confirme si funciona con el auto y el cargador concretos."
+              "En la ",
+              {
+                "text": "tabla de SGMW del Bingo 2025 para China",
+                "href": "https://www.sgmw.com.cn/carDetail?id=286"
+              },
+              ", el 203km Light (轻享款) indica ",
+              {
+                "text": "17.3 kWh",
+                "bold": true
+              },
+              ", y el 333km Smart Connected (灵犀互联款), ",
+              {
+                "text": "31.9 kWh",
+                "bold": true
+              },
+              ". Ambos figuran con ",
+              {
+                "text": "3.3 kW AC",
+                "bold": true
+              },
+              ". Las capacidades no están identificadas como utilizables: no introduzca directamente 31.9 kWh en la cuenta de energía disponible para el conductor."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Qué batería cubre dos días entre cargas?"
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "En hatchbacks eléctricos importados, confirme ambas formas de carga antes de aprobar el pedido. Pida al operador que documente qué comprobó y si hace falta una demostración con equipo representativo. Si el cargador habitual solo puede probarse después del envío, incorpore esa verificación al plan de recepción y tenga en cuenta el resultado pendiente en la compra."
+              "Ejemplo con hipótesis, sin corresponder a una prueba de un modelo. Un cliente recorre ",
+              {
+                "text": "60 km",
+                "bold": true
+              },
+              " diarios. A ",
+              {
+                "text": "16 kWh/100 km",
+                "bold": true
+              },
+              " medidos en la batería necesita ",
+              {
+                "text": "60 × 16 ÷ 100 = 9.6 kWh",
+                "bold": true
+              },
+              " por día. Compárelo con una situación más exigente de ",
+              {
+                "text": "20 kWh/100 km",
+                "bold": true
+              },
+              ". En ambos casos deje dos días entre sesiones y presupueste el ",
+              {
+                "text": "70%",
+                "bold": true
+              },
+              " de la energía utilizable confirmada, reservando el ",
+              {
+                "text": "30%",
+                "bold": true
+              },
+              ". Es una reserva del cálculo, no un ajuste de carga del vehículo."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Hipótesis o resultado"
+              ],
+              [
+                "Menor consumo"
+              ],
+              [
+                "Mayor consumo"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Distancia diaria"
+                ],
+                [
+                  "60 km"
+                ],
+                [
+                  "60 km"
+                ]
+              ],
+              [
+                [
+                  "Consumo del lado de la batería"
+                ],
+                [
+                  "16 kWh/100 km"
+                ],
+                [
+                  "20 kWh/100 km"
+                ]
+              ],
+              [
+                [
+                  "Energía para dos días"
+                ],
+                [
+                  "19.2 kWh"
+                ],
+                [
+                  "24.0 kWh"
+                ]
+              ],
+              [
+                [
+                  "Proporción de energía utilizable prevista para el intervalo"
+                ],
+                [
+                  "70%"
+                ],
+                [
+                  "70%"
+                ]
+              ],
+              [
+                [
+                  "Capacidad utilizable necesaria, redondeada"
+                ],
+                [
+                  "27.4 kWh"
+                ],
+                [
+                  "34.3 kWh"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Divida la energía del intervalo por la proporción prevista: ",
+              {
+                "text": "19.2 ÷ 0.70",
+                "bold": true
+              },
+              " o ",
+              {
+                "text": "24.0 ÷ 0.70",
+                "bold": true
+              },
+              ". Los mismos 60 km diarios pueden exigir otra versión de batería. Antes de pedir, sustituya ambos consumos por mediciones o datos documentados de la versión y el tipo de uso, y compare con su capacidad utilizable confirmada."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Si el fabricante no proporciona energía utilizable, mantenga provisional el cálculo. Un recorrido representativo ayuda a reducir candidatos si se registran carga inicial y final y condiciones. Aun así, no prometa esa distancia para cualquier conductor o estación del año."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué dicen CLTC y WLTP sobre la ruta real?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Para comparar autonomía real, buscaríamos una prueba parecida al día habitual más largo del cliente. El catálogo ayuda si se conservan juntos ciclo, batería, versión y fecha de la fuente. La ",
+              {
+                "text": "explicación de Tesla Nueva Zelanda sobre WLTP",
+                "href": "https://www.tesla.com/en_NZ/support/range-calculator-ref"
+              },
+              " describe un ensayo repetible y por qué cambia la autonomía real. Aquí interesa el método, no las cifras de un Tesla."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Nuestra ",
+              {
+                "text": "ficha del BYD Seagull 305km Active de 2026",
+                "href": "/new-cars/byd/seagull/"
+              },
+              " indica ",
+              {
+                "text": "305 km CLTC",
+                "bold": true
+              },
+              ", y la del ",
+              {
+                "text": "Wuling Bingo 333km Smart Connected de 2025",
+                "href": "/new-cars/wuling/bingo/"
+              },
+              ", ",
+              {
+                "text": "333 km CLTC",
+                "bold": true
+              },
+              ". Mantenga la etiqueta CLTC en ambas. Describen esas versiones del catálogo, no autonomía medida en carretera ni energía utilizable de la unidad que recibirá. No aplicamos un porcentaje fijo para convertirlas a WLTP. Compare procedimientos equivalentes o pruebe los vehículos en la misma ruta y documente las condiciones."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El ",
+              {
+                "text": "análisis de rendimiento de eléctricos de DOE y Argonne",
+                "href": "https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf"
+              },
+              " estudia climatización del habitáculo, temperatura de batería, patrones de conducción y pendientes. El efecto depende del vehículo. Para comparar, contemple cómo usa el cliente la climatización y compruebe calefacción, refrigeración y preacondicionamiento de batería en el acabado ofrecido. Deje abierta una función desconocida en lugar de copiarla de una versión de exportación con nombre parecido."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿La carga doméstica repone lo consumido durante el día?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Calcule la ventana de carga según la energía que se repone cada noche, no el tiempo de llenar una batería vacía. Un conductor con estacionamiento suficiente para recuperar el consumo diario no necesita la AC más rápida. Si estaciona poco tiempo, incluso una batería pequeña puede perder carga neta durante varios días."
             ]
           },
           {
@@ -4115,27 +4344,254 @@
             "text": [
               "La ",
               {
-                "text": "guía sobre estándares de carga de autos eléctricos chinos",
+                "text": "guía de componentes de un eléctrico del Departamento de Energía estadounidense",
+                "href": "https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work"
+              },
+              " explica que el cargador de a bordo convierte AC en DC para la batería. Una mayor potencia de la unidad mural no aumenta el límite AC del vehículo. Necesita la potencia que acepta esa versión, las fases admitidas y el suministro que pueden entregar instalación y equipo juntos. Compruebe los tres antes de elegir un cargador o prometer un tiempo."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Cuántas horas necesita para reponer la energía?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Si mide la potencia AC media del lado del suministro, tenga en cuenta las pérdidas hasta la batería:"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Horas de carga ≈ energía necesaria en la batería ÷ (potencia AC media de entrada × eficiencia de carga).",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Ejemplo con potencias y eficiencia hipotéticas. Si hacen falta ",
+              {
+                "text": "12 kWh",
+                "bold": true
+              },
+              ", con ",
+              {
+                "text": "3.6 kW",
+                "bold": true
+              },
+              " medios de entrada y ",
+              {
+                "text": "90%",
+                "bold": true
+              },
+              " de eficiencia se estiman ",
+              {
+                "text": "12 ÷ (3.6 × 0.90) ≈ 3.7 horas",
+                "bold": true
+              },
+              ". Con ",
+              {
+                "text": "7.0 kW",
+                "bold": true
+              },
+              " medios y la misma eficiencia, unas ",
+              {
+                "text": "1.9 horas",
+                "bold": true
+              },
+              ". Si la potencia media ya está medida en la batería, no vuelva a descontar pérdidas."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Con ",
+              {
+                "text": "3.6 kW",
+                "bold": true
+              },
+              " en este ejemplo, cuatro horas bastan si estacionar, conectar y cualquier demora dejan ",
+              {
+                "text": "3.7 horas",
+                "bold": true
+              },
+              " de carga. Dos horas no bastan. Una batería mayor retrasa el déficit, pero no repone más energía cada noche. Presupueste con la potencia media del vehículo y equipo que usará el cliente."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿La vivienda puede alimentar esa instalación?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Un electricista o instalador local cualificado debe revisar capacidad del suministro, ubicación y requisitos locales. La ",
+              {
+                "text": "guía de carga doméstica de DOE",
+                "href": "https://afdc.energy.gov/fuels/electricity-charging-home"
+              },
+              " recomienda evaluar la instalación de la vivienda. Es orientación estadounidense, no una especificación de cableado para otro país. El comprador no necesita realizar trabajos eléctricos para averiguar si su estacionamiento es adecuado."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "En el expediente del pedido, dé a la evaluación del lugar una línea propia junto a las comprobaciones del vehículo y equipo. Necesita permiso para instalar o usar el punto, acceso a la plaza, un recorrido del cable y una ventana compatible con otros usuarios. Un enchufe junto al estacionamiento no equivale a una evaluación profesional."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿La toma instalada funciona con los cargadores del comprador?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Para identificar el puerto de un hatchback importado, usaríamos fotos de las tomas reales, el manual y las especificaciones AC y DC de la versión cotizada. El país de fabricación no identifica por sí solo el conector. Si el comprador no ha nombrado el equipo, deje pendiente la compatibilidad en lugar de asumir que cargar en el patio del vendedor demuestra funcionamiento en el extranjero."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Las ",
+              {
+                "text": "preguntas técnicas de CharIN",
+                "href": "https://www.charin.global/faq-section/"
+              },
+              " explican la importancia de conexión física y protocolo. Un adaptador pasivo que encaja no traduce sistemas de comunicación CAN y PLC incompatibles. Si se propone conversión, pida dispositivo, versiones de vehículos y cargadores admitidos, límites de uso y documentos para utilizarlo localmente. Averigüe también quién lo soporta después de la entrega. Retendríamos un lote si solo se ha demostrado que los conectores encajan."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Nuestra ",
+              {
+                "text": "guía de estándares y adaptadores de carga de eléctricos chinos",
                 "href": "/export-services/buying-guide/chinese-ev-charging-standards/"
               },
-              " de KEEYAK Auto detalla qué pedir sobre los conectores. Use esa información para preparar la consulta y solicite al proveedor local que confirme la instalación y las condiciones de uso."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              "Revise cómo se carga en un día normal. Compruebe si el cable llega a la toma con el auto bien estacionado, si hay acceso durante las horas necesarias y cómo inicia y paga la sesión el conductor. La disponibilidad en el horario de trabajo también debe quedar resuelta."
+              " desarrolla esas verificaciones. La demostración debe corresponder al equipo previsto en destino o identificar lo pendiente allí. Confirmada la combinación, compruebe si entrega suficiente energía dentro del tiempo disponible."
             ]
           }
         ]
       },
       {
-        "heading": "Lea el tiempo de carga junto con los porcentajes",
+        "heading": "¿La carga rápida DC encaja en la parada necesaria?",
         "blocks": [
           {
             "type": "paragraph",
             "text": [
-              "La ficha del BYD Seagull 2026 305km Active declara 30 minutos de carga en CC del 30 % al 80 %. Mantenga esos porcentajes junto al tiempo. Se trata de una carga parcial en las condiciones declaradas. Consulte qué puede ofrecer el cargador que usará y cuánto tomará la parada completa."
+              "Si paga por carga rápida DC, verifique que la versión la admite y funciona con el equipo de destino. Después parta de la parada que necesita el cliente: carga inicial, carga final y tiempo disponible. La potencia máxima de una ficha comercial no responde a esas preguntas."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Las ",
+              {
+                "text": "especificaciones del lanzamiento europeo del DOLPHIN SURF de mayo de 2025",
+                "href": "https://www.byd.com/eu/news-list/BYD_brings_fun_future_ready_DOLPHIN_SURF_to_European_customers"
+              },
+              " indican ",
+              {
+                "text": "65 kW DC",
+                "bold": true
+              },
+              " máximos en Active y ",
+              {
+                "text": "85 kW",
+                "bold": true
+              },
+              " en Boost y Comfort. BYD anuncia ",
+              {
+                "text": "30 minutos del 10 al 80%",
+                "bold": true
+              },
+              " para esos acabados y ",
+              {
+                "text": "11 kW AC trifásicos",
+                "bold": true
+              },
+              ". Son datos del lanzamiento europeo; no corresponden automáticamente a un Seagull chino ni al cargador o suministro doméstico del cliente."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Nuestra ficha del ",
+              {
+                "text": "BYD Seagull 305km Active de 2026",
+                "bold": true
+              },
+              " indica ",
+              {
+                "text": "30 minutos del 30 al 80%",
+                "bold": true
+              },
+              ". La del ",
+              {
+                "text": "Wuling Bingo 333km Smart Connected de 2025",
+                "bold": true
+              },
+              " indica ",
+              {
+                "text": "34.8 minutos del 30 al 80%",
+                "bold": true
+              },
+              ", mientras la tabla china de SGMW para 2025 publica ",
+              {
+                "text": "35 minutos a temperatura normal del 30 al 80%",
+                "bold": true
+              },
+              " para el 333km 灵犀互联款. Resuelva la diferencia antes de prometer un tiempo. Del 30 al 80% se añade una fracción menor de batería que del 10 al 80%; ninguno es el tiempo de carga completa."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Cuánto dura la parada con la potencia media de carga?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Ejemplo con valores hipotéticos medidos en batería. A ",
+              {
+                "text": "36 kW",
+                "bold": true
+              },
+              " medios, añadir ",
+              {
+                "text": "18 kWh",
+                "bold": true
+              },
+              " exige ",
+              {
+                "text": "18 ÷ 36 = 0.5 horas",
+                "bold": true
+              },
+              ", o ",
+              {
+                "text": "30 minutos",
+                "bold": true
+              },
+              ". A ",
+              {
+                "text": "72 kW",
+                "bold": true
+              },
+              " necesita ",
+              {
+                "text": "15 minutos",
+                "bold": true
+              },
+              " solo si 72 kW es el promedio del intervalo. Un máximo que aparece unos segundos no permite salir de la estación en 15 minutos."
             ]
           },
           {
@@ -4143,63 +4599,65 @@
             "text": [
               "La ",
               {
-                "text": "guía de carga del Departamento de Energía de EE. UU.",
+                "text": "guía de equipos de carga de DOE",
                 "href": "https://afdc.energy.gov/fuels/electricity-stations"
               },
-              " explica cómo inciden el estado y la capacidad de la batería, la capacidad de carga del vehículo y el equipo. Esos principios sirven para comparar. Consulte la infraestructura de su propio mercado para confirmar dónde podrá cargar."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              "Pida al proveedor las condiciones asociadas a cualquier tiempo cotizado y la potencia de carga que admite la versión. Encargue al operador en destino que revise el equipo de la ruta. Calcule por separado el tiempo para llegar, esperar y conectar, y el tiempo en que entra energía a la batería."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              "En una flota, planifique la energía necesaria entre turnos. Registre el porcentaje previsto al volver, el porcentaje deseado a la salida y las horas disponibles. Así podrá distinguir una reposición nocturna moderada de una carga rápida entre dos turnos intensos."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              "En un usado, incluya una demostración de carga si el acceso y el equipo lo permiten. Anote el vehículo, el cargador, el porcentaje inicial, el tiempo transcurrido y cualquier aviso. El resultado documenta esa sesión y se suma a la evaluación de batería y compatibilidad."
+              " señala que el tiempo depende del nivel de carga, la batería y los límites del vehículo y equipo. Pida una curva o intervalo cronometrado para la versión y un cargador comparable. Añada desvío, acceso y espera para valorar la parada completa. Si solo se utiliza DC en viajes ocasionales, pagaríamos la versión rápida únicamente si resuelve una demora real en esos viajes."
             ]
           }
         ]
       },
       {
-        "heading": "Use la autonomía declarada para hacer una primera selección",
+        "heading": "¿Qué registrar durante una demostración de carga?",
         "blocks": [
           {
             "type": "paragraph",
             "text": [
-              "Para comparar CLTC y WLTP, lea cada valor con su procedimiento de prueba. Mantenga aparte cualquier estimación de ruta y los resultados medidos. Un porcentaje fijo de conversión no sustituye una prueba en las condiciones de uso."
+              "Para comparar tiempos entre ofertas, conserve una ficha por versión y una entrada independiente para cada sesión AC y DC. Identifique vehículo y equipo antes de iniciar el cronómetro. El inspector u operador puede registrar lo siguiente sin pedir al cliente trabajos eléctricos o de alta tensión:"
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              [
+                "Modelo, batería y software pertinente, con VIN si se prueba una unidad concreta."
+              ],
+              [
+                "Equipo de carga, conector y suministro admitido."
+              ],
+              [
+                "Estado de carga inicial y final, tiempo transcurrido y energía entregada cuando esté disponible."
+              ],
+              [
+                "Condiciones ambientales y temperatura de batería si existe una lectura fiable."
+              ],
+              [
+                "Interrupciones, errores y ajustes que alteraron la sesión."
+              ]
+            ],
+            "ordered": true
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Una combinación AC funcional no prueba DC, y una conexión DC breve no constituye un intervalo cronometrado. Tampoco una sesión templada resuelve un requisito de invierno o calor. El primer pedido debe indicar quién hace cada comprobación pendiente y cuáles condicionan pago o inspección. Si cambia la batería, versión o equipo, reabra las verificaciones afectadas."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Cuándo pagar por una batería mayor?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Compraríamos la pequeña si su energía utilizable confirmada cubre la rutina y la reserva, y los cargadores conocidos la reponen a tiempo. Pague por la siguiente capacidad si un viaje regular más largo o el intervalo entre sesiones fiables supera lo que puede cubrir la pequeña. Si faltan cifras energéticas o un plan de carga comprobado, deje pendiente la decisión. Una cifra mayor del paquete no compensa una toma o instalación sin verificar."
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "El Seagull 2026 305km Active de referencia declara 305 km CLTC y el Bingo 2025 333km Smart Connected, 333 km CLTC. Las cifras ayudan a identificar las configuraciones. Valore por separado si cada auto puede completar un turno con la carga, los pasajeros o el equipo previstos."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              "Organice la ruta alrededor del tramo más largo sin un cargador fiable. Incluya la distancia de regreso a la base y la reserva deseada. Revise también los días difíciles. Un desvío, una reserva extra o una estación fuera de servicio pueden cambiar el horario."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              "Haga una prueba de ruta representativa si es posible. Registre la distancia, los pasajeros, la climatización, el porcentaje al salir y al volver y la electricidad comprada para reponer la carga. Repita el mismo recorrido en condiciones comparables para obtener datos útiles."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              "Con esa información puede elegir otra batería, cambiar el horario o asignar el recorrido más exigente a otro auto. Si considera una capacidad mayor, indique qué tarea resuelve y cuánto sube el costo."
+              "Envíenos cada versión candidata con el día normal, el día habitual más largo, el plan ante una sesión perdida, la ventana nocturna y el equipo previsto. Indique qué se comprobó y qué requiere pruebas para discutir la batería y la carga adecuadas en la cotización."
             ]
           }
         ]
@@ -4251,7 +4709,7 @@
           {
             "type": "paragraph",
             "text": [
-              "En este ejemplo mensual hipotético se recorren 3 000 km. El eléctrico compra 18 kWh cada 100 km a USD 0,18 por kWh. El auto de gasolina consume 7 L cada 100 km a USD 1,10 por litro. Estos supuestos ilustran el cálculo y se separan de los datos de los modelos y las tarifas locales."
+              "En este ejemplo mensual hipotético se recorren 3,000 km. El eléctrico compra 18 kWh cada 100 km a USD 0.18 por kWh. El auto de gasolina consume 7 L cada 100 km a USD 1.10 por litro. Estos supuestos ilustran el cálculo y se separan de los datos de los modelos y las tarifas locales."
             ]
           },
           {
@@ -4282,10 +4740,10 @@
                   "Distancia"
                 ],
                 [
-                  "3 000 km"
+                  "3,000 km"
                 ],
                 [
-                  "3 000 km"
+                  "3,000 km"
                 ]
               ],
               [
@@ -4304,10 +4762,10 @@
                   "Precio unitario supuesto"
                 ],
                 [
-                  "USD 0,18/kWh"
+                  "USD 0.18/kWh"
                 ],
                 [
-                  "USD 1,10/L"
+                  "USD 1.10/L"
                 ]
               ],
               [
@@ -4315,10 +4773,10 @@
                   "Costo mensual de electricidad o combustible"
                 ],
                 [
-                  "USD 97,20"
+                  "USD 97.20"
                 ],
                 [
-                  "USD 231,00"
+                  "USD 231.00"
                 ]
               ]
             ]
@@ -4326,13 +4784,13 @@
           {
             "type": "paragraph",
             "text": [
-              "Con esos supuestos, la diferencia mensual de energía es de USD 133,80. Si comprar el eléctrico cuesta USD 2 000 más, la diferencia se recupera en unos 15 meses solo con el gasto de energía. Para completar el cálculo, incluya instalación, financiamiento, mantenimiento, seguro, tiempo fuera de servicio y valor de reventa."
+              "Con esos supuestos, la diferencia mensual de energía es de USD 133.80. Si comprar el eléctrico cuesta USD 2,000 más, la diferencia se recupera en unos 15 meses solo con el gasto de energía. Para completar el cálculo, incluya instalación, financiamiento, mantenimiento, seguro, tiempo fuera de servicio y valor de reventa."
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "Compruebe qué ocurre si cambia la tarifa. A USD 0,35/kWh, los mismos 540 kWh cuestan USD 189,00 y la diferencia frente a la gasolina baja a USD 42,00. Una flota que pague esa tarifa necesitará otro cálculo para justificar la compra."
+              "Compruebe qué ocurre si cambia la tarifa. A USD 0.35/kWh, los mismos 540 kWh cuestan USD 189.00 y la diferencia frente a la gasolina baja a USD 42.00. Una flota que pague esa tarifa necesitará otro cálculo para justificar la compra."
             ]
           },
           {
@@ -4355,7 +4813,7 @@
           {
             "type": "paragraph",
             "text": [
-              "Use un precio medio ponderado si comprará energía en varios lugares. Suponga que el 80 % de los 540 kWh de un mes se compra a USD 0,18/kWh y el 20 % restante a USD 0,35/kWh. La factura sería de USD 115,56, equivalente a USD 0,214/kWh. Este ejemplo ayuda a valorar una mezcla de tarifas sin sobredimensionar el ahorro con el precio más barato."
+              "Use un precio medio ponderado si comprará energía en varios lugares. Suponga que el 80 % de los 540 kWh de un mes se compra a USD 0.18/kWh y el 20 % restante a USD 0.35/kWh. La factura sería de USD 115.56, equivalente a USD 0.214/kWh. Este ejemplo ayuda a valorar una mezcla de tarifas sin sobredimensionar el ahorro con el precio más barato."
             ]
           },
           {
@@ -4417,7 +4875,7 @@
                 "text": "ficha de un Seagull usado",
                 "href": "/used-cars/byd/seagull/"
               },
-              " de KEEYAK Auto recoge un 2025 Smart Driving 305km Freedom con 8 000 km registrados y primera matriculación en abril de 2026. Use ese historial como punto de partida y pida una inspección actual."
+              " de KEEYAK Auto recoge un 2025 Smart Driving 305km Freedom con 8,000 km registrados y primera matriculación en abril de 2026. Use ese historial como punto de partida y pida una inspección actual."
             ]
           },
           {
@@ -4437,8 +4895,8 @@
             "text": [
               "Use la ",
               {
-                "text": "guía sobre informes de batería de eléctricos usados",
-                "href": "/export-services/buying-guide/used-ev-battery-report/"
+                "text": "orientación para inspeccionar el vehículo usado",
+                "href": "/export-services/buying-guide/inspect-a-used-car-from-china/"
               },
               " de KEEYAK Auto para definir qué pedir. Antes de autorizar la salida, acuerde qué hallazgos llevan a aceptar, reparar o rechazar la unidad."
             ]
@@ -4483,56 +4941,105 @@
             ]
           }
         ]
+      },
+      {
+        "heading": "Preguntas frecuentes",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": [
+              "¿Qué hatchback eléctrico sirve para un trayecto urbano corto?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Empiece por una batería moderada si cubre toda la rutina con reserva y existe una forma fiable de recargar. Incluya escuela, compras y viajes habituales más largos, no solo el trabajo. Si depende de carga pública, confirme la combinación vehículo-estación y el tiempo necesario antes de elegir capacidad."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿La batería mayor es siempre mejor para existencias de concesionario?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. Compre más capacidad cuando el cliente necesite regularmente más energía antes de la siguiente carga fiable. Compare energía utilizable de las versiones exactas y si cambia el equipo de carga. Si la pequeña cubre rutina y reserva e incluye el equipo requerido, sería nuestra primera opción para cotizar. Ninguna batería corrige un cargador incompatible."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Un cargador doméstico de 11 kW carga cualquier eléctrico pequeño a 11 kW?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. El límite AC del vehículo, las fases admitidas y el suministro disponible determinan juntos la potencia. Una etiqueta trifásica de 11 kW no establece lo que ocurrirá en una vivienda monofásica sin revisar. Pida la evaluación del instalador y calcule el tiempo con la potencia media prevista para esa combinación."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Una afirmación de carga rápida indica el tiempo para llenar la batería?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No, salvo que cubra expresamente una carga completa. Un dato del 30 al 80% describe solo ese intervalo para la versión y condiciones indicadas. Para un viaje, calcule la energía que necesita en la parada y busque una prueba con niveles y equipo comparables. Añada tiempo de acceso, conexión y espera."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Qué pruebas deben acompañar una propuesta de adaptador?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Necesita documentos del dispositivo exacto, vehículos y cargadores admitidos, límites eléctricos, requisitos locales aplicables y responsable del soporte. Después pida una demostración con el equipo previsto. Separe verificaciones AC y DC. Una foto del adaptador colocado no demuestra que el vehículo cargue en la red que usarán los clientes."
+            ]
+          }
+        ]
       }
     ],
     "sources": [
       {
-        "label": "Especificaciones y búsqueda del BYD Seagull",
-        "href": "/new-cars/byd/seagull/"
+        "label": "tabla de SGMW del Bingo 2025 para China",
+        "href": "https://www.sgmw.com.cn/carDetail?id=286"
       },
       {
-        "label": "Especificaciones y búsqueda del Wuling Bingo",
-        "href": "/new-cars/wuling/bingo/"
+        "label": "explicación de Tesla Nueva Zelanda sobre WLTP",
+        "href": "https://www.tesla.com/en_NZ/support/range-calculator-ref"
       },
       {
-        "label": "Especificaciones y búsqueda del MG4",
-        "href": "/new-cars/mg/mg4/"
+        "label": "análisis de rendimiento de eléctricos de DOE y Argonne",
+        "href": "https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf"
       },
       {
-        "label": "Especificaciones y búsqueda del Volkswagen ID.3",
-        "href": "/new-cars/volkswagen/id-3/"
+        "label": "guía de componentes de un eléctrico del Departamento de Energía estadounidense",
+        "href": "https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work"
       },
       {
-        "label": "Lanzamiento europeo del BYD Dolphin Surf",
-        "href": "https://www.byd.com/eu/news-list/BYD_brings_fun_future_ready_DOLPHIN_SURF_to_European_customers.html"
+        "label": "guía de carga doméstica de DOE",
+        "href": "https://afdc.energy.gov/fuels/electricity-charging-home"
       },
       {
-        "label": "Estándares de carga de autos eléctricos chinos",
-        "href": "/export-services/buying-guide/chinese-ev-charging-standards/"
+        "label": "preguntas técnicas de CharIN",
+        "href": "https://www.charin.global/faq-section/"
       },
       {
-        "label": "Estaciones de carga según el Departamento de Energía de EE. UU.",
+        "label": "especificaciones del lanzamiento europeo del DOLPHIN SURF de mayo de 2025",
+        "href": "https://www.byd.com/eu/news-list/BYD_brings_fun_future_ready_DOLPHIN_SURF_to_European_customers"
+      },
+      {
+        "label": "guía de equipos de carga de DOE",
         "href": "https://afdc.energy.gov/fuels/electricity-stations"
-      },
-      {
-        "label": "Cómo calcular el costo total de importación de un auto",
-        "href": "/export-services/buying-guide/calculate-car-landed-cost/"
-      },
-      {
-        "label": "Seagull",
-        "href": "/used-cars/byd/seagull/"
-      },
-      {
-        "label": "Informe de batería de un eléctrico usado",
-        "href": "/export-services/buying-guide/used-ev-battery-report/"
-      },
-      {
-        "label": "Servicio posventa",
-        "href": "/export-services/after-sales/"
-      },
-      {
-        "label": "Solicitar una cotización de vehículos",
-        "href": "/quote/"
       }
     ]
   },
@@ -19146,6 +19653,1745 @@
       {
         "label": "guía de daños por inundación de NHTSA",
         "href": "https://www.nhtsa.gov/hurricane-and-flood-damaged-vehicles"
+      }
+    ]
+  },
+  "erev-vs-phev-long-trips": {
+    "topic": "EREV en trabajo sostenido",
+    "seoTitle": "EREV frente a PHEV: viajes largos y poca batería",
+    "description": "Compare EREV y PHEV para rutas largas: potencia del generador, rendimiento con poca batería y consumo de combustible antes de comprar una versión china.",
+    "title": "EREV frente a PHEV: viajes largos y rendimiento con poca batería",
+    "intro": [
+      [
+        "Elija un vehículo eléctrico de autonomía extendida (EREV) para rutas con pocas oportunidades de carga solo si su generador de gasolina, la reserva de batería y la refrigeración pueden sostener la demanda del tramo más exigente. Un EREV suele ser un híbrido enchufable (PHEV) en serie: los motores eléctricos mueven las ruedas y el motor de combustión acciona un generador, como explica ",
+        {
+          "text": "FuelEconomy.gov",
+          "href": "https://fueleconomy.gov/feg/phevtech.shtml"
+        },
+        ". Compararlos exige comprobar cómo llega la potencia a las ruedas, sin tratar las etiquetas como categorías opuestas. Para comprar, pesan más las pruebas con poca batería y el consumo en mantenimiento de carga que la potencia máxima del motor eléctrico o una cifra ponderada de combustible."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "EREV y PHEV: ¿cómo llega la potencia a las ruedas?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "La primera pregunta sobre la arquitectura de un EREV es sencilla: ¿el motor de gasolina de esta versión puede mover las ruedas mediante una conexión mecánica? En un sistema en serie, no. Acciona un generador; la electricidad alimenta la tracción y la batería almacena energía y sirve de reserva intermedia. La electricidad generada no necesita completar un ciclo de carga y descarga de la batería antes de llegar al motor eléctrico."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "PHEV es la categoría general e incluye sistemas en serie, en paralelo y combinados. Algunos vehículos cambian de configuración según las condiciones. El ",
+              {
+                "text": "Departamento de Energía de Estados Unidos distingue estas rutas de potencia",
+                "href": "https://afdc.energy.gov/vehicles/electric-basics-phev"
+              },
+              ", y Mazda describe su ",
+              {
+                "text": "MX-30 R-EV como híbrido enchufable en serie",
+                "href": "https://newsroom.mazda.com/en/publicity/release/2023/202301/230113a.html"
+              },
+              ". Una oferta que solo diga «híbrido» no identifica cuál recibirá."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Pregunta"
+              ],
+              [
+                "EREV en serie"
+              ],
+              [
+                "PHEV con conexión mecánica entre motor y ruedas"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "¿Qué mueve las ruedas?"
+                ],
+                [
+                  "Uno o varios motores eléctricos de tracción"
+                ],
+                [
+                  "Motores eléctricos, motor de combustión o una combinación, según el diseño"
+                ]
+              ],
+              [
+                [
+                  "¿Qué hace el motor de gasolina?"
+                ],
+                [
+                  "Entrega potencia mecánica a un generador"
+                ],
+                [
+                  "Puede aportar potencia mecánica y también generar electricidad"
+                ]
+              ],
+              [
+                [
+                  "¿Qué limita una demanda elevada y sostenida?"
+                ],
+                [
+                  "El suministro del generador, el apoyo disponible de la batería y los límites térmicos"
+                ],
+                [
+                  "Los límites del motor y del sistema eléctrico en el modo seleccionado"
+                ]
+              ],
+              [
+                [
+                  "¿Qué debe pedir al proveedor?"
+                ],
+                [
+                  "Una explicación del flujo de energía y pruebas de funcionamiento sostenido"
+                ],
+                [
+                  "Los modos reales de funcionamiento y pruebas equivalentes de la ruta"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La tabla compara rutas de potencia, sin establecer una clasificación de consumo. Una conexión mecánica puede evitar ciertas conversiones eléctricas, pero el motor, las relaciones de transmisión, el control y el recorrido siguen determinando qué vehículo consume menos. Eso se comprueba con mediciones de un trabajo comparable."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "En un eléctrico con extensor de autonomía de gasolina, incluya la arquitectura en la solicitud junto con el año modelo, la versión, el mercado de origen y el software. Así la explicación corresponde al vehículo ofrecido, en lugar de a otro modelo emparentado que se vende en otro país."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Cuándo conviene un EREV para viajes largos con pocos cargadores?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Un extensor de autonomía tiene más sentido cuando se busca conducción eléctrica donde la carga es fiable y gasolina para continuar en trabajos más largos. La ruta sigue necesitando estaciones de combustible adecuadas, y el vehículo debe completar sus tramos más difíciles con una reserva y un costo de operación aceptables. El tanque reduce cierta dependencia de los cargadores. No convierte al vehículo en una solución para cualquier ruta."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Antes de comparar ofertas, separaríamos el trabajo en tres situaciones:"
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              [
+                {
+                  "text": "Carga habitual en la base y viajes interurbanos ocasionales:",
+                  "bold": true
+                },
+                " evalúe por separado el trabajo eléctrico cotidiano y el recorrido largo apoyado por el generador. Unos pocos viajes exigentes pueden decidir qué versiones sirven."
+              ],
+              [
+                {
+                  "text": "Trabajo frecuente de larga distancia con poca carga externa:",
+                  "bold": true
+                },
+                " dé más peso al consumo en mantenimiento de carga y al rendimiento sostenido. La autonomía eléctrica anunciada tiene mucha menos importancia en este caso."
+              ],
+              [
+                {
+                  "text": "Rutas de montaña o periodos largos con mucha carga:",
+                  "bold": true
+                },
+                " pida pruebas con las pendientes, el peso y el clima reales. Una demostración corta en terreno llano deja pendiente la pregunta principal."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La descripción de la ruta debe incluir distancia con carga, velocidades legales, la subida continua más larga, temperaturas previstas, pasajeros, equipaje y lugares donde realmente puede repostar el conductor. Si el vehículo necesita una parada de carga fuera del horario previsto, quizá siga siendo viable, pero ese tiempo debe entrar en la comparación de costos."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Basta con un recorrido representativo y los trabajos exigentes que realmente se realizan. Una supuesta «peor ruta» que acumule condiciones que la flota nunca encuentra a la vez convierte una compra normal de turismos en una especificación extrema sin definir; los proveedores no podrán cumplirla o terminarán ignorándola."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué ocurre cuando baja la carga de la batería?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "«Batería agotada» en una cifra de consumo describe una condición de ensayo, no una batería sin energía en sus celdas. Que el tablero indique cero autonomía eléctrica tampoco mide la energía química que queda."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "En funcionamiento de mantenimiento de carga, el vehículo administra la carga de la batería mientras consume combustible. La carga sube y baja cuando el motor eléctrico demanda potencia, el generador la aporta y la frenada recupera energía. La ",
+              {
+                "text": "descripción de los modos de funcionamiento del National Research Council",
+                "href": "https://www.nationalacademies.org/read/12826/chapter/12"
+              },
+              " habla de una ventana de funcionamiento mantenida, no de una batería vacía. Lo que interesa es comprobar si ese equilibrio se sostiene en la parte más difícil del recorrido."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El rendimiento de un EREV con poca batería depende de algo más que del arranque del motor de gasolina. Se necesitan pruebas de que la versión ofrecida mantiene la velocidad requerida y cierta reserva de aceleración una vez que la energía almacenada cae a su intervalo normal de mantenimiento. Si la demanda supera el suministro continuo, el apoyo de la batería dura un tiempo limitado; el control del vehículo decide cómo reducir la demanda."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Los modos de energía cambian ese comportamiento. La ",
+              {
+                "text": "información británica del C10 de Leapmotor del 25 de marzo de 2026",
+                "href": "https://www.media.stellantis.com/uk-en/leapmotor/press/leapmotor-c10-uk-press-information"
+              },
+              " describe distintas estrategias del generador en los modos EV, EV+, Fuel y Power+. Es una razón para preguntar por los modos del vehículo que compra, no una descripción de otro modelo ni del C10 para China."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El proveedor debe indicar qué modo recomienda el manual antes de una subida larga y entregar ese manual. Seleccionar una reserva antes del tramo exigente puede ser parte del uso normal. No se debe desactivar ninguna protección ni agotar la batería para demostrar una afirmación; cualquier prueba debe respetar las instrucciones del fabricante y la ley."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Por qué no se suman las potencias del generador y del motor eléctrico?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "La potencia del generador representa producción de electricidad. La potencia máxima del motor eléctrico describe capacidad de propulsión bajo ciertas condiciones, y la potencia mecánica del motor de gasolina es una tercera magnitud. Una oferta con una sola cifra sin identificar no permite valorar el rendimiento continuo."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El documento británico del C10 citado arriba indica un ",
+              {
+                "text": "motor de tracción de 158 kW",
+                "bold": true
+              },
+              " y un ",
+              {
+                "text": "generador de 50 kW",
+                "bold": true
+              },
+              " para esa versión, sin conexión mecánica entre el motor de gasolina y las ruedas. Las dos cifras cumplen funciones diferentes; sumarlas no da la potencia en las ruedas. La potencia publicada del generador tampoco demuestra su suministro neto continuo en cualquier clima."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Para comparar con rigor, pediríamos cuatro datos: potencia nominal del motor de combustión, potencia eléctrica del generador, potencia de tracción disponible con poca carga y condiciones publicadas de esas cifras. Cada dato debe distinguir máximo y continuo, el punto de medición y los límites térmicos u operativos. Si no hay información continua, deje el campo como «desconocido» y organice pruebas de la ruta proporcionales al riesgo."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Ejemplo de déficit de potencia sostenido"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Ejemplo con valores supuestos, ajenos al C10 y a cualquier vehículo del catálogo. Todas las potencias se miden en el mismo lado eléctrico del sistema."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Magnitud supuesta"
+              ],
+              [
+                "Valor"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Demanda eléctrica sostenida de tracción y auxiliares"
+                ],
+                [
+                  "70 kW"
+                ]
+              ],
+              [
+                [
+                  "Suministro neto del generador en ese punto de funcionamiento"
+                ],
+                [
+                  "45 kW"
+                ]
+              ],
+              [
+                [
+                  "Energía de batería disponible por encima del límite operativo elegido"
+                ],
+                [
+                  "5 kWh"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El déficit es ",
+              {
+                "text": "70 − 45 = 25 kW",
+                "bold": true
+              },
+              ". Si la batería también puede entregar esos 25 kW durante todo el intervalo, la reserva dura ",
+              {
+                "text": "5 ÷ 25 = 0.20 horas, es decir, 12 minutos",
+                "bold": true
+              },
+              ". Una subida más larga no se puede mantener en ese punto de funcionamiento solo con esa reserva."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No es una predicción del momento en que se reducirá la potencia: demanda, generación, reserva utilizable y límites de control varían. Sí explica por qué una cifra de aceleración no responde a una pregunta sobre una subida continua, y por qué la solicitud de pruebas necesita duración y carga inicial, en lugar de preguntar únicamente si el motor carga la batería."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué cifra de consumo sirve para una ruta por carretera?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "No existe una cifra mundial única de consumo de un EREV en mantenimiento de carga. Cada resultado corresponde a un vehículo, un procedimiento de ensayo y unas condiciones. El consumo por carretera depende además de la velocidad y la resistencia al avance de ese recorrido."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Separamos tres mediciones. El ",
+              {
+                "text": "consumo ponderado de un enchufable",
+                "bold": true
+              },
+              " combina funcionamiento eléctrico y con combustible según las hipótesis del ensayo. El ",
+              {
+                "text": "consumo en mantenimiento de carga",
+                "bold": true
+              },
+              " corresponde a la fase posterior al agotamiento de la carga inicial de uso eléctrico. Una ",
+              {
+                "text": "observación de ruta",
+                "bold": true
+              },
+              " indica lo que ocurrió en un recorrido concreto. Las tres son útiles para decisiones diferentes."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El ",
+              {
+                "text": "comunicado austriaco del C10 de Leapmotor del 23 de junio de 2025",
+                "href": "https://www.media.stellantis.com/at-de/corporate/press/testfahrten-mit-dem-leapmotor-c10-stilvoll-und-effizient-unterwegs-23062025"
+              },
+              " muestra bien la diferencia: consumo WLTP ponderado de ",
+              {
+                "text": "20.5 kWh/100 km más 0.4 L/100 km",
+                "bold": true
+              },
+              ", y ",
+              {
+                "text": "6.4 L/100 km con la batería descargada",
+                "bold": true
+              },
+              ". Son cifras de esa versión y publicación, no una oferta actual de exportación desde China. Usar 0.4 L/100 km para presupuestar trabajo continuo por carretera subestimaría mucho el combustible."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Al comparar cotizaciones, dé columnas propias al ciclo de ensayo, la electricidad ponderada, la gasolina ponderada, la gasolina con batería descargada y cualquier observación documentada por carretera. Deje vacíos los datos desconocidos. Sustituir un resultado desconocido por carretera con el de ciclo combinado produce una tabla ordenada que responde a otra pregunta."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Un video corto de consumo también puede confundir. Si la batería termina con bastante menos energía que al inicio, parte del viaje se hizo con ella. El proveedor debe indicar carga inicial y final, distancia, modo, peso, temperatura y cómo midió el combustible. Los recorridos más largos y comparables con carga inicial y final similares dan mejores pruebas, aunque los porcentajes del tablero son aproximados."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Cómo se calcula el costo energético de una ruta larga?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Mantenga la electricidad comprada y el combustible en líneas separadas:"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Costo energético del viaje = energía medida al cargar × tarifa eléctrica + gasolina utilizada × precio de la gasolina.",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Ejemplo con cifras supuestas, sin representar consumos medidos, tarifas locales ni una cotización. Un trabajo de 500 km utiliza 22 kWh medidos en el cargador para sus primeros 100 km. Los otros 400 km se hacen con gasolina a 7.5 L/100 km, sin cambio neto importante de energía en la batería durante ese tramo. La electricidad cuesta US$0.18/kWh y la gasolina US$1.20/L."
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              [
+                "La electricidad cuesta ",
+                {
+                  "text": "22 × 0.18 = US$3.96",
+                  "bold": true
+                },
+                "."
+              ],
+              [
+                "Se utilizan ",
+                {
+                  "text": "400 ÷ 100 × 7.5 = 30 L",
+                  "bold": true
+                },
+                " de gasolina, por ",
+                {
+                  "text": "US$36.00",
+                  "bold": true
+                },
+                "."
+              ],
+              [
+                "El costo energético total es ",
+                {
+                  "text": "US$39.96",
+                  "bold": true
+                },
+                ", unos ",
+                {
+                  "text": "US$7.99 por 100 km",
+                  "bold": true
+                },
+                "."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Mantenimiento, depreciación, financiamiento, seguro y tiempo del conductor quedan fuera. La electricidad medida ya incluye las pérdidas registradas en ese punto; añadir un porcentaje genérico de pérdidas las contaría dos veces."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Conviene probar la sensibilidad al consumo antes de elegir. En el tramo de 400 km con gasolina, cada 1 L/100 km adicional suma ",
+              {
+                "text": "US$4.80",
+                "bold": true
+              },
+              " a ese precio. En una flota que repite la ruta varias veces por semana, la diferencia puede superar una pequeña ventaja de compra en pocos meses. Sustituya las hipótesis por datos de su ruta y precios reales antes de decidir."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Dos atajos producen un presupuesto engañoso. Aplicar el consumo ponderado de gasolina a todo el recorrido subestima el combustible. Contar la energía inicial de la batería como gratuita porque el vehículo salió cargado oculta su costo. La carga corresponde al viaje que la utilizó y debe contabilizarse igual para todos los vehículos comparados."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El regreso puede cambiar la respuesta. Si el mismo vehículo hace inmediatamente otros 500 km, sin carga externa y solo con gasolina a 7.5 L/100 km, ese tramo cuesta ",
+              {
+                "text": "US$45.00",
+                "bold": true
+              },
+              ". El total de ida y vuelta es ",
+              {
+                "text": "US$84.96",
+                "bold": true
+              },
+              ", no el doble de la ida. Se suponen condiciones similares y ningún cambio neto importante de batería en el regreso. Una demostración de ida que comienza con carga completa subestima el costo del trabajo repetido; compare el horario completo y dónde se hará realmente la siguiente carga."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué debe pedir el documento de aceptación?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Un buen documento describe el trabajo que debe hacer el vehículo y las pruebas necesarias para aprobarlo. Debe ser breve para que el proveedor pueda responder y preciso para detectar una versión inadecuada. Lo prepararíamos en cuatro partes."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La primera identifica el vehículo exacto y adjunta su ficha técnica oficial y manual. El proveedor distingue arquitectura, potencia del generador y potencia del motor eléctrico. Cualquier campo sin respuesta sigue abierto, para evitar que una frase comercial se convierta sin más en un criterio de aceptación."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La segunda define la ruta representativa y el tramo exigente: peso, velocidad, pendiente o perfil de elevación, duración y clima, además del modo de energía y la carga inicial recomendados por el manual. Para un programa de importación, decida también si bastan documentos o hace falta una demostración controlada. En destinos remotos debe haber gasolina del grado requerido por el manual. Registre si las pruebas se hicieron a otra altitud o temperatura y por qué el proveedor considera que siguen siendo aplicables. Esa diferencia puede ser pequeña o decisiva; una afirmación general de autonomía no la resuelve."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La tercera establece el registro: distancia y duración, carga inicial y final, medición de combustible, advertencias e incapacidad para mantener la velocidad legal acordada. El conductor no debe registrar datos mientras conduce; que lo haga un acompañante o un sistema de grabación."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La cuarta fija la decisión antes de ver el resultado. Una limitación persistente de potencia durante el trabajo requerido debe resolverse antes de comprar. Una pequeña variación de consumo suele exigir recalcular el costo. Un registro incompleto requiere repetir la prueba o dejar el estado abierto, sin calificarlo como aprobado o rechazado."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Esto también evita sacar conclusiones de un viaje extraño. Si un resultado sorprende, revise la versión, el modo y las condiciones antes de descartar la arquitectura. Un buen recorrido con la batería llena tampoco demuestra que el vehículo sirva para trabajo repetido con poca carga."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Para qué candidatos enviar la solicitud",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "En ",
+              {
+                "text": "nuestra página del Li Auto L6",
+                "href": "/new-cars/li-auto/l6/"
+              },
+              " encontrará un modelo EREV. La ",
+              {
+                "text": "página del Deepal S07",
+                "href": "/new-cars/deepal/s07/"
+              },
+              " compara versiones de autonomía extendida y eléctricas de batería bajo un mismo nombre: precisamente por eso la versión debe figurar en la solicitud. Para una flota con carga regular, un EREV puede combinar conducción eléctrica y flexibilidad para repostar. Para trabajo continuo de larga distancia, deben decidir el rendimiento sostenido y el costo medido. Prepare una descripción de ruta y envíe la misma solicitud de pruebas para cada candidato mediante su página de modelo."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Preguntas frecuentes",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": [
+              "¿Un EREV pertenece a una categoría completamente distinta de un PHEV?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. Un EREV suele ser un híbrido enchufable en serie, y ",
+              {
+                "text": "FuelEconomy.gov",
+                "href": "https://fueleconomy.gov/feg/phevtech.shtml"
+              },
+              " lo incluye entre los híbridos enchufables. La distinción útil es la ruta de potencia: si el motor de combustión solo genera electricidad o también mueve mecánicamente las ruedas. Los fabricantes usan nombres diferentes; solicite la descripción de la versión exacta que comprará."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Puede completar un viaje largo sin enchufarse?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Sí, si hay combustible en la ruta y el generador de gasolina permite sostener el trabajo requerido. Evalúelo en el tramo más difícil, con el peso previsto y pruebas de funcionamiento sostenido. Presupueste el consumo en mantenimiento de carga y la energía inicial de la batería. No suponga que la autonomía eléctrica anunciada se recupera sin recargar."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Tener poca batería implica perder potencia automáticamente?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. Una carga baja por sí sola no implica una pérdida inmediata de rendimiento útil. Depende del suministro del generador, el apoyo de la batería, el control y la demanda. Una subida larga y exigente muestra más que una breve aceleración. Pida pruebas para sus condiciones en lugar de aplicar una regla general a todos los EREV."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Puedo sumar las potencias del motor de gasolina y del eléctrico?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No para obtener potencia en las ruedas de un EREV en serie. El motor de gasolina acciona el generador y no añade par a las ruedas. Su potencia, la producción eléctrica del generador y la potencia del motor de tracción describen componentes distintos y puntos de medición diferentes. Pida la potencia de propulsión y los límites sostenidos del fabricante, sin aceptar una suma del vendedor."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Por qué un consumo de gasolina muy bajo puede fallar en el presupuesto de carretera?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Porque una cifra ponderada de un enchufable supone que parte del recorrido utiliza electricidad de la red. El trabajo continuo por carretera apoyado por combustible tiene otro balance energético. Pida el consumo con batería descargada y pruebas de ruta con velocidades, condiciones y carga inicial y final. Cuente electricidad y gasolina por separado y conserve la etiqueta del ciclo al comparar."
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "FuelEconomy.gov",
+        "href": "https://fueleconomy.gov/feg/phevtech.shtml"
+      },
+      {
+        "label": "Departamento de Energía de Estados Unidos distingue estas rutas de potencia",
+        "href": "https://afdc.energy.gov/vehicles/electric-basics-phev"
+      },
+      {
+        "label": "MX-30 R-EV como híbrido enchufable en serie",
+        "href": "https://newsroom.mazda.com/en/publicity/release/2023/202301/230113a.html"
+      },
+      {
+        "label": "descripción de los modos de funcionamiento del National Research Council",
+        "href": "https://www.nationalacademies.org/read/12826/chapter/12"
+      },
+      {
+        "label": "información británica del C10 de Leapmotor del 25 de marzo de 2026",
+        "href": "https://www.media.stellantis.com/uk-en/leapmotor/press/leapmotor-c10-uk-press-information"
+      },
+      {
+        "label": "comunicado austriaco del C10 de Leapmotor del 23 de junio de 2025",
+        "href": "https://www.media.stellantis.com/at-de/corporate/press/testfahrten-mit-dem-leapmotor-c10-stilvoll-und-effizient-unterwegs-23062025"
+      }
+    ]
+  },
+  "jetour-suv-export-supplier": {
+    "topic": "Proveedor Jetour y pedidos de exportación",
+    "seoTitle": "Proveedor Jetour: cotizaciones, documentos y soporte",
+    "description": "Compare versiones Jetour, cotizaciones y pedidos mixtos de China. Verifique documentos de exportación, repuestos por VIN y soporte escrito en destino.",
+    "title": "Cómo comprar SUV Jetour de China para un pedido de concesionario",
+    "intro": [
+      [
+        "Elija un proveedor de exportación de SUV Jetour que identifique los vehículos, al vendedor y al exportador, y cotice hasta el punto de entrega que necesita. En KEEYAK Auto recibimos consultas de modelos combinados y comprobamos existencias, precios y cantidades mínimas para cada pedido, como explica nuestra ",
+        {
+          "text": "sección de compras",
+          "href": "/export-services/faq/"
+        },
+        ". Dos cotizaciones del X70 PLUS deben coincidir en plazas, motor, transmisión y servicios antes de comparar precios. Antes de comprometerse, pida a su asesor en destino que revise los documentos de esa versión, encuentre un proveedor de repuestos que confirme compatibilidad por VIN y obtenga las responsabilidades de garantía por escrito. Las condiciones de un concesionario Jetour local no se incorporan automáticamente a una compra en China."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "¿Qué debe confirmar por escrito el proveedor de exportación?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Al buscar SUV Jetour, averigüe primero si el vendedor dispone de vehículos que puede asignar o si ofrece buscarlos. Son acuerdos diferentes. La oferta debe indicar qué unidades quedan reservadas, cuáles faltan por conseguir y cuándo puede aprobar o rechazar alternativas. El precio de una página de modelo no reserva un vehículo."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Recibimos consultas sobre X70 PLUS, X70L, X90 PLUS, Dashing y Traveler mediante el ",
+              {
+                "text": "catálogo de Jetour nuevos",
+                "href": "/new-cars/jetour/"
+              },
+              ". Con la versión y la cantidad solicitadas comprobamos disponibilidad y precio para esa consulta. Si el pedido contiene una versión difícil de conseguir, conviene identificarla antes de organizar el resto del embarque alrededor de ella."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El contrato debe nombrar al vendedor legal, al exportador responsable y al beneficiario del pago. Si aparecen tres nombres, necesita saber por qué y quién controla los vehículos y autoriza su liberación. Incluso en un pedido repetido hace falta una nueva asignación: la versión y el precio anteriores no dicen al inspector qué se cargará esta vez. Dé a cada versión acordada una referencia de compra para que ventas, inspector y taller receptor utilicen la misma ficha."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué X70 PLUS está cotizando el vendedor?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "No se puede valorar una cotización de exportación del Jetour X70 PLUS solo con «1.5T automático». La oferta debe incluir la denominación china cuando esté disponible, año modelo, acabado, motor, transmisión, plazas y opciones requeridas. Fecha de fabricación y primera matriculación necesitan campos propios. Si el vehículo ya está matriculado, su equipo debe saberlo antes de asumir que seguirá la misma ruta que uno sin matricular."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Utilice la tabla de fábrica de la edición exacta ofrecida, incluida la distinción entre el X70 PLUS habitual del mercado chino y la ",
+              {
+                "text": "edición Champion 2026",
+                "href": "https://www.jetour.com.cn/vehicles/X70PLUSGUANJUN26/"
+              },
+              ", que tiene un nombre propio. Pida al proveedor la tabla fechada y la identificación del acabado chino, código de motor y transmisión. Un año, un motor turbo y una traducción como Luxury no demuestran que dos ediciones lleven la misma caja. Si esos datos no se pueden documentar, deje esa línea sin aprobar en lugar de completarla con otra edición."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Escriba en el pedido si necesita cinco o siete plazas. Si la tercera fila es indispensable, el número de plazas de la especificación ofrecida y de los documentos debe coincidir; una foto de otro acabado no basta. La ",
+              {
+                "text": "página del X70 PLUS",
+                "href": "/new-cars/jetour/x70-plus/"
+              },
+              " ofrece versiones sobre las que consultar. La oferta firmada debe identificar la que recibirá."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Para un concesionario, distintos colores exteriores quizá sirvan a los mismos clientes, mientras que otra transmisión o la ausencia de tercera fila cambian el producto que puede venderles. El proveedor debe cotizar cada alternativa por separado e indicar si usted autorizó el cambio. De otro modo, el precio más bajo puede corresponder a un vehículo que nunca pidió."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Cómo comparar dos precios hasta el mismo punto de entrega?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "La mejor comparación usa una moneda, las mismas cantidades y el mismo punto de entrega identificado. Su copia debe indicar vencimiento de la cotización y qué importes son firmes. Si el vehículo tiene precio fijo pero el flete es estimado, la diferencia en el puerto puede desaparecer antes de reservar."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Parte del costo"
+              ],
+              [
+                "Información necesaria en la cotización"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Vehículos"
+                ],
+                [
+                  "Precio unitario de cada versión aprobada y cantidad a la que se aplica."
+                ]
+              ],
+              [
+                [
+                  "Trabajo en China"
+                ],
+                [
+                  "Inspección, preparación acordada, transporte interior, manipulación y documentos de exportación, indicando si están incluidos o se cobran aparte."
+                ]
+              ],
+              [
+                [
+                  "Transporte principal"
+                ],
+                [
+                  "Ruta, puertos o lugares identificados, modalidad, vigencia del flete e hipótesis de reserva."
+                ]
+              ],
+              [
+                [
+                  "Seguro"
+                ],
+                [
+                  "Proveedor, cobertura, deducible, trayecto asegurado y procedimiento de reclamación cuando esté incluido."
+                ]
+              ],
+              [
+                [
+                  "Destino"
+                ],
+                [
+                  "Cargos, despacho, derechos e impuestos, trabajos de conformidad, matriculación y transporte interior pendientes de cotizar."
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Según las ",
+              {
+                "text": "reglas marítimas Incoterms® 2020 de ICC",
+                "href": "https://library.iccwbo.org/content/tfb/BOOKS/BK_0049/BK_0049_05_RulesSea.htm?AGENT=ICC_HQ"
+              },
+              ", FOB identifica un puerto de embarque y el riesgo pasa cuando la mercancía está a bordo. CIF incluye flete y seguro contratados por el vendedor hasta el puerto de destino indicado, pero el riesgo también pasa a bordo en el puerto de embarque. En ambos casos, el comprador asume las formalidades e impuestos de importación. Si el contenedor se entrega al transportista en una terminal antes de cargar el buque, comente FCA con el transitario para que el lugar acordado refleje la entrega y la transferencia del riesgo."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Comparación con importes hipotéticos"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Ejemplo en dólares estadounidenses, sin constituir una cotización. Las dos ofertas cubren la misma versión del X70 PLUS y el mismo tamaño de embarque. El flete y seguro adicionales de A la llevan al mismo puerto que B."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Por vehículo, USD"
+              ],
+              [
+                "Oferta A"
+              ],
+              [
+                "Oferta B"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Precio cotizado"
+                ],
+                [
+                  "16,800 FOB"
+                ],
+                [
+                  "17,550 CIF"
+                ]
+              ],
+              [
+                [
+                  "Flete adicional hasta el mismo puerto"
+                ],
+                [
+                  "850"
+                ],
+                [
+                  "Incluido"
+                ]
+              ],
+              [
+                [
+                  "Seguro adicional comparable"
+                ],
+                [
+                  "120"
+                ],
+                [
+                  "Incluido"
+                ]
+              ],
+              [
+                [
+                  "Subtotal comparable hasta ese puerto"
+                ],
+                [
+                  "17,770"
+                ],
+                [
+                  "17,550"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La oferta A suma USD 16,800 + 850 + 120 = USD 17,770 por vehículo. B cuesta USD 220 menos en ese puerto, o USD 1,760 menos para ocho unidades idénticas. Solo es una comparación equivalente si los servicios y el seguro coinciden. Si un siniestro está cubierto por A y no por B, las dos columnas no ofrecen la misma protección."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Para ambas faltan los cargos en destino, derechos e impuestos de la ruta, posibles trabajos de conformidad, matriculación y entrega interior. Evite sumar un gasto ya incluido. El contador puede determinar qué impuestos son recuperables; hasta tener importes locales, deje esas líneas abiertas en lugar de aplicar una tasa mundial genérica."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "En un pedido de SUV diferentes, compare cada versión e indique cómo repartió los gastos comunes. Si el modelo más grande cambia el plan de carga, pida un nuevo precio del transporte antes de aprobar el lote. La proporción por vehículo de una carga formada solo por X70 PLUS puede no servir para un embarque mixto."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Cómo preparar un pedido mixto de SUV Jetour?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Aceptamos modelos distintos en una misma consulta, como explica nuestra ",
+              {
+                "text": "sección de pedidos mixtos",
+                "href": "/export-services/faq/"
+              },
+              ". Verificamos la cantidad mínima de cada versión y proveedor. La oferta debe indicar esos mínimos, colores y cantidades disponibles, y si el pedido combinado obtiene otro precio. Las previsiones de venta ayudan a plantear compras repetidas, pero no deben presentarse como volumen comprometido del primer pedido."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Suponga una consulta de cuatro X70 PLUS de cinco plazas, dos X70 PLUS de siete y dos Traveler con tracción en las cuatro ruedas. Es un ejemplo de ocho unidades y tres líneas de especificación, no un mínimo ni una lista de existencias. Aún habría que completar años modelo y acabados. Si los cuatro de cinco plazas están listos y los de siete no, el pedido debe establecer si esperará, enviará una carga parcial o revisará otra versión."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Cada línea necesita un plazo para aceptar la asignación. Antes de aprobar una liberación anticipada o una sustitución, solicite el precio de transporte revisado y sus documentos. Un cambio pequeño puede terminar en dos envíos presupuestados como uno. El proveedor debe indicar cuándo entregará los VIN para inspección. Al liberar los vehículos, cada VIN de la lista debe quedar vinculado a su especificación aprobada, estado, documentación y embarque."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué documentos de importación necesita un Jetour para el mercado chino?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Los documentos dependen de la matriculación del vehículo, la ruta de salida de China y las exigencias del destino. Comprador, vendedor, exportador y transportista deben saber qué entrega y quién revisa cada uno. Nuestra ",
+              {
+                "text": "orientación sobre documentos e inspección para exportación",
+                "href": "/export-services/sourcing-inspection/"
+              },
+              " ayuda a preparar esa relación antes de que un pago o una reserva dependan de ella."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El conjunto inicial de la operación incluye factura comercial, lista de vehículos o de empaque y documento de transporte. Cada unidad necesita además identificación y documentos de fabricación o matriculación. El exportador debe explicar qué licencias, inspecciones y declaraciones corresponden en China. El revisor en destino debe identificar los documentos de origen, conformidad, emisiones, permisos o matriculación que deba presentar el importador y cuándo tienen que estar disponibles."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Resuelva las pruebas de emisiones antes de comprometer la versión"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Si el importador necesita certificación de emisiones de la variante ofrecida, el especialista en destino debe revisar el documento que puede aportar el exportador, no solo una traducción de la tabla de especificaciones. Debe comprobar modelo y motor, emisor, norma, número de documento y versiones cubiertas. Si el destino exige otro formato o estándar, conviene saberlo antes de incluir la entrega de ese documento como condición de la venta."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Una entrada «China VI» del catálogo es una afirmación por comprobar. No significa que su autoridad haya aceptado el documento correspondiente ni confirma que el exportador pueda conseguirlo para las unidades cotizadas. Cuando las emisiones condicionan la matriculación, mantenga la compra sujeta a la revisión documental del especialista en destino."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Añada la ruta de vehículo usado si ya existe matriculación"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Para exportar usados, el ",
+              {
+                "text": "Anuncio n.º 6 de MOFCOM de 2024",
+                "href": "https://www.mofcom.gov.cn/zcfb/gfxwj/art/2024/art_6c7d121f004e4a489db0be8c3598a6c7.html"
+              },
+              " exige información de licencia vinculada al VIN, contrato de venta con disposiciones de posventa, documentación de matriculación, inspección de un tercero y declaración sobre las normas de entrada del destino. El expediente de exportación y la decisión de matriculación en destino son asuntos distintos. El importador todavía debe confirmar qué acepta su autoridad."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Desde el 1 de enero de 2026, los ",
+              {
+                "text": "requisitos adicionales de MOFCOM para exportar usados",
+                "href": "https://wms.mofcom.gov.cn/zcfb/wmzc/art/2025/art_fba9bd229a2b467b91b303bc05736612.html"
+              },
+              " piden una confirmación de mantenimiento posventa emitida y sellada por el fabricante para solicitudes dentro de los 180 días desde la matriculación, incluido el día 180. Identifica destino, vehículo y puntos de servicio. El exportador debe revisar la norma aplicable y cualquier disposición transitoria. No presente esa confirmación como una garantía de fábrica transferible al cliente."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Encajará un repuesto en su Jetour para China?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Compruebe el VIN y el componente instalado antes de comprar repuestos por nombre de modelo. Una lámpara parecida o un filtro anunciado para la misma cilindrada no bastan. Necesita un proveedor que identifique la pieza y confirme si su revisión corresponde a esa versión."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Para buscar repuestos por VIN, entregue fotografía del VIN, datos de fabricación, versión original, códigos de motor y caja cuando ayuden, número de la pieza anterior, fotos y cantidad. Un vehículo reparado puede llevar un componente diferente al de entrega; incluya su etiqueta y el historial de reparación disponible. Son los datos que pedimos en nuestra ",
+              {
+                "text": "página de posventa",
+                "href": "/export-services/after-sales/"
+              },
+              " al consultar por repuestos."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Antes de comprar un lote, pruebe la cotización de un consumible de mantenimiento y una pieza que cambie según versión para un vehículo candidato. Pida referencia, compatibilidad escrita, precio, disponibilidad y plazo. Sirve para comprobar la ruta de suministro, no para asegurar existencias en un almacén local. Si la pieza requiere software, codificación o calibración, el taller receptor debe presupuestar ese trabajo además de componente y flete."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El primer pedido de repuestos debe seguir los vehículos realmente comprados y sus programas de mantenimiento. X70L y X70 PLUS son referencias distintas; no combine consumibles sin comprobar las piezas. Si el proveedor no puede confirmar compatibilidad o explicar el montaje, deje esa línea pendiente. Cuesta menos que enviar una pieza que el taller no puede utilizar."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Con qué garantía internacional del Traveler puede contar?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Presupueste según las condiciones escritas para el VIN, comprador, uso y destino del Traveler. Nuestra ",
+              {
+                "text": "orientación sobre condiciones de posventa",
+                "href": "/export-services/after-sales/"
+              },
+              " explica que la cobertura del fabricante en el mercado original puede no mantenerse al exportar, y que el pedido identifica al proveedor y su responsabilidad. Un concesionario que vende T2 locales no está aceptando por ello cubrir su Traveler para China ni pagar una reparación."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Las condiciones deben aclarar si recibe cobertura del fabricante, garantía del vendedor o de un tercero, o ayuda para diagnóstico y repuestos por su cuenta. Necesita territorio, fecha de inicio, plazo o kilometraje, condiciones de propiedad y mantenimiento, sistemas cubiertos y exclusiones. Para el soporte de exportación, identifique también quién recibe el aviso de falla, dónde puede diagnosticarse y quién autoriza el trabajo. El documento debe indicar quién paga diagnóstico, mano de obra, repuestos y transporte, y qué ocurre si no hay una pieza necesaria."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Suponga que aparece una advertencia después de la entrega. El taller receptor debe registrar VIN, kilometraje, síntomas y diagnóstico. El proveedor debe revisar el siguiente paso antes de que se haga trabajo facturable bajo el procedimiento acordado. Si se trata de daño de transporte, utilice la reclamación marítima o logística correspondiente. Los dos expedientes pueden ir a proveedores distintos."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Como concesionario, necesita condiciones que pueda explicar y cumplir frente al comprador. Un acuerdo de repuestos definido y presupuestable sirve más que esperar que alguien en otro país pague cualquier factura. El plazo de respuesta ofrecido al cliente debe ser el comprometido por el proveedor, sin deducirlo de la existencia de un contacto técnico."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué debe quedar resuelto antes de emitir el pedido?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Los equipos de ventas y recepción deben poder verificar cuatro puntos en un expediente: versiones y cantidades pedidas, costo comparable, documentos de la ruta y responsable del servicio. Adjunte especificación y lista de VIN en la etapa acordada. Si algo sigue abierto, relacione ese pendiente con el pago o liberación que puede detener. Así el proveedor sabe qué debe llegar antes de mover las unidades."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Cuando esté listo, utilice nuestra ",
+              {
+                "text": "solicitud de cotización mayorista",
+                "href": "/export-services/buying-guide/request-wholesale-car-quote/"
+              },
+              " y detalle una línea por versión, cantidad y alternativa permitida. Incluya destino y punto de entrega para hablar de un lote definido en lugar de recibir el precio de otro pedido."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Preguntas frecuentes",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": [
+              "¿Dónde puede un importador comprar SUV Jetour de China?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Puede enviarnos una consulta desde las páginas de modelos Jetour. Necesitamos las versiones y cantidades que desea comprobar; la oferta escrita debe identificar vendedor, exportador y condiciones. No hacen falta VIN asignados para comenzar, pero el pedido debe fijar cuándo estarán disponibles para inspección y qué ocurre si el vehículo propuesto difiere."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Por qué pueden variar tanto dos cotizaciones del X70 PLUS?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Las diferencias más probables son la versión y los servicios incluidos. Revise plazas, motor, transmisión, fabricación y matriculación, además de cantidad y entrega. Una vez igualados los vehículos, compare inspección, gastos de origen, flete y seguro hasta el mismo punto; después añada destino. El precio de una edición vendida localmente no resuelve esa comparación."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Puede un pedido combinar X70 PLUS y Traveler?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Sí, recibimos consultas mixtas. Separe las plazas del X70 PLUS y la tracción del Traveler en líneas con cantidades y versiones. El proveedor debe indicar mínimos y condiciones de consolidación para esa combinación. Si una línea se retrasa o exige otro acabado, revise precio y documentos antes de aceptar un embarque parcial."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Una etiqueta china de emisiones demuestra que se puede importar?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. El revisor en destino necesita los documentos que su autoridad acepta para ese vehículo y ruta, incluidas emisiones o conformidad cuando correspondan. El exportador debe indicar qué originales puede obtener. Si el especialista local aún no confirma que cumplen los requisitos, deje el punto abierto antes de pagar o comprometer las unidades al embarque."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Un concesionario Jetour local puede identificar piezas para cualquier VIN chino?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No necesariamente. Necesita un catálogo que cubra la versión china, más allá de la marca de los vehículos que vende localmente. Entregue VIN, versión, número del componente instalado y fotos. Antes de pagar, solicite referencia y confirmación escrita de compatibilidad. Si el mostrador local no identifica la pieza, busque un proveedor que pueda consultar esa versión."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿La asistencia posventa de exportación equivale a una garantía?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. Un proveedor puede organizar un diagnóstico o buscar repuestos sin pagar ninguno de los dos. Una garantía define qué gastos asume y bajo qué condiciones. Antes de prometer cobertura al cliente, obtenga por escrito alcance y procedimiento, incluidos diagnóstico, mano de obra, piezas, flete y autorización de reparaciones."
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "edición Champion 2026",
+        "href": "https://www.jetour.com.cn/vehicles/X70PLUSGUANJUN26/"
+      },
+      {
+        "label": "reglas marítimas Incoterms® 2020 de ICC",
+        "href": "https://library.iccwbo.org/content/tfb/BOOKS/BK_0049/BK_0049_05_RulesSea.htm?AGENT=ICC_HQ"
+      },
+      {
+        "label": "Anuncio n.º 6 de MOFCOM de 2024",
+        "href": "https://www.mofcom.gov.cn/zcfb/gfxwj/art/2024/art_6c7d121f004e4a489db0be8c3598a6c7.html"
+      },
+      {
+        "label": "requisitos adicionales de MOFCOM para exportar usados",
+        "href": "https://wms.mofcom.gov.cn/zcfb/wmzc/art/2025/art_fba9bd229a2b467b91b303bc05736612.html"
+      }
+    ]
+  },
+  "gwm-pickup-payload-towing-shipping": {
+    "topic": "Carga, remolque y transporte de pickups GWM",
+    "seoTitle": "GWM Poer: carga útil, remolque y medidas de transporte",
+    "description": "Compruebe caja, carga útil real, límites de remolque, enganche y medidas de embarque de pickups GWM Poer y Fengjun 5 según la versión exacta.",
+    "title": "Carga útil, remolque y medidas de transporte de pickups GWM",
+    "intro": [
+      [
+        "Para la capacidad de remolque de una GWM Poer, use el límite documentado de la unidad exacta que comprará y compárelo con el remolque cargado y su acoplamiento. Para mercancías, mida la caja terminada y calcule cuánto queda disponible con ocupantes, herramientas y accesorios, respetando los límites del vehículo y de cada eje. Para el flete, el transportista necesita las medidas en condición de embarque, no solo el largo del catálogo. No autorizaríamos la salida hasta tener una hoja de carga, una evaluación del conjunto y un plan de embarque aceptado. Cada documento debe identificar la versión cotizada y, una vez asignado, el VIN."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "¿Qué carga debe transportar la pickup?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Incluya dos situaciones en la solicitud: la carga de un día normal y la más pesada prevista. Un conductor con herramientas es un caso; cuatro personas, una cubierta de caja, equipo de servicio y un remolque cargado son otro. En ese viaje, la caja puede parecer vacía desde fuera aunque quede muy poco margen de peso."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La hoja de carga debe indicar quién viaja en la cabina, cuánto pesan herramientas y consumibles y qué dimensiones tiene la mercancía embalada. Una cubierta permanente cuenta en cada recorrido; una caja de herramientas extraíble, en los trabajos que la necesitan. Pallet, embalaje y equipo de carga también cuentan si viajan con la mercancía. Esta distinción ofrece una alternativa cuando se excede el límite: cambiar qué se lleva en el recorrido más cargado en vez de comprar una pickup mayor para todos los turnos."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Enviaríamos a todos los proveedores las mismas dos cargas. De otro modo, uno puede cotizar para un conductor y bultos sueltos mientras otro contempla cuatro ocupantes y una carrocería de servicio. Antes de comparar precios, necesita saber para qué carga sirve cada versión."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué caja admite las mercancías habituales?",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": [
+              "¿Qué medidas de la caja influyen en la carga?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Al comparar cajas de la GWM Fengjun 5, empiece por identificar motor y carrocería de la oferta. La ",
+              {
+                "text": "página china de la Fengjun 5 modelo 2026",
+                "href": "https://pickup.gwm.com.cn/car5-o.html"
+              },
+              " muestra largos de 1,380, 1,680 y 1,820 mm entre sus configuraciones. Son opciones publicadas para China, sin significar que los tres largos existan en cualquier acabado. Nuestra ",
+              {
+                "text": "ficha de la Fengjun 5",
+                "href": "/new-cars/gwm/fengjun-5/"
+              },
+              " aporta referencias de versión para solicitar medidas."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El plano de carga debe usar largo, ancho y alto de la mercancía embalada. En el vehículo hacen falta el largo útil del piso con la compuerta cerrada, el ancho mínimo entre pasos de rueda, el ancho superior, la abertura de la compuerta y la altura libre bajo una cubierta. Un cajón que pasa por arriba puede atascarse al nivel del piso. Las fotos con ambos extremos de la cinta visibles permiten al equipo comprobar la medición."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La forma de introducir la carga importa tanto como su posición final. Un montacargas necesita un acceso diferente de la carga manual, y un equipo alto debe pasar por la abertura de la cubierta. Hasta un pallet que cabe plano necesita espacio para acceder a los anclajes. Si solo cabe en diagonal, conviene dibujar pasos de rueda y amarres antes de pedir el vehículo."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Cuándo compensa una caja más larga?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Al comparar caja larga y estándar de una Poer, elija la carrocería más corta que admita la carga habitual y permita sujetarla. Si solo sirve la larga, revise largo total, distancia entre ejes, espacio de giro y estacionamiento en el lugar más concurrido. La ",
+              {
+                "text": "página de la Poer comercial para China",
+                "href": "https://pickup.gwm.com.cn/syp.html"
+              },
+              " anuncia una caja de 1,760 × 1,520 × 540 mm; todavía necesita las medidas terminadas del acabado cotizado."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Suponga un cajón de 1,650 mm y dos cajas de 1,500 y 1,760 mm nominales con compuerta cerrada. El cajón no entra longitudinalmente en la corta; en la larga quedan 110 mm antes de considerar embalaje irregular, revestimiento y sujeciones. El menor largo es hipotético, no una especificación de caja estándar. El espacio sobre el papel tampoco resuelve los amarres ni autoriza circular con la compuerta abierta."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Si la carga habitual ya cabe, la carrocería corta resulta preferible para patios estrechos. Si cabe pero pesa demasiado, una caja larga no soluciona el problema. Cada carrocería debe evaluarse con sus propios límites de masa y de ejes."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Cuánta carga útil queda para mercancías?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Para calcularla en una Fengjun 5, necesita la masa máxima autorizada del vehículo ofrecido, sus límites por eje y el peso con el que comienza el turno. Una cifra de Wingle para otro mercado no los sustituye. La masa máxima del vehículo (GVM) es un límite; el peso en vacío de la ficha depende de qué incluya, como conductor, combustible o equipo de serie. Un peso inicial medido con esos elementos identificados se utiliza mejor que un dato sin condiciones de pesaje."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La ",
+              {
+                "text": "guía del Gobierno de Queensland sobre remolque",
+                "href": "https://www.qld.gov.au/transport/vehicle-safety/towing/towing-vehicles-and-trailers"
+              },
+              " incluye personas, equipo y modificaciones al calcular la carga. Sus reglas son locales, pero el inventario ayuda a evitar contar dos veces el combustible u olvidar una cubierta instalada. El remolque añade peso sobre la pickup mediante el acoplamiento, aunque no haya nuevas mercancías en la caja."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Qué queda en una pickup hipotética de 3,200 kg?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Son valores de ejemplo, no capacidades GWM. El vehículo tiene una GVM de 3,200 kg y pesa 2,200 kg con combustible de operación y equipo estándar, sin ocupantes. El enganche de la tabla solo se añade si no estaba montado al medir ese peso inicial."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Elemento añadido al vehículo pesado"
+              ],
+              [
+                "Masa supuesta"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Cuatro ocupantes, incluido el conductor"
+                ],
+                [
+                  "320 kg"
+                ]
+              ],
+              [
+                [
+                  "Cubierta y equipo fijo"
+                ],
+                [
+                  "150 kg"
+                ]
+              ],
+              [
+                [
+                  "Herramientas y suministros"
+                ],
+                [
+                  "100 kg"
+                ]
+              ],
+              [
+                [
+                  "Conjunto de enganche, si no se pesó ya"
+                ],
+                [
+                  "30 kg"
+                ]
+              ],
+              [
+                [
+                  "Carga vertical impuesta por el remolque"
+                ],
+                [
+                  "200 kg"
+                ]
+              ],
+              [
+                [
+                  "Total añadido antes de mercancías"
+                ],
+                [
+                  "800 kg"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Por peso total quedan ",
+              {
+                "text": "3,200 − 2,200 − 800 = 200 kg",
+                "bold": true
+              },
+              " para mercancías hasta la GVM. Con el remolque desacoplado, quedan 400 kg bajo las mismas hipótesis. Por eso, una diferencia de 1,000 kg entre el peso inicial y la GVM dista mucho de ser 1,000 kg disponibles para mercancías con ocupantes, herramientas y remolque."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Incluso esos 200 kg representan solo el margen total. Una carga concentrada atrás puede superar el límite del eje trasero sin exceder la GVM. El técnico necesita pesos por eje en la condición de trabajo prevista, no únicamente el total de la báscula. El margen sobrante del eje delantero no compensa una sobrecarga trasera."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Si un recorrido habitual queda cerca del límite, contemple la variación real de la carga. Si ya lo excede, pase mercancías o herramientas a otro vehículo, reduzca equipo fijo innecesario, cambie el transporte de la cuadrilla o elija otra pickup. Una caja mayor por sí sola no cambia la cuenta."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Cuál es la capacidad de remolque de la Poer cotizada?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "La ",
+              {
+                "text": "página china de la Poer comercial",
+                "href": "https://pickup.gwm.com.cn/syp.html"
+              },
+              " anuncia homologación de remolque de 2.5 toneladas para modelos 2.0T y de 3 toneladas para 2.4T. El ",
+              {
+                "text": "folleto australiano Cannon",
+                "href": "https://assets.gwmanz.com/f/256395/x/2d4e490dc2/gwma0444-cannon-brochure-au-20261119.pdf"
+              },
+              " indica 3,200 kg con freno para la Premium doble cabina 2.0TD australiana y 3,500 kg para la Lux doble cabina 2.4TD, sujetos a equipamiento y reglas locales. Son ejemplos de mercados diferentes. Ninguna fuente autoriza por sí sola a una unidad exportada de China a remolcar ese peso en destino."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Para el vehículo de su oferta, pida capacidades con y sin frenos del remolque, carga vertical máxima del acoplamiento y masa máxima del conjunto (GCM). Para el remolque, necesita peso cargado, sus límites y el sistema de frenado. Prevalece el menor límite aplicable; la capacidad de ejes o neumáticos puede impedir una carga que respete GVM y GCM. Si falta una capacidad o una regla de destino, deje pendiente ese trabajo."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Cómo pesar el conjunto sin contar dos veces la carga vertical?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La GCM es un límite documentado, no una lectura de báscula. Las ",
+              {
+                "text": "definiciones de masa de Queensland",
+                "href": "https://www.tmr.qld.gov.au/business-industry/accreditations/heavy-vehicle-registration-assessment-scheme/information-sheets/finding-vehicle-details"
+              },
+              " distinguen la masa total nominal del remolque de la que sus ejes pueden soportar acoplado. Al calcular el conjunto, la carga del acoplamiento se transfiere a la pickup; no se suma dos veces."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "En otro ejemplo hipotético, la pickup lista para trabajar pesa 2,800 kg desacoplada. El remolque cargado pesa 2,500 kg y transfiere 250 kg al vehículo. Desacoplados suman ",
+              {
+                "text": "2,800 + 2,500 = 5,300 kg",
+                "bold": true
+              },
+              ". Acoplados dan lo mismo: ",
+              {
+                "text": "3,050 kg",
+                "bold": true
+              },
+              " sobre la pickup y ",
+              {
+                "text": "2,250 kg",
+                "bold": true
+              },
+              " sobre los ejes del remolque. Los 250 kg sí cuentan al comprobar la pickup cargada y la capacidad vertical del acoplamiento."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Suponga que la pickup tiene GVM de 3,200 kg, GCM de 5,500 kg, límite de remolque con freno de 2,500 kg y acoplamiento suficiente. Esos pesos respetan esos límites sobre el papel; aún deben pasar las verificaciones de ejes, neumáticos, equipo y normativa local. Otros 250 kg de mercancía elevan la pickup a 3,300 kg y el conjunto a 5,550 kg. Ambos exceden sus límites aunque el remolque siga pesando 2,500 kg."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Coinciden enganche, frenos y conexión eléctrica con el remolque?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Pida al instalador que compruebe la aplicación del enganche Poer y sus instrucciones de montaje para ese vehículo. Necesita las capacidades de masa remolcada y carga vertical del conjunto instalado, y la identificación de receptor, soporte desmontable, bola u otras piezas del acoplamiento. La ",
+              {
+                "text": "guía de equipo de remolque de Queensland",
+                "href": "https://www.qld.gov.au/transport/vehicle-safety/towing/towing-equipment"
+              },
+              " ofrece un ejemplo de controles de capacidad, montaje y fijaciones de cadenas; las reglas de la combinación las determina el destino."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Que dos piezas encajen no basta. Deben coincidir tamaño de bola o acoplamiento, cierre y movimiento permitido. Si el remolque necesita controlador de frenos eléctricos o sistema de frenado por separación, el instalador debe verificar su integración y las funciones de pines y alimentación del conector. Un adaptador que enciende las luces no demuestra que funcionen los frenos ni que el enganche soporte la carga."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La aceptación debe revisar luces, frenos, recorrido de cables, acoplamiento completo y dispositivos de seguridad requeridos. El instalador debe evaluar el conjunto antes de entregarlo al conductor. Si cambia de remolques entre centros, conserve las combinaciones aprobadas con los documentos de despacho. Dos remolques parecidos en vacío pueden transportar pesos muy diferentes."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué medidas necesita el transportista?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Para un primer cálculo usamos las medidas de ",
+              {
+                "text": "nuestra página de la Poer",
+                "href": "/new-cars/gwm/poer/"
+              },
+              ": 5,653 × 1,883 × 1,882 mm para la Commercial Diesel Automatic 4WD Mountain 2.0T de 2026. La reserva final requiere medir la unidad en condición de embarque. Un enganche o una parrilla de techo añadidos después cambian lo que verá el cargador, independientemente de la ficha original."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Medición después de instalar accesorios"
+              ],
+              [
+                "Para qué se necesita"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Largo total, incluidos elementos fijos salientes"
+                ],
+                [
+                  "Espacio de piso y separación entre vehículos"
+                ]
+              ],
+              [
+                [
+                  "Ancho máximo y posición de espejos"
+                ],
+                [
+                  "Paso por puertas y holguras laterales"
+                ]
+              ],
+              [
+                [
+                  "Alto máximo en condición de embarque"
+                ],
+                [
+                  "Holgura de puerta, techo y rampas"
+                ]
+              ],
+              [
+                [
+                  "Masa real y condición de combustible"
+                ],
+                [
+                  "Reserva y condiciones de manipulación"
+                ]
+              ],
+              [
+                [
+                  "Distancia al suelo y elementos bajos"
+                ],
+                [
+                  "Rampas y cambios de pendiente"
+                ]
+              ],
+              [
+                [
+                  "Puntos de sujeción autorizados"
+                ],
+                [
+                  "Plan de amarres"
+                ]
+              ],
+              [
+                [
+                  "Equipo suelto y embalaje"
+                ],
+                [
+                  "Lista de carga y ubicación de esos elementos"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "La cotización debe indicar si cubierta, parrilla, enganche y equipo trasero viajan instalados. Si se retira una parrilla, acuerde quién la desmonta, cómo viaja y quién la reinstala antes de cotizar por la altura reducida. El transportista necesita fotos exteriores, accesorios y estado asociados a cada VIN. Si se cambia la pickup o un accesorio, actualice las medidas antes del día de carga."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Pueden compartir contenedor sus pickups?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Para una comprobación inicial, el ",
+              {
+                "text": "ejemplo de contenedor high-cube de 40 pies de Hapag-Lloyd",
+                "href": "https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container/40-standard-high-cube.html"
+              },
+              " indica 12,032 mm de largo interior y puerta de 2,340 × 2,597 mm. La naviera advierte que las dimensiones varían. Dos vehículos de 5,653 mm suman 11,306 mm y dejan 726 mm sobre el papel. Eso justifica pedir un plano de carga, no reservar dos plazas."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Esos 726 mm no resuelven acceso a amarres, separaciones, salientes ni paso por rampas. La diferencia entre ancho de carrocería y puerta tampoco indica el espacio para maniobrar. El responsable de carga necesita el contenedor real y debe mostrar entrada, orientación, holguras de trabajo, amarres y descarga en destino. Si el plan necesita bastidores especiales o desmontar accesorios, acuerde el método técnico y los responsables antes de reservar."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "El ",
+              {
+                "text": "Código CTU de la OMI",
+                "href": "https://www.imo.org/en/ourwork/safety/pages/ctu-code.aspx"
+              },
+              " es un código mundial de prácticas no obligatorio para embalar y sujetar unidades de transporte. Ayuda a plantear el trabajo, pero no certifica su pickup ni establece cuántas caben. Hace falta un plano dimensionado aceptado para ese embarque."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "¿Qué debe estar listo antes de autorizar la salida?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "El técnico de flota necesita plano de carga, pesos de trabajo medidos, capacidades de vehículo y remolque y evaluación del enganche para la versión y VIN cotizados. El transportista necesita dimensiones de embarque y una disposición de carga aceptada. Si alguno detecta una incompatibilidad, identifique quién la resolverá antes de la liberación. Con medidas y destino definidos, nuestra ",
+              {
+                "text": "información de transporte y entrega",
+                "href": "/export-services/shipping-support/"
+              },
+              " explica qué necesitamos para revisar esa ruta."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Preguntas frecuentes",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": [
+              "¿Una caja más larga proporciona mayor carga útil?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No por sí sola. Aumenta el largo de piso, mientras los límites de masa y ejes siguen determinando la carga. Un cajón que cabe puede sobrecargar el eje trasero. Pida los documentos de masa de esa carrocería y mida la caja terminada con revestimiento, cubierta o equipo fijo, incluido el espacio para amarres."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Puedo usar la carga útil de una Wingle 5 para una Fengjun 5 de China?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Solo si proveedor y revisor técnico demuestran que corresponde a esa unidad y aprobación. Un folleto extranjero de Wingle puede describir otra carrocería o mecánica. Compruebe denominación china, VIN, carrocería y documentos de masa; después incluya ocupantes, herramientas y accesorios para calcular la carga disponible."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Un enganche de 3,500 kg permite remolcar ese peso con una Poer?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. Un enganche más resistente no eleva la capacidad documentada de la Poer, su GVM, GCM ni los límites por eje. Remolque y herrajes tienen sus propios límites, incluida la carga vertical. El instalador todavía debe comprobar montaje y frenos. Si el límite del vehículo es menor, ese es el máximo antes de considerar otras restricciones y reglas de destino."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Qué medidas debo enviar para cotizar el transporte de una Poer?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Las principales son largo total, ancho máximo con posición de espejos, alto y masa real en la condición acordada de embarque. Identifique salientes, accesorios, piezas sueltas y si la unidad puede conducirse durante la manipulación. Entregue versión y VIN cuando estén disponibles. Use el catálogo para presupuestar al principio y mida la unidad para reservar y preparar el plan."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "¿Se pueden confirmar dos pickups por contenedor solo con sus largos?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. El largo es únicamente un filtro inicial. El contenedor real debe admitirlas por la puerta y el recorrido de carga, con espacio para personal, equipo, sujeciones y un método de descarga. El responsable debe aceptar un plano dimensionado de esas unidades. Si cambia la versión o los accesorios, revise el plan."
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "página china de la Fengjun 5 modelo 2026",
+        "href": "https://pickup.gwm.com.cn/car5-o.html"
+      },
+      {
+        "label": "página china de la Poer comercial",
+        "href": "https://pickup.gwm.com.cn/syp.html"
+      },
+      {
+        "label": "guía del Gobierno de Queensland sobre remolque",
+        "href": "https://www.qld.gov.au/transport/vehicle-safety/towing/towing-vehicles-and-trailers"
+      },
+      {
+        "label": "folleto australiano Cannon",
+        "href": "https://assets.gwmanz.com/f/256395/x/2d4e490dc2/gwma0444-cannon-brochure-au-20261119.pdf"
+      },
+      {
+        "label": "definiciones de masa de Queensland",
+        "href": "https://www.tmr.qld.gov.au/business-industry/accreditations/heavy-vehicle-registration-assessment-scheme/information-sheets/finding-vehicle-details"
+      },
+      {
+        "label": "guía de equipo de remolque de Queensland",
+        "href": "https://www.qld.gov.au/transport/vehicle-safety/towing/towing-equipment"
+      },
+      {
+        "label": "ejemplo de contenedor high-cube de 40 pies de Hapag-Lloyd",
+        "href": "https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container/40-standard-high-cube.html"
+      },
+      {
+        "label": "Código CTU de la OMI",
+        "href": "https://www.imo.org/en/ourwork/safety/pages/ctu-code.aspx"
       }
     ]
   }

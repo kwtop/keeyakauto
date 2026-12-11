@@ -1,0 +1,97 @@
+{
+  "verifiedAt": "2026-12-11T02:18:45.119Z",
+  "pages": [
+    {
+      "href": "/export-services/buying-guide/erev-vs-phev-long-trips/",
+      "title": "EREV vs PHEV: Long Trips and Low-Battery Performance",
+      "words": 2581,
+      "sections": 9,
+      "tables": 2,
+      "sources": 6,
+      "internalLinks": "pass",
+      "fullText": "pass",
+      "schema": "pass"
+    },
+    {
+      "href": "/es/export-services/buying-guide/erev-vs-phev-long-trips/",
+      "title": "EREV frente a PHEV: viajes largos y rendimiento con poca batería",
+      "words": 2835,
+      "sections": 9,
+      "tables": 2,
+      "sources": 6,
+      "internalLinks": "pass",
+      "fullText": "pass",
+      "schema": "pass"
+    },
+    {
+      "href": "/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+      "title": "Small Electric Car Home Charging and Range for Buyers",
+      "words": 3929,
+      "sections": 15,
+      "tables": 3,
+      "sources": 8,
+      "internalLinks": "pass",
+      "fullText": "pass",
+      "schema": "pass"
+    },
+    {
+      "href": "/es/guides/comparisons/electric-hatchback-charging-running-costs-import/",
+      "title": "Carga doméstica y autonomía de eléctricos pequeños: guía de compra",
+      "words": 3706,
+      "sections": 15,
+      "tables": 3,
+      "sources": 8,
+      "internalLinks": "pass",
+      "fullText": "pass",
+      "schema": "pass"
+    },
+    {
+      "href": "/export-services/buying-guide/jetour-suv-export-supplier/",
+      "title": "How to Source Jetour SUVs from China for a Dealer Order",
+      "words": 2754,
+      "sections": 9,
+      "tables": 2,
+      "sources": 4,
+      "internalLinks": "pass",
+      "fullText": "pass",
+      "schema": "pass"
+    },
+    {
+      "href": "/es/export-services/buying-guide/jetour-suv-export-supplier/",
+      "title": "Cómo comprar SUV Jetour de China para un pedido de concesionario",
+      "words": 2650,
+      "sections": 9,
+      "tables": 2,
+      "sources": 4,
+      "internalLinks": "pass",
+      "fullText": "pass",
+      "schema": "pass"
+    },
+    {
+      "href": "/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+      "title": "GWM Pickup Payload, Towing and Shipping Measurements",
+      "words": 2540,
+      "sections": 9,
+      "tables": 2,
+      "sources": 8,
+      "internalLinks": "pass",
+      "fullText": "pass",
+      "schema": "pass"
+    },
+    {
+      "href": "/es/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+      "title": "Carga útil, remolque y medidas de transporte de pickups GWM",
+      "words": 2437,
+      "sections": 9,
+      "tables": 2,
+      "sources": 8,
+      "internalLinks": "pass",
+      "fullText": "pass",
+      "schema": "pass"
+    }
+  ],
+  "canonicalCount": 582,
+  "en": 291,
+  "es": 291,
+  "removed": []
+}

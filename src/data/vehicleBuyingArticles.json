@@ -4046,125 +4046,325 @@
   {
     "slug": "electric-hatchback-charging-running-costs-import",
     "href": "/guides/comparisons/electric-hatchback-charging-running-costs-import/",
-    "topic": "Electric Hatchbacks",
-    "title": "Importing Electric Hatchbacks with Charging and Running Costs in View",
-    "seoTitle": "Electric Hatchback Charging and Costs",
-    "description": "Plan charging, running costs and wholesale buying for electric hatchbacks from China. Compare clear assumptions and request evidence for the offered car.",
-    "reviewed": "2026-11-21",
+    "topic": "Small EV home charging and range",
+    "title": "Small Electric Car Home Charging and Range for Buyers",
+    "seoTitle": "Small Electric Car Home Charging and Range for Buyers",
+    "description": "Check small EV battery versions, daily range, home charging and DC charging times before importing electric hatchbacks from China for city customers.",
+    "reviewed": "2026-12-11",
     "image": "charging",
     "intro": [
       [
-        "Resolve electric hatchback charging compatibility before committing to a fleet order. Then build the cost comparison around energy bought from the charger, the hours available for charging and the service the vehicle must complete. A low purchase price is useful when the car can operate reliably within that plan."
-      ],
-      [
-        "For importers and fleet buyers in Africa and Latin America, this work belongs alongside the vehicle shortlist. An electric hatchback supplier in China can provide vehicle information, while the receiving charger operator, workshop and importer contribute the local checks. Their answers should describe the same offered configuration."
-      ],
-      [
-        "KEEYAK Auto's ",
-        {
-          "text": "BYD Seagull",
-          "href": "/new-cars/byd/seagull/"
-        },
-        ", ",
-        {
-          "text": "Wuling Bingo",
-          "href": "/new-cars/wuling/bingo/"
-        },
-        ", ",
-        {
-          "text": "MG4",
-          "href": "/new-cars/mg/mg4/"
-        },
-        " and ",
-        {
-          "text": "Volkswagen ID.3",
-          "href": "/new-cars/volkswagen/id-3/"
-        },
-        " pages offer relevant model references. They support a focused technical enquiry. The purchase decision still needs a charging plan, a comparable quotation and acceptance criteria for the actual vehicles."
+        "Choose the smallest battery that covers the customer's regular driving and missed-charge plan, once you've checked how they'll recharge it. For small electric car home charging, the exact car, equipment and installation must work together and put back the day's energy in the time the car is parked. We compare usable battery energy, range test labels and AC acceptance before pricing a version. If the customer needs DC charging, check a timed interval on equipment they can use. Pay for a larger battery if the routine needs more energy between charges, not to work around an incompatible inlet or an unproven charging plan."
       ]
     ],
     "sections": [
       {
-        "heading": "Separate battery energy from charging power",
+        "heading": "What does your customer's normal driving week look like?",
         "blocks": [
           {
             "type": "paragraph",
             "text": [
-              "Battery energy is normally expressed in kWh, while charging power is expressed in kW. The first describes an amount of stored energy; the second describes a rate of energy transfer. A large power figure in an advertisement should not be entered into a cost calculation as though it were battery capacity."
+              "When we shortlist electric hatchbacks for city commuting, we ask about the full day, not just the kilometres to work. School stops, errands and a second driver add up. A weekly trip outside town counts as regular driving; a holiday once a year can have its own charging plan. The distance to use is what your customers or drivers report, not a national average."
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "Request the battery specification for the exact version being quoted. Ask whether a supplied capacity figure is nominal or usable, and retain the label. The distinction matters when calculating how much energy can be used between the chosen starting and finishing charge levels."
+              "For a dealer, we'd keep one short profile for each group of buyers and use it against every trim. It should cover a normal weekday, the longest regular day and a missed charge. The same car might suit one customer and leave another looking for a socket every afternoon."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "What to ask about"
+              ],
+              [
+                "What changes in the shortlist"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "The complete daily distance, including errands"
+                ],
+                [
+                  "How much energy the car needs each day"
+                ]
+              ],
+              [
+                [
+                  "Faster roads or hills on the route"
+                ],
+                [
+                  "Which consumption measurements to use"
+                ]
+              ],
+              [
+                [
+                  "Where and how long the car is parked"
+                ],
+                [
+                  "How much time is available for AC charging"
+                ]
+              ],
+              [
+                [
+                  "Permission and equipment at that parking place"
+                ],
+                [
+                  "Whether you can count on charging there"
+                ]
+              ],
+              [
+                [
+                  "One missed session"
+                ],
+                [
+                  "How much reserve or what backup plan you need"
+                ]
+              ]
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "For BYD Seagull battery capacity, use the offered China-market trim's documentation. Do not transfer a battery figure from a related model sold in another market. BYD's ",
-              {
-                "text": "European Dolphin Surf announcement",
-                "href": "https://www.byd.com/eu/news-list/BYD_brings_fun_future_ready_DOLPHIN_SURF_to_European_customers.html"
-              },
-              " describes European versions and WLTP figures; it does not establish the battery specification of every Seagull offered from China."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              "The same approach applies to Bingo, MG4 and ID.3 offers. A model name with a range number is a useful identifier, but the vehicle's battery information should be written separately on the specification schedule. Record the model year, trim, charging modes and included accessories together so the receiving team can review one coherent technical file."
+              "For compact electric city cars with dependable overnight charging, start with a modest battery that covers the planned driving with room for a missed session. If customers park on the street, find the public station they'd use and check that the car, equipment and available time work together. Extra usable energy can stretch the interval between visits. It doesn't give them a dependable place to plug in."
             ]
           }
         ]
       },
       {
-        "heading": "Check the complete charging connection",
+        "heading": "How much usable battery capacity do you need?",
         "blocks": [
           {
             "type": "paragraph",
             "text": [
-              "Electric hatchback charging compatibility has both a vehicle side and a site side. Obtain clear photographs of the offered car's charging inlets, together with its supported charging specifications. The receiving operator should compare these with the equipment that will actually be used, including connector, communication requirements and electrical capabilities."
+              "To compare electric hatchback battery size, start with usable kilowatt-hours, not the number on the pack. The supplier should say whether the capacity quoted is gross, nominal or usable and give the maker's definition. Displayed state of charge is how full the car reports the battery to be now. Advertised range comes from a stated test. For used stock, get current battery condition as well as the original capacity specification."
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "Check AC and DC separately. A satisfactory answer for overnight AC charging does not establish access to a public DC charger. Likewise, the physical fit of an adapter does not by itself establish that the complete charging combination is suitable. Have the equipment provider assess any proposed adapter against the exact vehicle and charger."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              "For imported electric hatchbacks, confirm AC and DC charging compatibility separately before approving the vehicle order. Ask the operator to document what it checked and whether a demonstration on representative equipment is needed. If the normal charger cannot be tested before shipment, make the remaining uncertainty part of the purchasing decision and the receiving test plan."
-            ]
-          },
-          {
-            "type": "paragraph",
-            "text": [
-              "KEEYAK Auto's ",
+              "In ",
               {
-                "text": "Chinese EV charging standards guide",
-                "href": "/export-services/buying-guide/chinese-ev-charging-standards/"
+                "text": "SGMW's China-market 2025 Bingo table",
+                "href": "https://www.sgmw.com.cn/carDetail?id=286"
               },
-              " provides the detailed connector questions. Use that guide to prepare the information request, then let the local equipment provider confirm the intended installation and operating arrangement."
+              ", the 203km Light (轻享款) has a listed battery capacity of ",
+              {
+                "text": "17.3 kWh",
+                "bold": true
+              },
+              " and the 333km Smart Connected (灵犀互联款) ",
+              {
+                "text": "31.9 kWh",
+                "bold": true
+              },
+              ". Both columns list ",
+              {
+                "text": "3.3 kW AC",
+                "bold": true
+              },
+              ". The capacities aren't labelled usable; you can't put the 31.9 kWh straight into a route calculation as energy the driver has available."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "What battery size covers two days between charges?"
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "Include the everyday details in the review. Check whether the cable reaches the inlet when the car is parked correctly, whether access is available during the required hours and how a driver starts and pays for a charging session. A compatible system that drivers cannot access at the right time still leaves a gap in the operating plan."
+              "Worked example: hypothetical inputs, not a test of a named car. Say a customer drives ",
+              {
+                "text": "60 km",
+                "bold": true
+              },
+              " per day. If it takes ",
+              {
+                "text": "16 kWh/100 km",
+                "bold": true
+              },
+              " at the battery, ",
+              {
+                "text": "60 × 16 ÷ 100 = 9.6 kWh",
+                "bold": true
+              },
+              " a day. Now compare that with a more demanding ",
+              {
+                "text": "20 kWh/100 km",
+                "bold": true
+              },
+              ". In both cases, allow two days between charges and plan to spend ",
+              {
+                "text": "70%",
+                "bold": true
+              },
+              " of confirmed usable energy, leaving ",
+              {
+                "text": "30%",
+                "bold": true
+              },
+              " unallocated. That's a reserve for this calculation, not a charge setting for the car."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Assumption or result"
+              ],
+              [
+                "Lower consumption"
+              ],
+              [
+                "Higher consumption"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Daily distance"
+                ],
+                [
+                  "60 km"
+                ],
+                [
+                  "60 km"
+                ]
+              ],
+              [
+                [
+                  "Battery-side consumption"
+                ],
+                [
+                  "16 kWh/100 km"
+                ],
+                [
+                  "20 kWh/100 km"
+                ]
+              ],
+              [
+                [
+                  "Energy for two days"
+                ],
+                [
+                  "19.2 kWh"
+                ],
+                [
+                  "24.0 kWh"
+                ]
+              ],
+              [
+                [
+                  "Share of usable energy budgeted for the interval"
+                ],
+                [
+                  "70%"
+                ],
+                [
+                  "70%"
+                ]
+              ],
+              [
+                [
+                  "Required usable battery capacity, rounded"
+                ],
+                [
+                  "27.4 kWh"
+                ],
+                [
+                  "34.3 kWh"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The sizing step is to divide the energy for the interval by the share you plan to use: ",
+              {
+                "text": "19.2 ÷ 0.70",
+                "bold": true
+              },
+              " or ",
+              {
+                "text": "24.0 ÷ 0.70",
+                "bold": true
+              },
+              ". The same 60 km day can put you in a different battery version. Before ordering, replace both consumption inputs with measurements or documented figures for the version and kind of driving you expect, and compare the result with confirmed usable capacity."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "If the maker hasn't given you usable energy, leave the calculation provisional. A drive over the relevant route helps narrow the list if you keep its start and finish charge levels and conditions with the result. You still shouldn't promise that distance for every driver or season."
             ]
           }
         ]
       },
       {
-        "heading": "Interpret charging time using the stated window",
+        "heading": "What do CLTC and WLTP figures tell you about your route?",
         "blocks": [
           {
             "type": "paragraph",
             "text": [
-              "The Seagull 2026 305km Active catalogue reference lists BYD Seagull charging time as 30 minutes from 30% to 80% using DC charging. Preserve that window when comparing offers. It describes a stated partial charge, not a complete recharge from empty and not a guaranteed stop duration at every charger."
+              "For a comparison of small electric car real world range, we'd look for a drive like your customer's longest routine day. A catalogue comparison is still helpful if you keep the test label, battery, trim and source date together. ",
+              {
+                "text": "Tesla's New Zealand explanation of WLTP",
+                "href": "https://www.tesla.com/en_NZ/support/range-calculator-ref"
+              },
+              " describes a repeatable test procedure and why actual range varies. It's the method that's relevant here, not Tesla's range figures."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Our ",
+              {
+                "text": "2026 BYD Seagull 305km Active listing",
+                "href": "/new-cars/byd/seagull/"
+              },
+              " gives ",
+              {
+                "text": "305 km CLTC",
+                "bold": true
+              },
+              ", and our ",
+              {
+                "text": "2025 Wuling Bingo 333km Smart Connected listing",
+                "href": "/new-cars/wuling/bingo/"
+              },
+              " gives ",
+              {
+                "text": "333 km CLTC",
+                "bold": true
+              },
+              ". Keep both labelled CLTC. They describe those catalogue versions, not measured road range or usable energy for the car you'll receive. There's no fixed percentage we'd use to turn either into a WLTP number. Compare like procedures or put the cars through the same customer route and document the conditions."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "DOE and Argonne's EV performance analysis",
+                "href": "https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf"
+              },
+              " looks at cabin heating and cooling demand, battery temperature, driving patterns and grades. The effect depends on the car. For your own comparison, allow for how customers use climate control and find out whether the offered trim has battery heating, cooling or preconditioning. Leave an unknown feature open instead of importing it from a similarly named export trim."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Will small electric car home charging cover a day's driving?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Size the charging window around how much energy goes back in each night, not the time to fill the pack from empty. A driver who parks for long enough to replace the day's use doesn't need the vehicle's fastest AC setup. If the car is only parked briefly, even a small battery can lose ground over several days."
             ]
           },
           {
@@ -4172,63 +4372,319 @@
             "text": [
               "The ",
               {
-                "text": "US Department of Energy's charging guidance",
-                "href": "https://afdc.energy.gov/fuels/electricity-stations"
+                "text": "US Department of Energy's EV component guide",
+                "href": "https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work"
               },
-              " explains that time depends on battery state of charge and capacity, vehicle charging capability and charging equipment. Its general technical principles are useful here; descriptions of American infrastructure are not evidence of charger access in your destination market."
+              " explains that the car's onboard charger turns incoming AC into DC for the traction battery. A higher rating on the wall unit doesn't raise the car's AC limit. You need the power the offered version accepts, the phases it supports and what the installation and equipment can supply together. Check all three before selecting a wall unit or promising a time."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "How many hours will it take to put the energy back?"
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "Ask a supplier to identify the conditions associated with any quoted charging time. Request the charging power capability for the exact version, and have the receiving operator assess the equipment available on the route. Keep time spent reaching, queuing for and connecting to the charger separate from time when energy is entering the vehicle."
+              "When you measure average AC power on the supply side, allow for the loss between that point and the battery:"
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "A fleet should plan from the energy needed between shifts rather than repeatedly assuming that every battery starts empty. Record the expected return charge, the target departure charge and the hours between them. This makes a modest overnight replenishment visible as a different task from a rapid recharge between two intensive shifts."
+              {
+                "text": "Charging hours ≈ energy needed at the battery ÷ (average AC input power × charging efficiency).",
+                "bold": true
+              }
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "For a used car, include a charging demonstration in the inspection scope where access and equipment allow it. Record the vehicle, charger, starting state of charge, elapsed time and any warning messages. A successful demonstration is useful evidence of the observed session; it does not replace the wider battery or compatibility review."
+              "Worked example: hypothetical powers and efficiency. If the battery needs ",
+              {
+                "text": "12 kWh",
+                "bold": true
+              },
+              " and the average AC input is ",
+              {
+                "text": "3.6 kW",
+                "bold": true
+              },
+              " at ",
+              {
+                "text": "90%",
+                "bold": true
+              },
+              " efficiency, the estimate is ",
+              {
+                "text": "12 ÷ (3.6 × 0.90) ≈ 3.7 hours",
+                "bold": true
+              },
+              ". At ",
+              {
+                "text": "7.0 kW",
+                "bold": true
+              },
+              " average input and the same efficiency it's about ",
+              {
+                "text": "1.9 hours",
+                "bold": true
+              },
+              ". If you're using average power already measured at the battery, don't deduct the losses again."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "At ",
+              {
+                "text": "3.6 kW",
+                "bold": true
+              },
+              " in this example, four hours is enough if parking, connection and any delay leave ",
+              {
+                "text": "3.7 hours",
+                "bold": true
+              },
+              " for charging. Two hours at that power isn't enough. A larger battery postpones the shortfall; it doesn't put more energy back each night. Budget with the average rate of the car and equipment your customer will use."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Can the home site supply that setup?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "A qualified local electrician or charging installer should check supply capacity, the location and the local installation requirements. ",
+              {
+                "text": "DOE's home-charging guidance",
+                "href": "https://afdc.energy.gov/fuels/electricity-charging-home"
+              },
+              " recommends having the home supply assessed. That's US guidance, not a specification for wiring in another country. The buyer doesn't need to do electrical work to find out whether the parking arrangement is suitable."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "For the dealer's order file, give the site assessment its own line alongside the car and equipment checks. You need permission to install or use the equipment, access to that space, a cable route and a charging window that works around other users. A socket beside the bay is not an installer assessment."
             ]
           }
         ]
       },
       {
-        "heading": "Use range figures to screen the vehicle rather than promise a shift",
+        "heading": "Will the installed inlet work with the chargers your buyers use?",
         "blocks": [
           {
             "type": "paragraph",
             "text": [
-              "CLTC vs WLTP range should be handled as a comparison of labelled test results. Do not apply a fixed conversion factor and present the result as a measured operating distance. Keep the test procedure beside each number, and identify a route estimate or trial separately."
+              "To identify an imported electric hatchback charging port, we'd use photos of the actual inlet or inlets, the matching manual and the AC and DC specifications for the version on the quote. Where a car was made isn't enough to identify its connector. If the buyer hasn't named the equipment they'll use, leave compatibility open rather than assuming that a charge at the seller's yard proves it will work overseas."
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "For example, the Seagull's selected 2026 305km Active reference is listed at 305 km CLTC, while the selected Bingo 2025 333km Smart Connected is listed at 333 km CLTC. Those facts identify two configurations. They do not determine which will complete a particular loaded working day with the available charging opportunities."
+              {
+                "text": "CharIN's technical FAQ",
+                "href": "https://www.charin.global/faq-section/"
+              },
+              " explains why the physical connection and communication protocol both matter. A passive adapter that fits the connector doesn't translate between incompatible CAN and PLC communication systems. If a supplier proposes conversion equipment, get the device and supported car and charger versions, the operating limits and the documentation for local use. You also need to know who supports the setup after delivery. We'd hold a batch if all the supplier has shown is that the plugs fit."
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "Build the route plan around the longest period without a dependable charger. Include the distance to return to base and the reserve the operator intends to keep. Review the difficult day as well as the average day: diversions, an extra booking or a missed charging stop may determine whether the schedule remains workable."
+              "Our ",
+              {
+                "text": "Chinese EV charging standards and adapter checks guide",
+                "href": "/export-services/buying-guide/chinese-ev-charging-standards/"
+              },
+              " goes into the connector checks. A demonstration should match the equipment you plan to use at the destination, or be clear about what still needs testing there. Once you know the pairing works, check whether it puts back enough energy in the time your customer has."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Will DC fast charging fit the stop you need?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "If you're paying for electric hatchback DC fast charging, verify that the offered version has it and that the destination equipment works with that car. Then work back from the stop the customer needs: the expected start and finish charge levels and the time available. Peak power on a sales sheet won't answer any of those questions for you."
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "Use a representative route trial where practicable. Record distance, passengers, air-conditioning use, departure and arrival charge and electricity purchased for replenishment. Repeating the same operating pattern is more useful than comparing unrelated dashboard estimates from different days."
+              "In ",
+              {
+                "text": "BYD's May 2025 European DOLPHIN SURF launch specifications",
+                "href": "https://www.byd.com/eu/news-list/BYD_brings_fun_future_ready_DOLPHIN_SURF_to_European_customers"
+              },
+              ", peak DC is ",
+              {
+                "text": "65 kW",
+                "bold": true
+              },
+              " on Active and ",
+              {
+                "text": "85 kW",
+                "bold": true
+              },
+              " on Boost and Comfort. BYD quotes ",
+              {
+                "text": "30 minutes for 10–80%",
+                "bold": true
+              },
+              " for those launch trims and specifies ",
+              {
+                "text": "11 kW AC on three phases",
+                "bold": true
+              },
+              ". Those are European launch figures, not rates for a China-market Seagull or a promise about a customer's charger or home supply."
             ]
           },
           {
             "type": "paragraph",
             "text": [
-              "A purchase team can then decide whether to choose another battery version, change the duty schedule or assign the difficult journey to a different vehicle. Additional battery capacity may be worthwhile, but the decision should have a stated operational reason and a commercial comparison."
+              "Our ",
+              {
+                "text": "2026 BYD Seagull 305km Active",
+                "bold": true
+              },
+              " listing quotes ",
+              {
+                "text": "30 minutes for 30–80%",
+                "bold": true
+              },
+              ". Our ",
+              {
+                "text": "2025 Wuling Bingo 333km Smart Connected",
+                "bold": true
+              },
+              " listing quotes ",
+              {
+                "text": "34.8 minutes for 30–80%",
+                "bold": true
+              },
+              ", while SGMW's China-market 2025 table gives ",
+              {
+                "text": "35 minutes at normal temperature for 30–80%",
+                "bold": true
+              },
+              " for its 333km 灵犀互联款. Resolve the difference before you quote a time. A 30–80% session covers a smaller part of the battery than 10–80%; neither is a full-charge time."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "How long is the stop at the average charging rate?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Worked example: hypothetical battery-side rates. At ",
+              {
+                "text": "36 kW",
+                "bold": true
+              },
+              " average, adding ",
+              {
+                "text": "18 kWh",
+                "bold": true
+              },
+              " takes ",
+              {
+                "text": "18 ÷ 36 = 0.5 hours",
+                "bold": true
+              },
+              ", or ",
+              {
+                "text": "30 minutes",
+                "bold": true
+              },
+              ". At ",
+              {
+                "text": "72 kW",
+                "bold": true
+              },
+              " it takes ",
+              {
+                "text": "15 minutes",
+                "bold": true
+              },
+              " only if 72 kW is the average for that interval. A peak that appears briefly on the display doesn't get you out of the station in 15 minutes."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The ",
+              {
+                "text": "DOE charging equipment guide",
+                "href": "https://afdc.energy.gov/fuels/electricity-stations"
+              },
+              " notes that time varies with charge level, battery and the limits of the car and charging equipment. We'd ask for the charging curve or a timed interval for the exact version and a comparable charger. Add the detour, access and waiting time when you judge the whole stop. If customers only use fast charging on rare trips, we'd pay for the faster trim only if it solves a real delay on those trips."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What should you record in a charging demonstration?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "To compare small EV charging time across offers, keep a sheet per version and a separate entry for each AC and DC session. We want the car and charging setup identified before the clock starts. The inspector or operator can log the following without asking a customer to do electrical or high-voltage work:"
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              [
+                "Identify the model, battery and relevant software, with the VIN if a particular car is on test."
+              ],
+              [
+                "List the charging equipment, connector and supported supply setup."
+              ],
+              [
+                "Record starting and finishing state of charge, elapsed time and energy delivered if available."
+              ],
+              [
+                "Note ambient conditions and battery temperature if the vehicle or test equipment gives a reliable reading."
+              ],
+              [
+                "Log interruptions, errors and settings that changed the session."
+              ]
+            ],
+            "ordered": true
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "A working AC setup doesn't show that DC works, and a brief DC connection isn't a timed interval. A mild-day session doesn't settle a winter or hot-weather requirement either. The first order should name who runs each outstanding check and which ones must clear before payment or at inspection. If the supplier changes the battery, version or charging setup, reopen the checks it affects."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "When should you pay for the bigger battery?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "We'd buy the smaller battery if the confirmed usable energy covers regular driving with your reserve and the known chargers replenish it in time. Pay for the next size if there's a regular longer trip or a gap between dependable sessions that the smaller pack can't cover. If the energy figures or the charging arrangement aren't known, hold the decision. A higher pack figure can't make up for an inlet or installation you haven't checked."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Send us each shortlisted version with the normal day, the longest regular day, your missed-charge plan, the overnight window and the charging equipment you expect to use. Mark what has been verified and what still needs a test so we can discuss the right battery and charging setup on the quotation."
             ]
           }
         ]
@@ -4466,8 +4922,8 @@
             "text": [
               "Use KEEYAK Auto's ",
               {
-                "text": "used EV battery report guide",
-                "href": "/export-services/buying-guide/used-ev-battery-report/"
+                "text": "used-vehicle inspection guidance",
+                "href": "/export-services/buying-guide/inspect-a-used-car-from-china/"
               },
               " to define the evidence request. Agree how material findings affect acceptance, repair or rejection before authorising release."
             ]
@@ -4512,56 +4968,105 @@
             ]
           }
         ]
+      },
+      {
+        "heading": "Frequently Asked Questions",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": [
+              "Which electric hatchback is suitable for a short city commute?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Start with a modest-battery version if it covers the full routine with a reserve and the customer has a dependable way to recharge it. Count school runs, errands and any regular longer trips, not just the distance to work. For a buyer who relies on public charging, confirm the car and station pairing and the time they'd need before settling on the battery."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Is the larger battery always the better stock choice?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. Buy more battery if the customer regularly needs more energy before the next dependable charge. Compare usable energy on the exact trims and check whether the charging hardware differs. If the smaller version covers the routine and reserve and has the equipment the customer needs, it's the first one we'd price. Neither battery fixes a charger mismatch."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Can an 11 kW home charger charge every small EV at 11 kW?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. The car's AC limit, the phases it supports and the power the installation supplies together set the rate. A three-phase 11 kW rating doesn't establish what will happen at an unverified single-phase home site. Have the installer check the site and use the average power expected for that car and setup in your time estimate."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Does a fast-charging claim describe the time to charge fully?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No, unless the claim specifically covers a full recharge. A 30–80% figure describes just that interval for the stated version and conditions. For a trip, work out how much energy you need from the stop and look for a test that matches your charge levels and equipment. Allow extra time for getting to the station, connecting and waiting."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "What evidence should accompany a charging adapter proposal?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "You need documentation for the exact device, the cars and chargers it supports, its electrical limits, any required local compliance and who will support it. Then get a demonstration for the planned equipment. Keep AC and DC checks separate. A photo of the adapter fitting the inlet isn't evidence that the car will charge on the network your customers use."
+            ]
+          }
+        ]
       }
     ],
     "sources": [
       {
-        "label": "BYD Seagull Specs and Sourcing",
-        "href": "/new-cars/byd/seagull/"
+        "label": "SGMW's China-market 2025 Bingo table",
+        "href": "https://www.sgmw.com.cn/carDetail?id=286"
       },
       {
-        "label": "Wuling Bingo Specs and Sourcing",
-        "href": "/new-cars/wuling/bingo/"
+        "label": "Tesla's New Zealand explanation of WLTP",
+        "href": "https://www.tesla.com/en_NZ/support/range-calculator-ref"
       },
       {
-        "label": "MG4 Specs and Sourcing",
-        "href": "/new-cars/mg/mg4/"
+        "label": "DOE and Argonne's EV performance analysis",
+        "href": "https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf"
       },
       {
-        "label": "Volkswagen ID.3 Specs and Sourcing",
-        "href": "/new-cars/volkswagen/id-3/"
+        "label": "US Department of Energy's EV component guide",
+        "href": "https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work"
       },
       {
-        "label": "BYD Dolphin Surf European launch",
-        "href": "https://www.byd.com/eu/news-list/BYD_brings_fun_future_ready_DOLPHIN_SURF_to_European_customers.html"
+        "label": "DOE's home-charging guidance",
+        "href": "https://afdc.energy.gov/fuels/electricity-charging-home"
       },
       {
-        "label": "Chinese EV Charging Standards",
-        "href": "/export-services/buying-guide/chinese-ev-charging-standards/"
+        "label": "CharIN's technical FAQ",
+        "href": "https://www.charin.global/faq-section/"
       },
       {
-        "label": "US DOE Electric Vehicle Charging Stations",
+        "label": "BYD's May 2025 European DOLPHIN SURF launch specifications",
+        "href": "https://www.byd.com/eu/news-list/BYD_brings_fun_future_ready_DOLPHIN_SURF_to_European_customers"
+      },
+      {
+        "label": "DOE charging equipment guide",
         "href": "https://afdc.energy.gov/fuels/electricity-stations"
-      },
-      {
-        "label": "Calculate Car Landed Cost",
-        "href": "/export-services/buying-guide/calculate-car-landed-cost/"
-      },
-      {
-        "label": "Seagull",
-        "href": "/used-cars/byd/seagull/"
-      },
-      {
-        "label": "Used Ev Battery Report",
-        "href": "/export-services/buying-guide/used-ev-battery-report/"
-      },
-      {
-        "label": "After-sales Support",
-        "href": "/export-services/after-sales/"
-      },
-      {
-        "label": "Request a Vehicle Quote",
-        "href": "/quote/"
       }
     ]
   },
@@ -19278,6 +19783,1760 @@
       {
         "label": "NHTSA's flood-damage guidance",
         "href": "https://www.nhtsa.gov/hurricane-and-flood-damaged-vehicles"
+      }
+    ]
+  },
+  {
+    "slug": "erev-vs-phev-long-trips",
+    "href": "/export-services/buying-guide/erev-vs-phev-long-trips/",
+    "topic": "EREV sustained operation",
+    "title": "EREV vs PHEV: Long Trips and Low-Battery Performance",
+    "seoTitle": "EREV vs PHEV: Long Trips and Low-Battery Performance",
+    "description": "Compare EREV and PHEV drivetrains for long routes. Check generator output, low-battery performance and fuel use before selecting a vehicle from China.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "image": "battery",
+    "intro": [
+      [
+        "Choose a range-extended electric vehicle (EREV) for routes with few charging stops only if its petrol generator, battery reserve and cooling can carry the sustained load on your hardest section. An EREV is generally a series form of plug-in hybrid electric vehicle (PHEV): electric motors drive the wheels and the engine drives a generator, as ",
+        {
+          "text": "FuelEconomy.gov explains",
+          "href": "https://fueleconomy.gov/feg/phevtech.shtml"
+        },
+        ". Comparing extended-range electric vehicles with plug-in hybrids therefore means checking each car's power path, not treating the labels as opposites. For buying, low-battery evidence and charge-sustaining fuel use count for more than peak motor power or a weighted fuel figure."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "EREV vs PHEV: how does the power reach the wheels?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "The first question we'd ask about EREV drivetrain architecture is simple: can the petrol engine mechanically drive the wheels in this version? In a series layout it can't. The engine turns a generator, electricity feeds the traction system and the battery stores energy and acts as a buffer. Generated electricity doesn't have to pass through a full battery charge-and-discharge cycle before it reaches the motor."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "PHEV is the broader category, covering series, parallel and combined layouts, and some cars switch between configurations depending on conditions. The ",
+              {
+                "text": "US Department of Energy separates these power paths",
+                "href": "https://afdc.energy.gov/vehicles/electric-basics-phev"
+              },
+              ", and Mazda calls its ",
+              {
+                "text": "MX-30 R-EV a series plug-in hybrid",
+                "href": "https://newsroom.mazda.com/en/publicity/release/2023/202301/230113a.html"
+              },
+              ". A supplier who just writes \"hybrid\" on the offer hasn't told you which one you're getting."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Question"
+              ],
+              [
+                "Series EREV"
+              ],
+              [
+                "PHEV with a mechanical engine-to-wheel path"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "What turns the wheels?"
+                ],
+                [
+                  "Traction motor or motors"
+                ],
+                [
+                  "Motors, engine, or a combination, depending on design"
+                ]
+              ],
+              [
+                [
+                  "What does the petrol engine do?"
+                ],
+                [
+                  "Supplies mechanical power to a generator"
+                ],
+                [
+                  "Can contribute mechanically and may also generate electricity"
+                ]
+              ],
+              [
+                [
+                  "What limits sustained high demand?"
+                ],
+                [
+                  "Generator supply, available battery support and thermal limits"
+                ],
+                [
+                  "Engine and electric-system operating limits in the selected mode"
+                ]
+              ],
+              [
+                [
+                  "What to request from the supplier"
+                ],
+                [
+                  "An energy-flow description and sustained operating evidence"
+                ],
+                [
+                  "The actual operating modes and equivalent route evidence"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The table shows power paths, not a fuel-economy ranking. A mechanical path can skip some electrical conversion steps, but the engine, gearing, control strategy and journey still decide which car uses less energy. You only learn that from measured use on comparable work."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "For electric cars with a petrol range extender, the architecture goes in the specification request alongside model year, trim, market specification and software version. That ties the explanation to the car being offered, not to a related model sold in another market."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "When is an EREV worth it for long trips with few chargers?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Range extender cars for long trips make most sense when you want electric running where charging is dependable and petrol to keep going on longer jobs. The route still needs suitable fuel stations, and the car still has to finish its hardest sections with a reserve and a running cost you can accept. A fuel tank removes some dependence on chargers. It doesn't make the car right for every route."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "We'd sort the work into three patterns before comparing offers:"
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              [
+                {
+                  "text": "Regular depot charging with occasional intercity trips:",
+                  "bold": true
+                },
+                " judge the everyday electric duty separately from the longer generator-supported job. A handful of difficult trips can decide which versions qualify."
+              ],
+              [
+                {
+                  "text": "Frequent long-distance work with little charging:",
+                  "bold": true
+                },
+                " weight charge-sustaining fuel use and sustained performance most heavily. The advertised electric-only distance matters much less here."
+              ],
+              [
+                {
+                  "text": "Mountain routes or long periods under heavy load:",
+                  "bold": true
+                },
+                " ask for evidence on the actual gradients, load and climate. A short level-road demonstration leaves the real question open."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "A route brief covers loaded distance, legal speeds, the longest continuous climb, expected temperatures, passengers and luggage, and where the driver can realistically refuel. If the car would need a charging stop outside the schedule, it may still work, but the lost time belongs in the cost comparison."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "One representative journey plus the demanding assignments you really run is enough. A single \"worst route\" that stacks conditions your fleet never meets at once turns an ordinary passenger-car purchase into an undefined extreme-duty specification, and every supplier will fail it or ignore it."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What happens when the battery runs low?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "\"Depleted battery\" in a consumption figure is a test condition, not a pack with no energy left in it. An electric-range estimate showing zero on the dashboard isn't a measurement of the chemical energy still in the cells either."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "In charge-sustaining operation, the car manages battery charge while it burns fuel. Charge rises and falls as the motor draws power, the generator supplies it and braking recovers some. The ",
+              {
+                "text": "National Research Council's description of operating modes",
+                "href": "https://www.nationalacademies.org/read/12826/chapter/12"
+              },
+              " treats this as a maintained operating window, not an empty battery. What you need to know is whether that balance holds through the hardest part of your journey."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "EREV low-battery performance depends on more than the engine starting. You want evidence that the offered version keeps the required speed and some acceleration in reserve once stored energy has fallen into its normal sustaining range. If demand exceeds the continuous supply, battery support only lasts so long, and the car's controls decide how demand is cut back."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Energy modes change the picture. Leapmotor's ",
+              {
+                "text": "25 March 2026 UK C10 information",
+                "href": "https://www.media.stellantis.com/uk-en/leapmotor/press/leapmotor-c10-uk-press-information"
+              },
+              " describes different generator strategies in its EV, EV+, Fuel and Power+ modes. That's a reason to ask about modes on your car, not a description of another model or the China-market C10."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The supplier should tell you which mode the manual recommends before a long climb and supply that manual. Choosing a reserve mode before the hard section may simply be normal operation. Nobody should be asked to defeat protective controls or run the battery flat to prove a point; any demonstration stays within the manufacturer's instructions and the law."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Why don't generator and motor power figures add up?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Range extender generator output is electricity production. A motor's peak output is propulsion capability under stated conditions, and engine mechanical output is a third quantity. A quote that gives one unlabelled power figure can't tell you anything about continuous performance."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The UK C10 document above lists a ",
+              {
+                "text": "158 kW traction motor",
+                "bold": true
+              },
+              " and a ",
+              {
+                "text": "50 kW generator",
+                "bold": true
+              },
+              " for that version, with no mechanical connection between the petrol engine and the road wheels. The two ratings do different jobs, so they don't add up to wheel power. The published generator rating also isn't proof of net continuous output in every climate."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "For a serious comparison, we'd ask for four figures: rated engine output, generator electrical output, available traction power at low state of charge and any published conditions on those values. Each should be marked peak or continuous, with where it's measured and which thermal or operating limits apply. If there's no continuous data, the field stays \"unknown\" and you arrange route evidence in proportion to the risk."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Example: a sustained power shortfall"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Example: assumed figures, not the C10 or any vehicle we list. All powers are measured on the same electrical side of the system."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Assumed quantity"
+              ],
+              [
+                "Value"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Sustained electrical demand for traction and auxiliaries"
+                ],
+                [
+                  "70 kW"
+                ]
+              ],
+              [
+                [
+                  "Net generator supply available at that operating point"
+                ],
+                [
+                  "45 kW"
+                ]
+              ],
+              [
+                [
+                  "Battery energy available above the chosen operating limit"
+                ],
+                [
+                  "5 kWh"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The shortfall is ",
+              {
+                "text": "70 − 45 = 25 kW",
+                "bold": true
+              },
+              ". If the battery can also deliver that 25 kW for the whole interval, the buffer lasts ",
+              {
+                "text": "5 ÷ 25 = 0.20 hours, or 12 minutes",
+                "bold": true
+              },
+              ". A climb longer than that can't be held at this operating point on the buffer alone."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "That isn't a prediction of when power will drop, because demand, generator output, usable reserve and control limits all vary. It does explain why an acceleration figure can't answer a continuous-climb question, and why the evidence request needs a duration and starting charge, not just \"can the engine charge the battery?\""
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which fuel consumption figure fits a highway route?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "There's no single global figure for EREV charge-sustaining fuel consumption. Each result belongs to one vehicle, test procedure and operating condition. Range extender highway fuel economy adds the speed profile and road load of your highway run on top."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "We keep three measures apart. ",
+              {
+                "text": "Weighted plug-in consumption",
+                "bold": true
+              },
+              " combines electric and fuel operation under the test's assumptions. ",
+              {
+                "text": "Charge-sustaining consumption",
+                "bold": true
+              },
+              " covers operation after the initial charge-depleting phase. ",
+              {
+                "text": "A route observation",
+                "bold": true
+              },
+              " is what happened on one stated journey. All three are useful, for different decisions."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Leapmotor's ",
+              {
+                "text": "23 June 2025 Austrian C10 release",
+                "href": "https://www.media.stellantis.com/at-de/corporate/press/testfahrten-mit-dem-leapmotor-c10-stilvoll-und-effizient-unterwegs-23062025"
+              },
+              " shows the gap clearly: weighted WLTP consumption of ",
+              {
+                "text": "20.5 kWh/100 km plus 0.4 L/100 km",
+                "bold": true
+              },
+              ", and ",
+              {
+                "text": "6.4 L/100 km with a depleted battery",
+                "bold": true
+              },
+              ". Those are figures for that market version and publication, not a current China-export offer. Use 0.4 L/100 km as a fuel estimate for continuous highway work and the budget will be wrong by a wide margin."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "In a quote comparison, give test cycle, weighted electricity, weighted petrol, depleted-battery petrol and any documented highway observation their own columns, and leave unknown cells blank. Filling an unknown highway result with a combined-cycle number gives you a tidy table that answers the wrong question."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "A short fuel-use video can mislead too. If the car starts with much more battery energy than it finishes with, part of the trip ran on the battery. The supplier should give start and end charge, distance, mode, load, temperature and how fuel was measured. Longer comparable runs with similar starting and ending charge are better evidence, though dashboard percentages are only approximate."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How do you estimate the cost of a long route?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Keep purchased electricity and fuel on separate lines:"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              {
+                "text": "Journey energy cost = metered charging energy × electricity tariff + petrol used × petrol price.",
+                "bold": true
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Example: assumed figures, not observed consumption, local tariffs or a cost quotation. A 500 km assignment uses 22 kWh at the charging meter for its first 100 km. The other 400 km run on petrol at 7.5 L/100 km, with no material net change in battery energy over that section. Electricity costs US$0.18/kWh and petrol US$1.20/L."
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              [
+                "Electricity costs ",
+                {
+                  "text": "22 × 0.18 = US$3.96",
+                  "bold": true
+                },
+                "."
+              ],
+              [
+                "Petrol use is ",
+                {
+                  "text": "400 ÷ 100 × 7.5 = 30 L",
+                  "bold": true
+                },
+                ", costing ",
+                {
+                  "text": "US$36.00",
+                  "bold": true
+                },
+                "."
+              ],
+              [
+                "Total energy cost is ",
+                {
+                  "text": "US$39.96",
+                  "bold": true
+                },
+                ", or about ",
+                {
+                  "text": "US$7.99 per 100 km",
+                  "bold": true
+                },
+                "."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Servicing, depreciation, financing, insurance and driver time sit outside this figure. Metered electricity already includes the charging losses recorded at that meter, so adding a blanket loss percentage would count them twice."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Fuel sensitivity is worth checking before you pick a model. On the 400 km petrol section, every extra 1 L/100 km adds ",
+              {
+                "text": "US$4.80",
+                "bold": true
+              },
+              " at that petrol price. On a fleet running the route several times a week, that can outweigh a small purchase-price advantage within months, so the inputs need replacing with your route data and real energy prices before you decide."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Two shortcuts give a misleading budget. Applying a weighted petrol figure to the whole route understates fuel. Counting battery energy as free because the car left fully charged hides the cost of that charge. The charge belongs to the journey that used it, accounted for the same way for every competing car."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The return leg can change the answer. If the same car immediately drives another 500 km without external charging, all on petrol at 7.5 L/100 km, that leg costs ",
+              {
+                "text": "US$45.00",
+                "bold": true
+              },
+              ". The two-leg total is ",
+              {
+                "text": "US$84.96",
+                "bold": true
+              },
+              ", not double the first leg. This assumes similar conditions and no material net battery change on the second leg. A one-way demonstration that starts fully charged understates the energy cost of repeated work, so compare the whole schedule, including where the next charge really happens."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What should the acceptance brief ask for?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "A good brief describes the work the car must do and the evidence you'll approve it on. It's short enough for a supplier to answer and precise enough to expose a mismatched version. We'd build it in four parts."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The first part identifies the exact vehicle, with its official technical sheet and owner's manual attached. The supplier separates architecture, generator rating and motor rating, and any field it can't fill stays marked unresolved, so a marketing line doesn't quietly become an acceptance criterion."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The second part defines the representative route and the hard section: load, speed, gradient or elevation profile, duration and climate, plus the energy mode and starting charge the manual calls for. For an import programme, you also decide whether documents are enough or a controlled demonstration is needed. On remote work, the manual's required petrol grade has to be available along the route. Evidence from a different altitude or temperature gets recorded as such, along with the supplier's reason for thinking it still applies. That gap may be minor or decisive, and an unqualified range claim won't tell you which."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The third part sets out the recording: distance and duration, starting and ending charge, fuel measurement, warnings, and any failure to hold the agreed legal speed. The driver shouldn't be logging data while driving; a passenger or a recording system does it."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The fourth part fixes the decision before anyone sees the result. A persistent power limit during the required duty needs resolving before purchase. A small fuel variation usually just means recalculating cost. An incomplete record means a repeat run or an open status, not a pass or a fail."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "That also stops you overreacting to one odd journey. If a result surprises you, check version, mode and conditions before writing off the architecture. One good run on a full battery doesn't prove the car suits repeated low-charge work either."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which candidates to send the brief for",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "On ",
+              {
+                "text": "our Li Auto L6 page",
+                "href": "/new-cars/li-auto/l6/"
+              },
+              " you'll find an EREV model, and ",
+              {
+                "text": "our Deepal S07 page",
+                "href": "/new-cars/deepal/s07/"
+              },
+              " compares range-extended and battery-electric versions under one model name, which is exactly why the version goes on the request. For a fleet that charges regularly, an EREV can give you electric running plus refuelling flexibility. For continuous long-distance work, sustained performance and measured cost should decide. Prepare one route brief and send the same evidence request for every candidate through the relevant model page."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Frequently Asked Questions",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": [
+              "Is an EREV a completely different category from a PHEV?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. An EREV is usually a series form of plug-in hybrid, and ",
+              {
+                "text": "FuelEconomy.gov's explanation",
+                "href": "https://fueleconomy.gov/feg/phevtech.shtml"
+              },
+              " places series EREVs within plug-in hybrids. The distinction you need is the power path: whether the engine only generates electricity or can also drive the wheels mechanically. Manufacturers name these cars differently, so get the description for the exact version you are buying."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Can an EREV complete a long journey without plugging in?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Yes, if fuel is available on the route and the car can sustain the required duty on its petrol generator. Approve it on the hardest section, the expected load and sustained operating evidence. Budget the journey on charge-sustaining fuel use plus whatever battery energy it started with. Don't assume the advertised electric range comes back without a recharge."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Does low battery automatically mean the car loses power?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. Low charge alone doesn't mean an immediate loss of useful performance. What happens depends on generator supply, battery support, control strategy and demand. A long, demanding climb shows more than a brief burst of acceleration, so ask for evidence at your operating conditions instead of applying a general rule to every range-extended vehicle."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Can I add engine power and electric-motor power together?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No, not to get wheel power for a series EREV. The engine drives the generator rather than adding torque at the wheels, and its rating, the generator's electrical output and the traction motor's rating describe different components measured at different points. Ask for the manufacturer's propulsion rating and any sustained limits instead of accepting a supplier's own sum."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Why can a very low advertised petrol figure miss my highway budget?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Because a weighted plug-in figure assumes part of the distance runs on electricity charged from the grid. Continuous fuel-supported highway work has a different energy balance. Ask for the depleted-battery figure and route evidence with stated speeds, conditions and starting and ending charge. Count electricity and petrol separately, and keep the test-cycle label when comparing specifications."
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "FuelEconomy.gov's explanation",
+        "href": "https://fueleconomy.gov/feg/phevtech.shtml"
+      },
+      {
+        "label": "US Department of Energy separates these power paths",
+        "href": "https://afdc.energy.gov/vehicles/electric-basics-phev"
+      },
+      {
+        "label": "MX-30 R-EV a series plug-in hybrid",
+        "href": "https://newsroom.mazda.com/en/publicity/release/2023/202301/230113a.html"
+      },
+      {
+        "label": "National Research Council's description of operating modes",
+        "href": "https://www.nationalacademies.org/read/12826/chapter/12"
+      },
+      {
+        "label": "25 March 2026 UK C10 information",
+        "href": "https://www.media.stellantis.com/uk-en/leapmotor/press/leapmotor-c10-uk-press-information"
+      },
+      {
+        "label": "23 June 2025 Austrian C10 release",
+        "href": "https://www.media.stellantis.com/at-de/corporate/press/testfahrten-mit-dem-leapmotor-c10-stilvoll-und-effizient-unterwegs-23062025"
+      }
+    ]
+  },
+  {
+    "slug": "jetour-suv-export-supplier",
+    "href": "/export-services/buying-guide/jetour-suv-export-supplier/",
+    "topic": "Jetour supplier and export orders",
+    "title": "How to Source Jetour SUVs from China for a Dealer Order",
+    "seoTitle": "Jetour SUV Export Supplier: Quotes, Documents & Support",
+    "description": "Source Jetour SUVs from China with comparable quotes, mixed-model order terms, vehicle documents, VIN-based parts checks and written overseas support terms.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "image": "quote",
+    "intro": [
+      [
+        "Choose a Jetour SUV export supplier who can identify the cars, name the seller and exporter, and quote to the handover point you need. We take mixed-model enquiries at KEEYAK Auto and check stock, price and minimum quantities for the order, as our ",
+        {
+          "text": "sourcing FAQ",
+          "href": "/export-services/faq/"
+        },
+        " explains. Two X70 PLUS quotes need the same seats, engine, gearbox and included services before you compare the price. Before you commit, have your destination adviser check the documents for that version, identify a supplier who can match parts by VIN, and get warranty responsibilities in writing. A local Jetour dealer's terms aren't automatically part of your China purchase."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "What should a Jetour SUV export supplier put in writing?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "When you're looking at Jetour SUVs for sale, the first thing to find out is whether the seller has cars it can allocate or is offering to source them for you. Those aren't the same deal. An offer should state which vehicles are reserved, which it still has to find and when you can approve or reject proposed alternatives. The price on a model page doesn't reserve a car."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "We take enquiries for the X70 PLUS, X70L, X90 PLUS, Dashing and Traveler through our ",
+              {
+                "text": "new Jetour catalogue",
+                "href": "/new-cars/jetour/"
+              },
+              ". If you tell us which version you want and how many, we check current availability and pricing for that request. If the order includes a hard-to-source version, you want that line called out before you plan the rest of the shipment around it."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The contract should name the legal seller, exporter of record and payment beneficiary. If three names appear, you need to know why and who controls the cars and can authorise release. For a repeat order, you still need a fresh allocation: last time's trim and price don't tell your inspector what will be loaded this time. Give each agreed version its own purchasing reference so the sales team, inspector and receiving workshop can check against the same sheet."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which X70 PLUS is the seller pricing?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "You can't judge a Jetour X70 PLUS export price from “1.5T automatic” alone. The offer needs the Chinese model designation where available, model year, trim, engine, gearbox, seats and required options. Build date and first registration need their own entries. If the vehicle was already registered, your team needs to know before assuming it can move through the same route as an unregistered car."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Use the factory configuration table for the exact edition on the offer, including whether it is the regular China-market X70 PLUS or the separately named ",
+              {
+                "text": "2026 Champion edition",
+                "href": "https://www.jetour.com.cn/vehicles/X70PLUSGUANJUN26/"
+              },
+              ". Ask the supplier to attach the dated table and identify the Chinese grade, engine code and gearbox. A year, a turbo engine and an English name such as Luxury do not establish that two editions have the same transmission. If those details cannot be documented, keep that line unapproved rather than filling it from a different edition."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "You need five or seven seats written on the order. If the third row is essential, the seat count in the offered specification and vehicle paperwork should match; a photo of another trim doesn't do that job. Our ",
+              {
+                "text": "X70 PLUS product page",
+                "href": "/new-cars/jetour/x70-plus/"
+              },
+              " gives versions to enquire about. Your signed offer should identify the one you'll receive."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "For a dealer, different exterior colours might still sell to the same customers, while a different gearbox or missing third row changes what you can offer them. The supplier should price each alternative on its own line and show whether you've permitted the change. Otherwise the lowest quote might be for a car you never asked to buy."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How do you compare two prices at the same delivery point?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "The best way to compare Jetour SUV prices is in one currency, for the same quantities and at the same named handover point. Your copy of the quote should show when it expires and which amounts are firm. If the vehicle price is firm but the freight is an estimate, the price difference at the port might disappear before you book."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Cost layer"
+              ],
+              [
+                "What you need in the quote"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Vehicles"
+                ],
+                [
+                  "Unit price for each approved version and the quantity that price covers."
+                ]
+              ],
+              [
+                [
+                  "Work in China"
+                ],
+                [
+                  "Inspection, agreed preparation, inland transport, handling and export paperwork, marked as included or additional."
+                ]
+              ],
+              [
+                [
+                  "Main transport"
+                ],
+                [
+                  "Route, named ports or places, shipping method, freight validity and booking assumptions."
+                ]
+              ],
+              [
+                [
+                  "Insurance"
+                ],
+                [
+                  "Provider, cover, deductible, insured journey and claims procedure where included."
+                ]
+              ],
+              [
+                [
+                  "Destination"
+                ],
+                [
+                  "Charges, clearance, duties and taxes, conformity work, registration and onward transport still to be priced."
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Under the ",
+              {
+                "text": "ICC's Incoterms® 2020 sea rules",
+                "href": "https://library.iccwbo.org/content/tfb/BOOKS/BK_0049/BK_0049_05_RulesSea.htm?AGENT=ICC_HQ"
+              },
+              ", FOB names a shipment port and risk passes when the goods are on board. CIF includes seller-arranged freight and insurance to the named destination port, but the risk still passes on board at the shipment port. In both, the buyer handles import formalities and duties. If a container is handed to a carrier at a terminal before the ship is loaded, discuss FCA with your forwarder so the named handover reflects where delivery and risk pass."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "A worked comparison with hypothetical figures"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Example: hypothetical US dollar amounts, not a quotation. Both offers cover the same X70 PLUS version and shipment size. The extra freight and insurance in Offer A bring it to the same port as Offer B."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "Per vehicle, USD"
+              ],
+              [
+                "Offer A"
+              ],
+              [
+                "Offer B"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Quoted price"
+                ],
+                [
+                  "16,800 FOB"
+                ],
+                [
+                  "17,550 CIF"
+                ]
+              ],
+              [
+                [
+                  "Additional freight to the same port"
+                ],
+                [
+                  "850"
+                ],
+                [
+                  "Included"
+                ]
+              ],
+              [
+                [
+                  "Additional comparable insurance"
+                ],
+                [
+                  "120"
+                ],
+                [
+                  "Included"
+                ]
+              ],
+              [
+                [
+                  "Comparable subtotal to that port"
+                ],
+                [
+                  "17,770"
+                ],
+                [
+                  "17,550"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Offer A comes to USD 16,800 + 850 + 120 = USD 17,770 per vehicle. Offer B is USD 220 lower at that port, or USD 1,760 lower for eight identical cars. That's only a like-for-like price result if the services and insurance match. If the insurer will pay for one loss under A but not B, you don't have the same cover in both columns."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "You still need destination charges, duties and taxes for the route, any conformity work, registration and inland delivery for either offer. Don't count charges twice if the quote already includes them. Your accountant can show which taxes are recoverable; until you have local amounts, leave those lines open rather than applying a global tax percentage."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "For an order with different SUVs, run the comparison for each version and show how you divided any shared costs. If the largest model changes the loading plan, get the freight repriced before you sign off the whole batch. The per-car share from an all-X70 PLUS load needn't work for the mixed shipment."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How do you put together a mixed Jetour SUV order?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "We take different models in one enquiry, as we explain in our ",
+              {
+                "text": "mixed-model order FAQ",
+                "href": "/export-services/faq/"
+              },
+              ". We check the Jetour wholesale order quantity for the version and supplier on each line. Your offer should state those minimums, the available colours and quantities, and whether the combined order qualifies for a different price. Forecast sales can help you frame a repeat enquiry, but don't put them on the first order as committed volume."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Say you're enquiring about four five-seat X70 PLUS units, two seven-seat X70 PLUS units and two four-wheel-drive Travelers. That's a hypothetical eight-unit enquiry with three specification lines, not a minimum or a stock list. The model years and grades would still need to be filled in. If the four five-seaters are ready but the seven-seaters aren't, the order should say whether you will wait, ship a partial load or review another version."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Each line needs a deadline for accepting the allocation. Before agreeing to an early release or substitution, you want the revised shipping price and document requirements so a small change doesn't turn into two shipments at the original single-shipment budget. The supplier should also say when VINs will be available for inspection. By release, each VIN on the vehicle list should link to the approved specification, condition, paperwork and shipment."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which import documents does a China-market Jetour need?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "The paperwork depends on the car's registration status, the route out of China and the requirements at your destination. The buyer, seller, exporter and carrier should each know which document they supply and who checks it. Our ",
+              {
+                "text": "export document and inspection guidance",
+                "href": "/export-services/sourcing-inspection/"
+              },
+              " helps you build that list before a payment or booking depends on it."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The starting set for the transaction includes the commercial invoice, vehicle or packing list and transport document. Each car also needs its own identification and build or registration paperwork. The exporter should tell you which licences, inspection records and declarations apply in China. Your destination reviewer should name any origin, conformity, emissions, permit or registration paperwork your importer will have to present and when it needs to be in hand."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Resolve emissions evidence before committing to the version"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "If your importer needs Jetour emissions certification for an offered China-market variant, the destination specialist should see the document the exporter can provide, not just an English translation of the spec table. The specialist should match the model and engine, issuer, standard, document number and which version the certificate covers. If the destination needs a different form or standard, you want to learn that before you make delivery of the document a condition of the sale."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "A catalogue's “China VI” entry gives you a claim to check. It doesn't mean your authority has accepted the document behind it, and it doesn't tell you whether the exporter can get that document for the cars in the offer. Where emissions proof is necessary for registration, leave the purchase conditional until the destination reviewer clears the paperwork path."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Add the used-vehicle branch when registration already exists"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "For the used-vehicle route, China's ",
+              {
+                "text": "MOFCOM Announcement No. 6 of 2024",
+                "href": "https://www.mofcom.gov.cn/zcfb/gfxwj/art/2024/art_6c7d121f004e4a489db0be8c3598a6c7.html"
+              },
+              " calls for VIN-linked licensing information, a sale contract with after-sales provisions, registration paperwork, third-party inspection and a declaration about destination entry standards. The export file and the destination's registration decision aren't the same thing. Your importer still needs to know what its authority will accept."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "From 1 January 2026, ",
+              {
+                "text": "MOFCOM's additional used-car export requirements",
+                "href": "https://wms.mofcom.gov.cn/zcfb/wmzc/art/2025/art_fba9bd229a2b467b91b303bc05736612.html"
+              },
+              " call for a manufacturer-issued, manufacturer-stamped after-sales maintenance service confirmation for applications within 180 days of registration, including day 180. It identifies the destination, vehicle and service outlets. The exporter needs to check which rule applies and whether transitional treatment is available. Don't count the confirmation letter as a factory warranty you can pass to your customer."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Will a replacement part fit your China-market Jetour?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "For spare parts compatibility on a China-market Jetour, check the VIN and the component fitted to the car before buying by model name. A lamp that looks like the old one or a filter listed for the same engine size isn't enough. You need a parts provider who can name the matching part and say whether its revision fits this version."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "To run a Jetour VIN parts lookup, the provider needs a VIN photo, build details, original version, engine and gearbox codes where they help, old part number, component photos and quantity. A repaired car may have a component that wasn't there at delivery, so include the installed part's label and repair history when you have them. Those details are what we ask for on our ",
+              {
+                "text": "after-sales page",
+                "href": "/export-services/after-sales/"
+              },
+              " when you contact us about parts."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Before stocking a batch, try pricing a routine service item and one part that varies by version for a candidate car. You want a number, written fitment, price, availability and delivery estimate. That's a way to check whether the supply route works, not a promise that those items are on a local shelf. If a part needs software access, coding or calibration, the receiving workshop needs to price that work as well as the component and freight."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Your first spares order should follow the cars you actually bought and their service schedules. X70L and X70 PLUS are separate model references; don't combine consumables for them without checking the parts. If the supplier can't match the part or explain the fitting requirements, hold that line back until someone can. It's cheaper than shipping a part your workshop can't use."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What Jetour Traveler overseas warranty can you rely on?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Budget on the written terms for the Traveler's VIN, buyer, use and destination. Our ",
+              {
+                "text": "after-sales terms to check",
+                "href": "/export-services/after-sales/"
+              },
+              " explain that original-market manufacturer cover might not carry over after export and that the order identifies the provider and what it does. A dealer that sells a locally delivered T2 isn't thereby agreeing to cover your China-market Traveler or to pay for a repair."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The provider's terms should show whether you're buying manufacturer cover, a seller or third-party warranty, or help with diagnosis and parts at your own expense. You need the territory, start date, time or mileage limit, owner and maintenance conditions, covered systems and exclusions. For Jetour export after-sales support, also identify who receives the fault report, where the car can be diagnosed and who authorises work. The same paperwork should say who pays for diagnosis, labour, parts and shipping and what happens if a required component isn't available."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Suppose a warning light comes on after delivery. The receiving workshop needs to record the VIN, mileage, symptoms and diagnostic findings, and the provider needs to review the next step before the workshop does chargeable work under the agreed process. If the issue is transport damage, use the separate shipping claim route. The two files might go to different providers, not to the same claims desk."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "As a dealer, you want terms you can explain and fulfil for the buyer. A defined parts arrangement you can price is better than expecting someone overseas to pick up every bill. The response time you give customers should be the one your provider has committed to, not an assumption based on having a service contact."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What needs to be settled before you place the order?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Your sales and receiving teams should be able to check four things in the same file: the ordered versions and quantities, the comparable cost, the paperwork for the route and who handles service. Attach the agreed specification and VIN list to the order at the agreed stage. If an item is still open, tie it to the payment or release it can hold up. That way the supplier knows what must arrive before the cars move."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "When you're ready, use our ",
+              {
+                "text": "wholesale vehicle RFQ",
+                "href": "/export-services/buying-guide/request-wholesale-car-quote/"
+              },
+              " to give us one line per version, quantity and permitted alternative. Include your destination and named delivery point so we can discuss a defined batch rather than give you a number for a different order."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Frequently Asked Questions",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": [
+              "Where can importers source Jetour SUVs from China?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "You can send us a sourcing enquiry through our Jetour model pages. We need the versions and counts you want to check, and the written offer should identify the seller, exporter and transaction terms. You don't need allocated VINs to start an enquiry, but your order should say when they are due for inspection and what happens if the proposed car differs."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Why can two X70 PLUS export quotations differ substantially?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The most likely differences are the version and what's included. Seats, engine, gearbox, build and registration status all need checking alongside quantity and delivery terms. Once the cars match, compare inspection, origin handling, freight and insurance to the same point, then add the destination charges. A price for a locally sold edition won't settle that comparison."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Can one dealer order combine X70 PLUS and Traveler models?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Yes, we take mixed enquiries. Give the X70 PLUS seating and Traveler drivetrain on separate lines with their quantities and versions. The supplier needs to give you the minimums and consolidation terms for that mix. If a line is late or needs a different trim, review the price and paperwork for the revised load before you accept a partial shipment."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Does a China-market emissions label prove import eligibility?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. The destination reviewer needs the paperwork it accepts for that exact vehicle and route, including emissions or conformity documents if required. The exporter should say which original documents it can obtain. If the local reviewer hasn't confirmed that those meet the requirements, keep the item open before paying for or committing the cars to a shipment."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Can a local Jetour dealer identify parts for any China-sourced VIN?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Not necessarily. The dealer or workshop needs a catalogue that covers the China-market version, not just the badge it sees on local cars. Give it the VIN, version, installed component number and photos. You want a part number and written fitment confirmation before paying. If the local counter can't identify the part, use a provider who can look up that version."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Is export after-sales assistance the same as a warranty?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. A provider might help organise diagnosis or find parts without paying for either. A warranty sets out which expenses it takes on and under what conditions. Before making a promise to your own customer, get the coverage and the claims procedure in writing, including who pays for diagnosis, labour, parts and shipping and who approves a repair."
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "2026 Champion edition",
+        "href": "https://www.jetour.com.cn/vehicles/X70PLUSGUANJUN26/"
+      },
+      {
+        "label": "ICC's Incoterms® 2020 sea rules",
+        "href": "https://library.iccwbo.org/content/tfb/BOOKS/BK_0049/BK_0049_05_RulesSea.htm?AGENT=ICC_HQ"
+      },
+      {
+        "label": "MOFCOM Announcement No. 6 of 2024",
+        "href": "https://www.mofcom.gov.cn/zcfb/gfxwj/art/2024/art_6c7d121f004e4a489db0be8c3598a6c7.html"
+      },
+      {
+        "label": "MOFCOM's additional used-car export requirements",
+        "href": "https://wms.mofcom.gov.cn/zcfb/wmzc/art/2025/art_fba9bd229a2b467b91b303bc05736612.html"
+      }
+    ]
+  },
+  {
+    "slug": "gwm-pickup-payload-towing-shipping",
+    "href": "/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
+    "topic": "GWM work loads and towing",
+    "title": "GWM Pickup Payload, Towing and Shipping Measurements",
+    "seoTitle": "GWM Poer Towing Capacity, Payload and Shipping Guide",
+    "description": "Match GWM Poer and Fengjun 5 pickups to cargo, trailers and shipping plans. Check usable payload, bed dimensions, tow equipment and container clearances.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "image": "ports",
+    "intro": [
+      [
+        "For GWM Poer towing capacity, use the limit documented for the exact truck you're buying, then check it against your loaded trailer and coupling. For cargo, measure the finished bed and work out what's left to carry once the crew, tools and accessories are aboard, within both vehicle and axle limits. For freight, the carrier needs the dimensions in the vehicle's transport condition, not a catalogue length. We'd hold release until you have a working load sheet, a truck-and-trailer assessment and an accepted loading plan. Each should name the quoted version and, once allocated, the VIN."
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "Which load does the pickup have to carry?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Two loads should go on the brief: the one you carry on a normal day and the heaviest one you plan to carry. A driver with tools is one case. Four occupants, a canopy, service equipment and a loaded trailer are another. On that trip the bed might look empty from the kerb even though the truck has little weight to spare."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The load sheet should show who rides in the cab, how much the tools and consumables weigh and how big the cargo is once packed. A permanent canopy goes on every run; a removable toolbox goes on the jobs that need it. If a pallet, packaging or loading gear travels with the cargo, it counts too. That distinction gives you an option if you're over: change what travels on the busiest run rather than buying a bigger pickup for every shift."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "We would send suppliers the same two loads. Otherwise one might quote for a driver and loose goods while another has allowed for four occupants and a fitted service body. You need to know which load the quoted version can carry before comparing prices for the two trucks."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which bed fits the loads you carry?",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": [
+              "Which bed dimensions affect loading?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "When you compare GWM Fengjun 5 cargo bed dimensions, start by matching the engine and body on the quote. The ",
+              {
+                "text": "2026 China-market Fengjun 5 page",
+                "href": "https://pickup.gwm.com.cn/car5-o.html"
+              },
+              " shows 1,380, 1,680 and 1,820 mm lengths across its displayed configurations. Those are factory options on the China page, not three lengths to assume are available for any one trim. Our ",
+              {
+                "text": "Fengjun 5 listing",
+                "href": "/new-cars/gwm/fengjun-5/"
+              },
+              " gives you version descriptions to put on a request for measurements."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Your load drawing should use the length, width and height of the packed cargo. On the truck you want the usable floor length with the tailgate closed, the narrowest width between wheel housings, the upper width, the tailgate opening and the clearance under a cover. A crate that fits the upper width can get stuck at floor level. Photos with both ends of the tape in view give your loading crew a measurement they can check."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "How the cargo goes in is just as important as where it sits. A forklift needs an approach that hand-loading doesn't, and tall equipment has to clear the canopy opening on the way in. Even a pallet that fits flat on the floor needs enough room to reach the restraint points. If you can only fit a load diagonally, a sketch showing the wheel housings and restraints is worth doing before you order."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "When is a longer bed worth the space?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "For a GWM Poer long bed vs standard bed comparison, choose the shortest body that takes the loads you carry regularly and gives you room to secure them. If the longer body is the only one that works, check the overall length, wheelbase, turning space and parking at your busiest site. The ",
+              {
+                "text": "China-market commercial Poer page",
+                "href": "https://pickup.gwm.com.cn/syp.html"
+              },
+              " advertises a 1,760 × 1,520 × 540 mm bed; you still need the finished measurements for the trim on your quote."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Suppose you have a 1,650 mm crate and two candidate beds with 1,500 mm and 1,760 mm of nominal closed length. The crate won't go in lengthwise on the shorter bed; the longer one leaves 110 mm before any allowance for uneven packaging, liner or securing hardware. The shorter figure is hypothetical, not a standard-bed specification. Clearance on paper doesn't settle restraints or whether you can travel with the tailgate open."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "If the regular load already fits, the shorter body is the better choice for tight yards. If the load fits but is too heavy, more bed length isn't the fix. Two bodies with different lengths have to be checked against their own weight and axle limits."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How much payload is left for goods?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "For GWM Fengjun 5 payload, you need the quoted vehicle's maximum loaded mass and its axle ratings, together with the mass it starts the shift at. An overseas Wingle number isn't a substitute. Gross vehicle mass (GVM) is a limit; the kerb or unladen mass on a spec sheet depends on what's included, such as the driver, fuel or standard equipment. A measured starting weight with those items identified is easier to use than a number with no weighing condition attached."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The ",
+              {
+                "text": "Queensland Government's towing guidance",
+                "href": "https://www.qld.gov.au/transport/vehicle-safety/towing/towing-vehicles-and-trailers"
+              },
+              " counts people, equipment and modifications when you work out the load. Queensland's rules are local, but the same inventory helps your fleet avoid double-counting the fuel or forgetting an installed canopy. A trailer adds another load on the truck through the coupling, even if there's nothing new in the bed."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "What is left on a hypothetical 3,200 kg pickup?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Example figures only, not a GWM rating. The pickup has a 3,200 kg GVM and weighs 2,200 kg with operating fuel and standard equipment, without occupants. The towbar in the table is extra only if it wasn't on the truck when that starting weight was measured."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "What you add to the weighed truck"
+              ],
+              [
+                "Assumed mass"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Four occupants, including the driver"
+                ],
+                [
+                  "320 kg"
+                ]
+              ],
+              [
+                [
+                  "Canopy and permanently installed equipment"
+                ],
+                [
+                  "150 kg"
+                ]
+              ],
+              [
+                [
+                  "Tools and supplies"
+                ],
+                [
+                  "100 kg"
+                ]
+              ],
+              [
+                [
+                  "Towbar assembly, if not already weighed"
+                ],
+                [
+                  "30 kg"
+                ]
+              ],
+              [
+                [
+                  "Trailer's imposed vertical coupling load"
+                ],
+                [
+                  "200 kg"
+                ]
+              ],
+              [
+                [
+                  "Total added before goods"
+                ],
+                [
+                  "800 kg"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "At GVM you have ",
+              {
+                "text": "3,200 − 2,200 − 800 = 200 kg",
+                "bold": true
+              },
+              " left for goods by total weight. With the trailer detached, you have 400 kg under the same assumptions. So a 1,000 kg gap between the bare working baseline and GVM is nowhere near 1,000 kg of cargo once the crew, tools and trailer are in the picture."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Even the remaining 200 kg is only the total-weight allowance. A rear-heavy bed load can put the rear axle over its rating while the truck is still under GVM. Your fleet technician needs axle weights in the planned operating condition, not a single total from the scale. Unused front-axle capacity can't be borrowed to cover an overloaded rear axle."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "If you're close to the limit on a routine trip, allow for the way a real load varies. If the truck is already over, move goods or tools to another vehicle, reduce unnecessary fixed equipment, arrange crew transport differently or pick a more suitable truck. A bigger bed alone won't change the result."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What is the GWM Poer towing capacity for the quoted version?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "The ",
+              {
+                "text": "China commercial Poer page",
+                "href": "https://pickup.gwm.com.cn/syp.html"
+              },
+              " advertises China-market towing qualifications of 2.5 tonnes for its 2.0T models and 3 tonnes for its 2.4T models. The ",
+              {
+                "text": "Australian Cannon brochure",
+                "href": "https://assets.gwmanz.com/f/256395/x/2d4e490dc2/gwma0444-cannon-brochure-au-20261119.pdf"
+              },
+              " lists 3,200 kg braked towing for the Australian 2.0TD Premium dual cab and 3,500 kg for the Australian 2.4TD Lux dual cab, subject to equipment and local rules. These are different market examples. Neither source authorizes your China export to tow that load on the road at destination."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "For the truck on your quote, you need the braked and unbraked ratings, the maximum vertical coupling load and the gross combination mass (GCM) limit. For the trailer, you need its loaded weight, its own ratings and the braking system. The lowest applicable limit wins, and axle or tyre capacity can rule out a load that fits within GVM and GCM. If you're missing a rating or the destination limits, the trailer assignment waits."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "How do you weigh the combination without double-counting ball load?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "GCM is the documented upper limit, not a scale reading. The ",
+              {
+                "text": "Queensland vehicle mass definitions",
+                "href": "https://www.tmr.qld.gov.au/business-industry/accreditations/heavy-vehicle-registration-assessment-scheme/information-sheets/finding-vehicle-details"
+              },
+              " distinguish the trailer's total rated mass from what its axles are rated to carry when coupled. In a weight calculation the coupling load is transferred to the pickup, not added to the total twice."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "In a separate hypothetical example, the ready-to-work pickup weighs 2,800 kg uncoupled. The loaded trailer weighs 2,500 kg and puts 250 kg onto the pickup. Uncoupled, the total is ",
+              {
+                "text": "2,800 + 2,500 = 5,300 kg",
+                "bold": true
+              },
+              ". Coupled, you get the same answer: ",
+              {
+                "text": "3,050 kg",
+                "bold": true
+              },
+              " on the pickup plus ",
+              {
+                "text": "2,250 kg",
+                "bold": true
+              },
+              " on the trailer axles. You still count the 250 kg when checking the loaded pickup and the vertical capacity of the coupling."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Suppose that truck has a 3,200 kg GVM, a 5,500 kg GCM, a 2,500 kg braked-trailer limit and enough coupling capacity. Those weights pass those limits on paper; the axle, tyre, equipment and local checks still have to pass. Another 250 kg of goods pushes the pickup to 3,300 kg and the combination to 5,550 kg. Both are over, even though the trailer still weighs the same 2,500 kg."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Will the hitch, brakes and electrics match your trailer?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "To check GWM Poer tow hitch compatibility, have the installer match the towbar application and mounting instructions to the vehicle. You'll need the installed assembly's trailer-mass and vertical-load ratings, plus the identification of its receiver, removable tongue, ball or other coupling parts. The ",
+              {
+                "text": "Queensland towing equipment guidance",
+                "href": "https://www.qld.gov.au/transport/vehicle-safety/towing/towing-equipment"
+              },
+              " is an example of checks on rating, fitting and chain attachments; your own destination sets the rules for the pairing."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Two parts joining isn't enough. The ball or coupling size, latch and permitted movement have to match. If your trailer needs an electric brake controller or a breakaway system, the installer needs to match the vehicle installation to it and check the plug's pin functions and power requirements. An adapter that makes the lights come on isn't proof that the brakes will work or that the hitch can take the load."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The acceptance check should cover lights, brakes, cable routing, full coupling engagement and required safety devices. The installer should assess the complete rig before you hand it to a driver. If you swap trailers between sites, keep the accepted truck-and-trailer pairings with the dispatch paperwork. Two trailers may look alike empty and carry very different loads on the job."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What dimensions should you give the carrier?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "For GWM Poer shipping dimensions, we use the figures on ",
+              {
+                "text": "our Poer page",
+                "href": "/new-cars/gwm/poer/"
+              },
+              " only for an early estimate: it lists 5,653 × 1,883 × 1,882 mm for the 2026 2.0T Commercial Diesel Automatic 4WD Mountain. The final booking needs the measured dimensions in the vehicle's transport condition. A towbar or roof rack fitted after purchase changes what the loader sees, regardless of what's printed on the quote."
+            ]
+          },
+          {
+            "type": "table",
+            "headings": [
+              [
+                "What to measure after fitting equipment"
+              ],
+              [
+                "Why the carrier needs it"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "Overall length, including fixed projections"
+                ],
+                [
+                  "Floor space and clearance between trucks"
+                ]
+              ],
+              [
+                [
+                  "Maximum width and mirror position"
+                ],
+                [
+                  "Door entry and side clearance"
+                ]
+              ],
+              [
+                [
+                  "Maximum height as presented for shipment"
+                ],
+                [
+                  "Door, roof and ramp clearance"
+                ]
+              ],
+              [
+                [
+                  "Actual vehicle mass and fuel condition"
+                ],
+                [
+                  "Booking and handling requirements"
+                ]
+              ],
+              [
+                [
+                  "Ground clearance and low projections"
+                ],
+                [
+                  "Ramps and transitions"
+                ]
+              ],
+              [
+                [
+                  "Approved securing locations"
+                ],
+                [
+                  "Restraint plan"
+                ]
+              ],
+              [
+                [
+                  "Loose equipment and packaging"
+                ],
+                [
+                  "Cargo list and where those items travel"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Your transport quote should say whether the canopy, roof rack, towbar and any rear-mounted equipment stay on. If a rack comes off, agree who removes it, how it travels and who reinstalls it before pricing a shipment at the lower height. The carrier needs photos of the exterior, fitted equipment and condition against each VIN. If the seller changes a truck or fits a different accessory, update the dimensions before loading day."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Can your pickups share a container?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "For an early check on GWM pickup container loading, ",
+              {
+                "text": "Hapag-Lloyd's 40-foot high-cube example",
+                "href": "https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container/40-standard-high-cube.html"
+              },
+              " gives 12,032 mm inside length and a 2,340 × 2,597 mm door opening. The carrier notes that equipment dimensions vary. Two trucks at 5,653 mm each add up to 11,306 mm, leaving 726 mm on paper. That's a reason to ask for a loading plan, not to book two spaces."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Those 726 mm say nothing about access to lashings, gaps, projections or clearance on the ramp. Nor does the difference between nominal body and door widths tell you how much room the loader has when steering the truck through the doorway. The loading provider needs the actual container and must show the entry, orientation, working clearances, restraint gear and unload method at destination. If the plan needs special racks or removal of equipment, agree who provides the engineered method and who does the handling before you book."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The ",
+              {
+                "text": "IMO's CTU Code",
+                "href": "https://www.imo.org/en/ourwork/safety/pages/ctu-code.aspx"
+              },
+              " is a non-mandatory global code of practice for packing and securing cargo transport units. It helps the loading provider frame the job; it doesn't certify your truck or give you a truck count. You want a dimensioned plan accepted for the actual shipment."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What must be ready before you release the truck?",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": [
+              "Your fleet technician needs the load drawing, measured working weights, vehicle and trailer ratings and hitch assessment for the quoted version and VIN. Your carrier needs its transport dimensions and an accepted loading arrangement. If either finds a mismatch, name who will fix it before release. Once you have the vehicle measurements and destination, our ",
+              {
+                "text": "shipping and delivery information",
+                "href": "/export-services/shipping-support/"
+              },
+              " sets out what we need for a route-specific discussion."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Frequently Asked Questions",
+        "blocks": [
+          {
+            "type": "heading",
+            "text": [
+              "Does a longer GWM pickup bed provide more payload?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No, not by itself. You gain floor length, while the vehicle's weight and axle ratings still govern the load. A crate that fits a longer bed can still put too much weight over the rear axle. You need the mass documents for that body and measurements of the finished bed with its liner, canopy or fixed equipment, including room to fit restraints."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Can I use a Wingle 5 payload figure for a Fengjun 5 from China?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "Only if your supplier and technical reviewer show that it applies to the exact vehicle and approval. A Wingle brochure from overseas might describe a different body or running gear. Match the Chinese model designation, VIN, body and mass paperwork first; then account for your own people, tools and fitted equipment to work out how much you can carry."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Does a towbar rated for 3,500 kg allow a Poer to tow that much?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. A stronger towbar doesn't raise the documented GWM Poer towing capacity, GVM, GCM or axle ratings. The trailer and the installed hardware have their own limits, including vertical coupling load. Your installer still needs to verify the mounting and brake setup. If the pickup's towing rating is lower, that's the maximum before you account for other limits and destination rules."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Which dimensions should I send for a GWM Poer shipping quotation?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "The key figures are overall length, maximum width with mirror position stated, height and actual mass in the agreed shipping condition. You'll also need to identify projections, accessories, loose parts and whether the truck can be driven during handling. Give the carrier the version and VIN when available. Use the brochure to budget early, then measure the actual truck for the booking and loading plan."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": [
+              "Can two pickups be confirmed for a container using their lengths alone?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": [
+              "No. Length is only an early screen. The actual container has to admit the pickups through its door and along the loading path, with space for the crew, their equipment and restraints and a way to unload. The responsible loading provider should accept a dimensioned plan for the specific trucks. A change of accessories or truck version means revisiting that plan."
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "2026 China-market Fengjun 5 page",
+        "href": "https://pickup.gwm.com.cn/car5-o.html"
+      },
+      {
+        "label": "China commercial Poer page",
+        "href": "https://pickup.gwm.com.cn/syp.html"
+      },
+      {
+        "label": "Queensland Government's towing guidance",
+        "href": "https://www.qld.gov.au/transport/vehicle-safety/towing/towing-vehicles-and-trailers"
+      },
+      {
+        "label": "Australian Cannon brochure",
+        "href": "https://assets.gwmanz.com/f/256395/x/2d4e490dc2/gwma0444-cannon-brochure-au-20261119.pdf"
+      },
+      {
+        "label": "Queensland vehicle mass definitions",
+        "href": "https://www.tmr.qld.gov.au/business-industry/accreditations/heavy-vehicle-registration-assessment-scheme/information-sheets/finding-vehicle-details"
+      },
+      {
+        "label": "Queensland towing equipment guidance",
+        "href": "https://www.qld.gov.au/transport/vehicle-safety/towing/towing-equipment"
+      },
+      {
+        "label": "Hapag-Lloyd's 40-foot high-cube example",
+        "href": "https://www.hapag-lloyd.com/en/services-information/cargo-fleet/container/40-standard-high-cube.html"
+      },
+      {
+        "label": "IMO's CTU Code",
+        "href": "https://www.imo.org/en/ourwork/safety/pages/ctu-code.aspx"
       }
     ]
   }
