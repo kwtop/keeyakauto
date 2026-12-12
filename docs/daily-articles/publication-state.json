@@ -593,6 +593,98 @@
         "https://keeyakauto.com/export-services/buying-guide/gwm-pickup-payload-towing-shipping/",
         "https://keeyakauto.com/es/export-services/buying-guide/gwm-pickup-payload-towing-shipping/"
       ]
+    },
+    {
+      "sourceId": "10 SUVs from China/10_02_compact_vs_midsize_suv.md",
+      "topic": "Family SUV seats and luggage fit",
+      "title": "Choosing Five and Seven Seat SUVs from China for Family Stock",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/10 SUVs from China/10_02_compact_vs_midsize_suv.md",
+      "sourceSha256": "9e975c049da2f4a35e6b2b97e3c8ba7e7effa222a20d4b79a997299c5f88c461",
+      "sourceTopic": "10 SUVs from China",
+      "slug": "five-seat-seven-seat-suvs-china",
+      "href": "/guides/comparisons/five-seat-seven-seat-suvs-china/",
+      "image": "inspection",
+      "action": "update",
+      "seoTitle": "SUVs from China: Family Space, Seats and Safety Guide",
+      "description": "Compare compact and midsize SUVs from China for family stock. Verify five or seven seats, boot space, parking dimensions and trim-specific safety equipment.",
+      "status": "published",
+      "publishedOn": "2026-12-12",
+      "publishedAt": "2026-12-12T02:40:55.895901Z",
+      "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+      "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/five-seat-seven-seat-suvs-china/",
+        "https://keeyakauto.com/es/guides/comparisons/five-seat-seven-seat-suvs-china/"
+      ]
+    },
+    {
+      "sourceId": "19 Toyota Cars from China/19_03_toyota_overseas_support_draft.md",
+      "topic": "Toyota overseas parts and repair support",
+      "title": "Toyota Cars from China: Overseas Parts, Warranty and Support",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/19 Toyota Cars from China/19_03_toyota_overseas_support_draft.md",
+      "sourceSha256": "95e45e14268280360c73451ec89e6b1ff0756d5a6c1cc04ce3240b560f95ac4d",
+      "sourceTopic": "19 Toyota Cars from China",
+      "slug": "china-market-toyota-overseas-compatibility",
+      "href": "/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+      "image": "documents",
+      "action": "new",
+      "seoTitle": "Toyota China Imports: Parts, Warranty and Support",
+      "description": "Plan VIN-based parts and repairs for China-market Toyotas. Check warranty scope, charging evidence and delivered software before making an overseas sales promise.",
+      "status": "published",
+      "publishedOn": "2026-12-12",
+      "publishedAt": "2026-12-12T02:40:55.895901Z",
+      "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+      "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+        "https://keeyakauto.com/es/export-services/buying-guide/china-market-toyota-overseas-compatibility/"
+      ]
+    },
+    {
+      "sourceId": "23 Chery Cars/23_01_chery_export_procurement.md",
+      "topic": "Chery batch sourcing and quote approval",
+      "title": "Chery Cars from China: Suppliers, Export Quotes and Fleet Orders",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/23 Chery Cars/23_01_chery_export_procurement.md",
+      "sourceSha256": "07302c7797d0c12215f1dbcb5284584c2341f25a99a9a215830ac19044a002b1",
+      "sourceTopic": "23 Chery Cars",
+      "slug": "chery-cars-export-procurement",
+      "href": "/export-services/buying-guide/chery-cars-export-procurement/",
+      "image": "quote",
+      "action": "new",
+      "seoTitle": "Chery Cars from China: Export Quotes and Fleet Orders",
+      "description": "Compare Chery suppliers, Tiggo 8 export costs and matching fleet specifications. Check vehicle documents and destination requirements before ordering.",
+      "status": "published",
+      "publishedOn": "2026-12-12",
+      "publishedAt": "2026-12-12T02:40:55.895901Z",
+      "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+      "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/chery-cars-export-procurement/",
+        "https://keeyakauto.com/es/export-services/buying-guide/chery-cars-export-procurement/"
+      ]
+    },
+    {
+      "sourceId": "27 MG Cars/27_02_mg4_china_version_charging_range.md",
+      "topic": "MG4 market versions and charging budgets",
+      "title": "MG4 China vs Export Versions: Batteries and Charging Plans",
+      "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/27 MG Cars/27_02_mg4_china_version_charging_range.md",
+      "sourceSha256": "54e00fd423629c9f1c1fd1157c6deaed2fe7db7c4d107904ec5bb35b169b2d31",
+      "sourceTopic": "27 MG Cars",
+      "slug": "mg4-china-version-charging-range",
+      "href": "/export-services/buying-guide/mg4-china-version-charging-range/",
+      "image": "charging",
+      "action": "new",
+      "seoTitle": "MG4 China vs Export Versions: Battery and Charging Plans",
+      "description": "Compare China-market MG4 generations, battery and range figures. Plan route energy and recharge time, with VIN-specific charging compatibility still to verify.",
+      "status": "published",
+      "publishedOn": "2026-12-12",
+      "publishedAt": "2026-12-12T02:40:55.895901Z",
+      "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+      "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/mg4-china-version-charging-range/",
+        "https://keeyakauto.com/es/export-services/buying-guide/mg4-china-version-charging-range/"
+      ]
     }
   ],
   "batches": [
@@ -1652,7 +1744,7 @@
     },
     {
       "date": "2026-12-12",
-      "status": "validated_ready_for_github",
+      "status": "complete",
       "selectedAt": "2026-12-12T02:14:21.887Z",
       "articles": [
         {
@@ -1667,7 +1759,16 @@
           "image": "inspection",
           "action": "update",
           "seoTitle": "SUVs from China: Family Space, Seats and Safety Guide",
-          "description": "Compare compact and midsize SUVs from China for family stock. Verify five or seven seats, boot space, parking dimensions and trim-specific safety equipment."
+          "description": "Compare compact and midsize SUVs from China for family stock. Verify five or seven seats, boot space, parking dimensions and trim-specific safety equipment.",
+          "status": "published",
+          "publishedOn": "2026-12-12",
+          "publishedAt": "2026-12-12T02:40:55.895901Z",
+          "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+          "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f",
+          "urls": [
+            "https://keeyakauto.com/guides/comparisons/five-seat-seven-seat-suvs-china/",
+            "https://keeyakauto.com/es/guides/comparisons/five-seat-seven-seat-suvs-china/"
+          ]
         },
         {
           "sourceId": "19 Toyota Cars from China/19_03_toyota_overseas_support_draft.md",
@@ -1681,7 +1782,16 @@
           "image": "documents",
           "action": "new",
           "seoTitle": "Toyota China Imports: Parts, Warranty and Support",
-          "description": "Plan VIN-based parts and repairs for China-market Toyotas. Check warranty scope, charging evidence and delivered software before making an overseas sales promise."
+          "description": "Plan VIN-based parts and repairs for China-market Toyotas. Check warranty scope, charging evidence and delivered software before making an overseas sales promise.",
+          "status": "published",
+          "publishedOn": "2026-12-12",
+          "publishedAt": "2026-12-12T02:40:55.895901Z",
+          "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+          "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+            "https://keeyakauto.com/es/export-services/buying-guide/china-market-toyota-overseas-compatibility/"
+          ]
         },
         {
           "sourceId": "23 Chery Cars/23_01_chery_export_procurement.md",
@@ -1695,7 +1805,16 @@
           "image": "quote",
           "action": "new",
           "seoTitle": "Chery Cars from China: Export Quotes and Fleet Orders",
-          "description": "Compare Chery suppliers, Tiggo 8 export costs and matching fleet specifications. Check vehicle documents and destination requirements before ordering."
+          "description": "Compare Chery suppliers, Tiggo 8 export costs and matching fleet specifications. Check vehicle documents and destination requirements before ordering.",
+          "status": "published",
+          "publishedOn": "2026-12-12",
+          "publishedAt": "2026-12-12T02:40:55.895901Z",
+          "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+          "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/chery-cars-export-procurement/",
+            "https://keeyakauto.com/es/export-services/buying-guide/chery-cars-export-procurement/"
+          ]
         },
         {
           "sourceId": "27 MG Cars/27_02_mg4_china_version_charging_range.md",
@@ -1709,7 +1828,16 @@
           "image": "charging",
           "action": "new",
           "seoTitle": "MG4 China vs Export Versions: Battery and Charging Plans",
-          "description": "Compare China-market MG4 generations, battery and range figures. Plan route energy and recharge time, with VIN-specific charging compatibility still to verify."
+          "description": "Compare China-market MG4 generations, battery and range figures. Plan route energy and recharge time, with VIN-specific charging compatibility still to verify.",
+          "status": "published",
+          "publishedOn": "2026-12-12",
+          "publishedAt": "2026-12-12T02:40:55.895901Z",
+          "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+          "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f",
+          "urls": [
+            "https://keeyakauto.com/export-services/buying-guide/mg4-china-version-charging-range/",
+            "https://keeyakauto.com/es/export-services/buying-guide/mg4-china-version-charging-range/"
+          ]
         }
       ],
       "report": "runs/2026-12-12.md",
@@ -1726,7 +1854,57 @@
         "checkHints": 123,
         "seoTestsPassed": 9,
         "withdrawnTestsPassed": 2
-      }
+      },
+      "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f",
+      "github": {
+        "remoteMain": "1ea46433777499c495d5560da7f1dff79173039f",
+        "verifiedAt": "2026-12-12T02:40:02.290Z",
+        "record": "runs/2026-12-12/github-code.json",
+        "repository": "https://github.com/kwtop/keeyakauto.git",
+        "branch": "main",
+        "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f",
+        "remoteVerified": true
+      },
+      "freeze": "D:/keeyak/keeyakauto/checkpoints/cloudflare-keeyakauto-20261212-daily-articles",
+      "deployment": {
+        "id": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+        "url": "https://6222f824.keeyakauto.pages.dev",
+        "status": "success",
+        "environment": "production",
+        "createdOn": "2026-12-12T02:40:55.895901Z",
+        "previous": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+        "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+        "unchangedRuntimeBindings": true
+      },
+      "withdrawalVerification": {
+        "localeUrls": 40,
+        "allHtmlAndMarkdown404": true,
+        "verifiedAt": "2026-12-12T02:41:27.433Z"
+      },
+      "publishedAt": "2026-12-12T02:40:55.895901Z",
+      "gsc": {
+        "confirmedRequests": 8,
+        "sitemap": {
+          "submittedAt": "2026-12-12T02:43:32.170Z",
+          "account": "keeyaktech@gmail.com",
+          "property": "sc-domain:keeyakauto.com",
+          "url": "https://keeyakauto.com/sitemap.xml",
+          "sha256": "193f496e58c0a6a19df45c6fe46b8f3586b55e594e00e1630616ed62089879c3",
+          "canonicalUrls": 588,
+          "receipt": "Sitemap submitted successfully",
+          "submitted": "Dec 12, 2026",
+          "lastRead": "Dec 12, 2026",
+          "gscStatus": "Success",
+          "discoveredPages": 588,
+          "discoveredVideos": 0,
+          "status": "submitted-success",
+          "observation": "Visible success dialog followed by sitemap table showing Dec12 submitted/last read, Success,588 pages and0 videos."
+        },
+        "remaining": 0,
+        "indexedSkipped": 0,
+        "actualIndexingNotGuaranteed": true
+      },
+      "completedAt": "2026-12-12T02:52:29.966Z"
     }
   ],
   "pendingGsc": [],
@@ -1842,6 +2020,22 @@
     {
       "topic": "25 GWM Pickups",
       "lastPublishedOn": "2026-12-11"
+    },
+    {
+      "topic": "10 SUVs from China",
+      "lastPublishedOn": "2026-12-12"
+    },
+    {
+      "topic": "19 Toyota Cars from China",
+      "lastPublishedOn": "2026-12-12"
+    },
+    {
+      "topic": "23 Chery Cars",
+      "lastPublishedOn": "2026-12-12"
+    },
+    {
+      "topic": "27 MG Cars",
+      "lastPublishedOn": "2026-12-12"
     }
   ],
   "automationId": "keeyak-auto-4-gsc",

@@ -1,0 +1,112 @@
+{
+  "verifiedAt": "2026-12-12T02:41:47.499Z",
+  "deployment": {
+    "id": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+    "url": "https://6222f824.keeyakauto.pages.dev",
+    "status": "success",
+    "environment": "production",
+    "createdOn": "2026-12-12T02:40:55.895901Z",
+    "previous": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+    "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+    "unchangedRuntimeBindings": true
+  },
+  "sitemap": {
+    "status": 200,
+    "sha256": "193f496e58c0a6a19df45c6fe46b8f3586b55e594e00e1630616ed62089879c3",
+    "canonicalUrls": 588,
+    "en": 294,
+    "es": 294,
+    "removed": []
+  },
+  "pages": [
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/five-seat-seven-seat-suvs-china/",
+      "status": 200,
+      "articleTextSha256": "f2537d4e14851e8a1c518d6e525b40cd0c49e27d04481445189a6dd3f230f2b6",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/five-seat-seven-seat-suvs-china/",
+      "status": 200,
+      "articleTextSha256": "65552c2b8adbe1335bd39145c0a58fce6c42f3bc5e246fa84f37ee4e439bd1ff",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+      "status": 200,
+      "articleTextSha256": "c1317a13182435a797dd74a41239fdc69bc2ebe11461bae6bb5c4291bf53efc0",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+      "status": 200,
+      "articleTextSha256": "f474e3188918ac655d0d081ac50bb82b95bc183289a2c66934dc314e46331e60",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/chery-cars-export-procurement/",
+      "status": 200,
+      "articleTextSha256": "798a85c9ec4eb5f5c080c6b975223f21916e76778f24846810c69d5367d5fedf",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/chery-cars-export-procurement/",
+      "status": 200,
+      "articleTextSha256": "ddfb4f459a32b6c7e380269a35b0498bc9a3436c51b44e22e2d1200da02d121c",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/mg4-china-version-charging-range/",
+      "status": 200,
+      "articleTextSha256": "228d596a4464b6e4a0655d742be7bab664d4284b5dbf3af57bec24578b559fd7",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/mg4-china-version-charging-range/",
+      "status": 200,
+      "articleTextSha256": "453d098739cf3b3376c34b36f65b007699466aa7b7fe7cf41e459104da108284",
+      "canonical": "pass",
+      "hreflang": "pass",
+      "schema": "pass",
+      "markdown": "full-body-sha256-match",
+      "markdownConditionalStatus": 304,
+      "imageStatus": 200
+    }
+  ],
+  "collectionEntrances": "pass"
+}

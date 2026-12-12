@@ -1,0 +1,18 @@
+{
+  "verifiedAt": "2026-12-12T02:36:16.828Z",
+  "freeze": "D:\\keeyak\\keeyakauto\\checkpoints\\cloudflare-keeyakauto-20261212-daily-articles",
+  "workerSha256": "c42d9de77358d601993932eb27bee8e900ca0f9adaecea45161344292cdf4682",
+  "sitemapSha256": "193f496e58c0a6a19df45c6fe46b8f3586b55e594e00e1630616ed62089879c3",
+  "canonicalUrls": 588,
+  "withdrawnLocaleUrlsAbsent": 40,
+  "fullMarkdownRouting": true,
+  "productionBindingConfigNotUploaded": true,
+  "workerSyntax": "pass",
+  "nonpublicExcluded": [
+    "design",
+    "design-preview",
+    "_qa"
+  ],
+  "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f",
+  "remoteMain": "1ea46433777499c495d5560da7f1dff79173039f"
+}

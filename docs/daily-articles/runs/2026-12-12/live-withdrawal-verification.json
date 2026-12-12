@@ -1,0 +1,409 @@
+{
+  "verifiedAt": "2026-12-12T02:41:27.433Z",
+  "withdrawnArticles": 20,
+  "localeUrls": 40,
+  "requests": 80,
+  "all404": true,
+  "results": [
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/car-import-documents-checklist/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/car-import-documents-checklist/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/car-import-documents-checklist/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/car-import-documents-checklist/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/car-order-payment-and-changes/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/car-order-payment-and-changes/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/car-order-payment-and-changes/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/car-order-payment-and-changes/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/car-warranty-and-after-sales/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/car-warranty-and-after-sales/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/car-warranty-and-after-sales/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/car-warranty-and-after-sales/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/check-car-import-eligibility/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/check-car-import-eligibility/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/check-car-import-eligibility/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/compare-car-export-quotes/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/check-car-import-eligibility/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/compare-car-export-quotes/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/compare-car-export-quotes/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/compare-car-export-quotes/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/algeria/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/algeria/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/algeria/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/algeria/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/bolivia/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/bolivia/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/bolivia/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/bolivia/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/chile/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/chile/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/chile/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/chile/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/colombia/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/colombia/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/colombia/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/ecuador/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/colombia/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/ecuador/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/ecuador/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/ecuador/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/egypt/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/egypt/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/egypt/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/egypt/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/mexico/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/mexico/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/mexico/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/mexico/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/morocco/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/morocco/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/morocco/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/morocco/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/peru/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/peru/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/peru/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/peru/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/tunisia/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/tunisia/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/countries/tunisia/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/countries/tunisia/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/exw-fob-cif-car-shipping/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/exw-fob-cif-car-shipping/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/exw-fob-cif-car-shipping/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/exw-fob-cif-car-shipping/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/how-to-buy-cars-from-china/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/how-to-buy-cars-from-china/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/how-to-buy-cars-from-china/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/how-to-buy-cars-from-china/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/new-vs-used-cars/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/new-vs-used-cars/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/new-vs-used-cars/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/new-vs-used-cars/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/used-ev-battery-report/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/used-ev-battery-report/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/used-ev-battery-report/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/used-ev-battery-report/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/vehicle-arrival-checklist/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/vehicle-arrival-checklist/",
+      "accept": "text/html",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/vehicle-arrival-checklist/",
+      "accept": "text/markdown",
+      "status": 404
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/vehicle-arrival-checklist/",
+      "accept": "text/html",
+      "status": 404
+    }
+  ]
+}

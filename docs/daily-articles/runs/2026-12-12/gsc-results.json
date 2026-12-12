@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-12",
+  "account": "keeyaktech@gmail.com",
+  "property": "sc-domain:keeyakauto.com",
+  "dailyLimit": 10,
+  "confirmedRequests": [
+    "https://keeyakauto.com/guides/comparisons/five-seat-seven-seat-suvs-china/",
+    "https://keeyakauto.com/es/guides/comparisons/five-seat-seven-seat-suvs-china/",
+    "https://keeyakauto.com/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+    "https://keeyakauto.com/es/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+    "https://keeyakauto.com/export-services/buying-guide/chery-cars-export-procurement/",
+    "https://keeyakauto.com/es/export-services/buying-guide/chery-cars-export-procurement/",
+    "https://keeyakauto.com/export-services/buying-guide/mg4-china-version-charging-range/",
+    "https://keeyakauto.com/es/export-services/buying-guide/mg4-china-version-charging-range/"
+  ],
+  "sitemap": {
+    "submittedAt": "2026-12-12T02:43:32.170Z",
+    "account": "keeyaktech@gmail.com",
+    "property": "sc-domain:keeyakauto.com",
+    "url": "https://keeyakauto.com/sitemap.xml",
+    "sha256": "193f496e58c0a6a19df45c6fe46b8f3586b55e594e00e1630616ed62089879c3",
+    "canonicalUrls": 588,
+    "receipt": "Sitemap submitted successfully",
+    "submitted": "Dec 12, 2026",
+    "lastRead": "Dec 12, 2026",
+    "gscStatus": "Success",
+    "discoveredPages": 588,
+    "discoveredVideos": 0,
+    "status": "submitted-success",
+    "observation": "Visible success dialog followed by sitemap table showing Dec12 submitted/last read, Success,588 pages and0 videos."
+  },
+  "urls": [
+    {
+      "url": "https://keeyakauto.com/guides/comparisons/five-seat-seven-seat-suvs-china/",
+      "date": "2026-12-12",
+      "sourceId": "10 SUVs from China/10_02_compact_vs_midsize_suv.md",
+      "locale": "en",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-12T02:43:32.222Z",
+          "status": "pending",
+          "evidence": "Account and property verified; sitemap submission and reading succeeded with588 pages. URL inspection next."
+        },
+        {
+          "at": "2026-12-12T02:44:35.311Z",
+          "status": "requested",
+          "evidence": "Inspection: Discovered-currently not indexed. Fresh live test Dec12 10:44AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog and priority crawl queue message."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/guides/comparisons/five-seat-seven-seat-suvs-china/",
+      "date": "2026-12-12",
+      "sourceId": "10 SUVs from China/10_02_compact_vs_midsize_suv.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-12T02:45:49.069Z",
+          "status": "requested",
+          "evidence": "Inspection: URL unknown to Google. Fresh live test Dec12 10:45AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog and priority crawl queue message."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+      "date": "2026-12-12",
+      "sourceId": "19 Toyota Cars from China/19_03_toyota_overseas_support_draft.md",
+      "locale": "en",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-12T02:46:55.272Z",
+          "status": "requested",
+          "evidence": "Inspection: URL unknown to Google. Fresh live test Dec12 10:46AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog and priority crawl queue message."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+      "date": "2026-12-12",
+      "sourceId": "19 Toyota Cars from China/19_03_toyota_overseas_support_draft.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-12T02:47:52.312Z",
+          "status": "requested",
+          "evidence": "Inspection: URL unknown to Google. Fresh live test Dec12 10:47AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog and priority crawl queue message."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/chery-cars-export-procurement/",
+      "date": "2026-12-12",
+      "sourceId": "23 Chery Cars/23_01_chery_export_procurement.md",
+      "locale": "en",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-12T02:48:46.627Z",
+          "status": "requested",
+          "evidence": "Inspection: Discovered-currently not indexed. Fresh live test Dec12 10:48AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog and priority crawl queue message."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/chery-cars-export-procurement/",
+      "date": "2026-12-12",
+      "sourceId": "23 Chery Cars/23_01_chery_export_procurement.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-12T02:49:43.843Z",
+          "status": "requested",
+          "evidence": "Inspection: Discovered-currently not indexed. Fresh live test Dec12 10:49AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog and priority crawl queue message."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/export-services/buying-guide/mg4-china-version-charging-range/",
+      "date": "2026-12-12",
+      "sourceId": "27 MG Cars/27_02_mg4_china_version_charging_range.md",
+      "locale": "en",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-12T02:50:39.330Z",
+          "status": "requested",
+          "evidence": "Inspection: URL unknown to Google. Fresh live test Dec12 10:50AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog and priority crawl queue message."
+        }
+      ]
+    },
+    {
+      "url": "https://keeyakauto.com/es/export-services/buying-guide/mg4-china-version-charging-range/",
+      "date": "2026-12-12",
+      "sourceId": "27 MG Cars/27_02_mg4_china_version_charging_range.md",
+      "locale": "es-419",
+      "status": "requested",
+      "events": [
+        {
+          "at": "2026-12-12T02:51:35.084Z",
+          "status": "requested",
+          "evidence": "Inspection: Discovered-currently not indexed. Fresh live test Dec12 10:51AM: URL is available to Google; Page can be indexed. Visible Indexing requested dialog and priority crawl queue message."
+        }
+      ]
+    }
+  ],
+  "accountVerifiedAt": "2026-12-12T02:42:38.514Z",
+  "accountEvidence": "Wang Zhe (keeyaktech@gmail.com), selected keeyakauto.com, visible u/2 Search Console after selecting existing signed-in account. No credentials entered."
+}

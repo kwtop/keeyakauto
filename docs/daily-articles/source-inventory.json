@@ -629,7 +629,17 @@
       "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/10 SUVs from China/10_02_compact_vs_midsize_suv.md",
       "sourceSha256": "9e975c049da2f4a35e6b2b97e3c8ba7e7effa222a20d4b79a997299c5f88c461",
       "bodyStartMarker": "ARTICLE_BODY_START",
-      "publicationStatus": "unassessed"
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-12",
+      "publishedAt": "2026-12-12T02:40:55.895901Z",
+      "href": "/guides/comparisons/five-seat-seven-seat-suvs-china/",
+      "urls": [
+        "https://keeyakauto.com/guides/comparisons/five-seat-seven-seat-suvs-china/",
+        "https://keeyakauto.com/es/guides/comparisons/five-seat-seven-seat-suvs-china/"
+      ],
+      "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+      "publishedSourceSha256": "9e975c049da2f4a35e6b2b97e3c8ba7e7effa222a20d4b79a997299c5f88c461",
+      "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f"
     },
     {
       "sourceId": "10 SUVs from China/10_03_suv_powertrain_road_fit_and_inspection.md",
@@ -936,7 +946,17 @@
       "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/19 Toyota Cars from China/19_03_toyota_overseas_support_draft.md",
       "sourceSha256": "95e45e14268280360c73451ec89e6b1ff0756d5a6c1cc04ce3240b560f95ac4d",
       "bodyStartMarker": "ARTICLE_BODY_START",
-      "publicationStatus": "unassessed"
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-12",
+      "publishedAt": "2026-12-12T02:40:55.895901Z",
+      "href": "/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+        "https://keeyakauto.com/es/export-services/buying-guide/china-market-toyota-overseas-compatibility/"
+      ],
+      "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+      "publishedSourceSha256": "95e45e14268280360c73451ec89e6b1ff0756d5a6c1cc04ce3240b560f95ac4d",
+      "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f"
     },
     {
       "sourceId": "20 Volkswagen Cars from China/20_01_volkswagen_china_procurement.md",
@@ -1050,7 +1070,17 @@
       "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/23 Chery Cars/23_01_chery_export_procurement.md",
       "sourceSha256": "07302c7797d0c12215f1dbcb5284584c2341f25a99a9a215830ac19044a002b1",
       "bodyStartMarker": "ARTICLE_BODY_START",
-      "publicationStatus": "unassessed"
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-12",
+      "publishedAt": "2026-12-12T02:40:55.895901Z",
+      "href": "/export-services/buying-guide/chery-cars-export-procurement/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/chery-cars-export-procurement/",
+        "https://keeyakauto.com/es/export-services/buying-guide/chery-cars-export-procurement/"
+      ],
+      "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+      "publishedSourceSha256": "07302c7797d0c12215f1dbcb5284584c2341f25a99a9a215830ac19044a002b1",
+      "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f"
     },
     {
       "sourceId": "23 Chery Cars/23_02_chery_tiggo_size_seats_equipment.md",
@@ -1191,7 +1221,17 @@
       "sourcePath": "D:/关键词研究汇总/keeyakauto/文章/27 MG Cars/27_02_mg4_china_version_charging_range.md",
       "sourceSha256": "54e00fd423629c9f1c1fd1157c6deaed2fe7db7c4d107904ec5bb35b169b2d31",
       "bodyStartMarker": "ARTICLE_BODY_START",
-      "publicationStatus": "unassessed"
+      "publicationStatus": "published",
+      "publishedOn": "2026-12-12",
+      "publishedAt": "2026-12-12T02:40:55.895901Z",
+      "href": "/export-services/buying-guide/mg4-china-version-charging-range/",
+      "urls": [
+        "https://keeyakauto.com/export-services/buying-guide/mg4-china-version-charging-range/",
+        "https://keeyakauto.com/es/export-services/buying-guide/mg4-china-version-charging-range/"
+      ],
+      "deploymentId": "6222f824-7d50-440b-b4d2-7b93d0489c92",
+      "publishedSourceSha256": "54e00fd423629c9f1c1fd1157c6deaed2fe7db7c4d107904ec5bb35b169b2d31",
+      "codeCommit": "1ea46433777499c495d5560da7f1dff79173039f"
     },
     {
       "sourceId": "27 MG Cars/27_03_mg5_vs_mg7_china_specs.md",
@@ -1745,5 +1785,5 @@
       "reason": "editorial_reference"
     }
   ],
-  "lastPublicationReconciledAt": "2026-12-11T02:31:08.215Z"
+  "lastPublicationReconciledAt": "2026-12-12T02:42:38.517Z"
 }
