@@ -5,7 +5,7 @@ import {vehicleBuyingArticles} from './vehicleBuyingArticles';
 import {isWithdrawnGuideHref} from './guidePublication';
 
 export const buyingGuidePath = '/export-services/buying-guide/';
-export const buyingGuideUpdated = '2026-12-11';
+export const buyingGuideUpdated = '2026-12-12';
 export const buyingGuideInquiry = '/quote/?service=buying-guide';
 export const guideArticlePath = (slug: string) => buyingGuidePath + slug + '/';
 
@@ -40,6 +40,7 @@ const categories: GuideCategory[] = [
   {
     id: 'getting-started', name: 'Getting started', icon: 'car',
     entries: [
+      {slug: 'chery-cars-export-procurement', title: 'Chery Cars from China: Suppliers, Export Quotes and Fleet Orders', description: 'Compare supplier roles, matching fleet specifications and export costs for a Chery batch.'},
       {slug: 'jetour-suv-export-supplier', title: 'How to Source Jetour SUVs from China for a Dealer Order', description: 'Compare exact Jetour versions, mixed orders, export documents and written support terms.'},
       {slug: 'volkswagen-cars-china-procurement', title: 'Volkswagen Cars from China: A Procurement Guide for Importers', description: 'Specify Volkswagen versions, mixed-model order checks, import documents and support responsibilities.'},
       {slug: 'choose-car-sourcing-agent-china', title: 'How to choose a car sourcing agent in China', description: 'Compare responsibilities, service fees and contract terms for a vehicle sourcing appointment.'},
@@ -69,6 +70,8 @@ const categories: GuideCategory[] = [
   {
     id: 'vehicle-and-destination', name: 'Vehicle and destination', icon: 'globe',
     entries: [
+      {slug: 'china-market-toyota-overseas-compatibility', title: 'Toyota Cars from China: Overseas Parts, Warranty and Support', description: 'Plan VIN-based parts, repair responsibility, charging evidence and software handover.'},
+      {slug: 'mg4-china-version-charging-range', title: 'MG4 China vs Export Versions: Batteries and Charging Plans', description: 'Separate MG4 market versions and compare route energy with realistic charging windows.'},
       {slug: 'erev-vs-phev-long-trips', title: 'EREV vs PHEV: Long Trips and Low-Battery Performance', description: 'Check generator output, sustained route performance and fuel costs when battery charge is low.'},
       {slug: 'gwm-pickup-payload-towing-shipping', title: 'GWM Pickup Payload, Towing and Shipping Measurements', description: 'Match bed dimensions, working payload, towing limits and shipping measurements to the exact pickup.'},
       {slug: 'electric-car-fleet-range-battery-selection', title: 'Electric Cars for Fleet Use: Choosing Models from China', description: 'Match usable battery energy, range cycles and drivetrain versions to your fleet routes.'},

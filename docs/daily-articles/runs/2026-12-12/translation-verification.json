@@ -1,0 +1,43 @@
+{
+  "verifiedAt": "2026-12-12T02:25:52.151Z",
+  "locale": "es-419",
+  "rows": [
+    {
+      "slug": "five-seat-seven-seat-suvs-china",
+      "bodyTextCells": 132,
+      "enWords": 3663,
+      "esWords": 3766,
+      "paragraphStructure": "match",
+      "numericValuesPerTextCell": "exact-multiset-match",
+      "sourceAndInternalLinks": "same-order"
+    },
+    {
+      "slug": "china-market-toyota-overseas-compatibility",
+      "bodyTextCells": 74,
+      "enWords": 2528,
+      "esWords": 2501,
+      "paragraphStructure": "match",
+      "numericValuesPerTextCell": "exact-multiset-match",
+      "sourceAndInternalLinks": "same-order"
+    },
+    {
+      "slug": "chery-cars-export-procurement",
+      "bodyTextCells": 96,
+      "enWords": 2782,
+      "esWords": 2581,
+      "paragraphStructure": "match",
+      "numericValuesPerTextCell": "exact-multiset-match",
+      "sourceAndInternalLinks": "same-order"
+    },
+    {
+      "slug": "mg4-china-version-charging-range",
+      "bodyTextCells": 76,
+      "enWords": 2436,
+      "esWords": 2254,
+      "paragraphStructure": "match",
+      "numericValuesPerTextCell": "exact-multiset-match",
+      "sourceAndInternalLinks": "same-order"
+    }
+  ],
+  "diffs": []
+}

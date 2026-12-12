@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-12-12T02:35:45.467Z",
+  "project": "keeyakauto",
+  "branch": "main",
+  "source": null,
+  "productionDeployment": "2d753a04-c115-4451-8cd8-ba1f51439b94",
+  "productionConfigSha256": "49624f124f02c107ef59e684140eb4a1b6e9f37108dede3a99c62aa76c9424da",
+  "gitAutoDeploy": false
+}

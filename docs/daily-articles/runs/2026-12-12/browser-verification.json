@@ -1,0 +1,157 @@
+{
+  "verifiedAt": "2026-12-12T02:33:42.083Z",
+  "tool": "cua_repl IAB",
+  "views": [
+    {
+      "route": "/guides/comparisons/five-seat-seven-seat-suvs-china/",
+      "lang": "en",
+      "width": 1280,
+      "documentScrollWidth": 1265,
+      "articleTextLength": 24162,
+      "tables": 3,
+      "imageLoaded": true
+    },
+    {
+      "route": "/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+      "lang": "en",
+      "width": 1280,
+      "documentScrollWidth": 1265,
+      "articleTextLength": 16034,
+      "tables": 2,
+      "imageLoaded": true
+    },
+    {
+      "route": "/export-services/buying-guide/chery-cars-export-procurement/",
+      "lang": "en",
+      "width": 1280,
+      "documentScrollWidth": 1265,
+      "articleTextLength": 17440,
+      "tables": 2,
+      "imageLoaded": true
+    },
+    {
+      "route": "/export-services/buying-guide/mg4-china-version-charging-range/",
+      "lang": "en",
+      "width": 1280,
+      "documentScrollWidth": 1265,
+      "articleTextLength": 14717,
+      "tables": 3,
+      "imageLoaded": true
+    },
+    {
+      "route": "/es/guides/comparisons/five-seat-seven-seat-suvs-china/",
+      "lang": "es-419",
+      "width": 1280,
+      "documentScrollWidth": 1265,
+      "articleTextLength": 24777,
+      "tables": 3,
+      "imageLoaded": true
+    },
+    {
+      "route": "/es/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+      "lang": "es-419",
+      "width": 1280,
+      "documentScrollWidth": 1265,
+      "articleTextLength": 16649,
+      "tables": 2,
+      "imageLoaded": true
+    },
+    {
+      "route": "/es/export-services/buying-guide/chery-cars-export-procurement/",
+      "lang": "es-419",
+      "width": 1280,
+      "documentScrollWidth": 1265,
+      "articleTextLength": 16910,
+      "tables": 2,
+      "imageLoaded": true
+    },
+    {
+      "route": "/es/export-services/buying-guide/mg4-china-version-charging-range/",
+      "lang": "es-419",
+      "width": 1280,
+      "documentScrollWidth": 1265,
+      "articleTextLength": 14206,
+      "tables": 3,
+      "imageLoaded": true
+    },
+    {
+      "route": "/guides/comparisons/five-seat-seven-seat-suvs-china/",
+      "lang": "en",
+      "width": 390,
+      "documentScrollWidth": 375,
+      "articleTextLength": 24162,
+      "tables": 3,
+      "imageLoaded": true
+    },
+    {
+      "route": "/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+      "lang": "en",
+      "width": 390,
+      "documentScrollWidth": 375,
+      "articleTextLength": 16034,
+      "tables": 2,
+      "imageLoaded": true
+    },
+    {
+      "route": "/export-services/buying-guide/chery-cars-export-procurement/",
+      "lang": "en",
+      "width": 390,
+      "documentScrollWidth": 375,
+      "articleTextLength": 17440,
+      "tables": 2,
+      "imageLoaded": true
+    },
+    {
+      "route": "/export-services/buying-guide/mg4-china-version-charging-range/",
+      "lang": "en",
+      "width": 390,
+      "documentScrollWidth": 375,
+      "articleTextLength": 14717,
+      "tables": 3,
+      "imageLoaded": true
+    },
+    {
+      "route": "/es/guides/comparisons/five-seat-seven-seat-suvs-china/",
+      "lang": "es-419",
+      "width": 390,
+      "documentScrollWidth": 375,
+      "articleTextLength": 24777,
+      "tables": 3,
+      "imageLoaded": true
+    },
+    {
+      "route": "/es/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+      "lang": "es-419",
+      "width": 390,
+      "documentScrollWidth": 375,
+      "articleTextLength": 16649,
+      "tables": 2,
+      "imageLoaded": true
+    },
+    {
+      "route": "/es/export-services/buying-guide/chery-cars-export-procurement/",
+      "lang": "es-419",
+      "width": 390,
+      "documentScrollWidth": 375,
+      "articleTextLength": 16910,
+      "tables": 2,
+      "imageLoaded": true
+    },
+    {
+      "route": "/es/export-services/buying-guide/mg4-china-version-charging-range/",
+      "lang": "es-419",
+      "width": 390,
+      "documentScrollWidth": 375,
+      "articleTextLength": 14206,
+      "tables": 3,
+      "imageLoaded": true
+    }
+  ],
+  "visualChecks": [
+    "Spanish MG4 mobile lead and stacked comparison table inspected",
+    "Spanish Chery desktop lead and image inspected",
+    "English desktop and mobile checked before final Spanish sync"
+  ],
+  "allImagesLoaded": true,
+  "noHorizontalOverflow": true
+}

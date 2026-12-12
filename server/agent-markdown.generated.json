@@ -192,10 +192,10 @@
     "tokens": 2200
   },
   "/es/export-services/buying-guide/": {
-    "asset": "/_agent-markdown/80ea92655a5502d699082d921083a6dc9a23cc1bd2b42fb4f6b567651045b9ce.md",
+    "asset": "/_agent-markdown/87b321d48651f695e9558107cd7a15e9c6210e4149de70a378788f5d913e5466.md",
     "canonical": "https://keeyakauto.com/es/export-services/buying-guide/",
-    "etag": "\"md-80ea92655a5502d699082d921083a6dc9a23cc1bd2b42fb4f6b567651045b9ce\"",
-    "tokens": 3395
+    "etag": "\"md-87b321d48651f695e9558107cd7a15e9c6210e4149de70a378788f5d913e5466\"",
+    "tokens": 3731
   },
   "/es/export-services/buying-guide/byd-export-supplier/": {
     "asset": "/_agent-markdown/7dad73ff4138bb8bc872098c412f0ffe1ac2d93eaae9c22cc8489e470de1f767.md",
@@ -220,6 +220,18 @@
     "canonical": "https://keeyakauto.com/es/export-services/buying-guide/changan-version-verification/",
     "etag": "\"md-723fd07a4949c7201301def72de6d5a76b93aa2c8d9a2fb45c1d518d15609772\"",
     "tokens": 4941
+  },
+  "/es/export-services/buying-guide/chery-cars-export-procurement/": {
+    "asset": "/_agent-markdown/ac4da7bd4422bc43c4351a88c806f73c14277c648dd5ee0b54155a7e6380d962.md",
+    "canonical": "https://keeyakauto.com/es/export-services/buying-guide/chery-cars-export-procurement/",
+    "etag": "\"md-ac4da7bd4422bc43c4351a88c806f73c14277c648dd5ee0b54155a7e6380d962\"",
+    "tokens": 5240
+  },
+  "/es/export-services/buying-guide/china-market-toyota-overseas-compatibility/": {
+    "asset": "/_agent-markdown/0ddf4ace2bb3538e23db2e1ed6fc707ae60bf022adafc5f38b5b584762854231.md",
+    "canonical": "https://keeyakauto.com/es/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+    "etag": "\"md-0ddf4ace2bb3538e23db2e1ed6fc707ae60bf022adafc5f38b5b584762854231\"",
+    "tokens": 5317
   },
   "/es/export-services/buying-guide/chinese-car-diagnostics-parts-software/": {
     "asset": "/_agent-markdown/d7a765b83ce35b4cd8389136c198773796a0cf9d27c7286aa347d9bbc9694b67.md",
@@ -286,6 +298,12 @@
     "canonical": "https://keeyakauto.com/es/export-services/buying-guide/jetour-suv-export-supplier/",
     "etag": "\"md-81d145905653581c680b766181dd112b71901dc7013c2fc27b2a9f8dc3400ece\"",
     "tokens": 5382
+  },
+  "/es/export-services/buying-guide/mg4-china-version-charging-range/": {
+    "asset": "/_agent-markdown/a3f5969beac3ae3fa5b541f7cce24694739aadf532e5de81b8961e7b69b20a35.md",
+    "canonical": "https://keeyakauto.com/es/export-services/buying-guide/mg4-china-version-charging-range/",
+    "etag": "\"md-a3f5969beac3ae3fa5b541f7cce24694739aadf532e5de81b8961e7b69b20a35\"",
+    "tokens": 5293
   },
   "/es/export-services/buying-guide/phev-fleet-running-costs/": {
     "asset": "/_agent-markdown/4aa7a668979f31b87f364eca33122c79f9f75667ed0c04c43e5e18d703120052.md",
@@ -402,10 +420,10 @@
     "tokens": 716
   },
   "/es/guides/comparisons/": {
-    "asset": "/_agent-markdown/b1b128788718264947c6247bf06ece71e94e7435473e9dc148a2073798734a2e.md",
+    "asset": "/_agent-markdown/24ba28bad517a8da63b413a757b1e14b49642bc158a65bcfe8ec0f43644f68d3.md",
     "canonical": "https://keeyakauto.com/es/guides/comparisons/",
-    "etag": "\"md-b1b128788718264947c6247bf06ece71e94e7435473e9dc148a2073798734a2e\"",
-    "tokens": 2837
+    "etag": "\"md-24ba28bad517a8da63b413a757b1e14b49642bc158a65bcfe8ec0f43644f68d3\"",
+    "tokens": 3008
   },
   "/es/guides/comparisons/choose-chinese-electric-hatchbacks-city-fleets/": {
     "asset": "/_agent-markdown/64abf341690e98695d97fc38a875430f3315a91fac043dbc56c772b2c3c5df9e.md",
@@ -432,10 +450,10 @@
     "tokens": 5223
   },
   "/es/guides/comparisons/five-seat-seven-seat-suvs-china/": {
-    "asset": "/_agent-markdown/a5018cadc8443a1d7d533d59405b3f0ad272f596dc0b8f58c5f61f9482d7df3e.md",
+    "asset": "/_agent-markdown/e922748362daaf9addcbffffc9afcd6a23cbdce6dfcbc7212d3117866765a90c.md",
     "canonical": "https://keeyakauto.com/es/guides/comparisons/five-seat-seven-seat-suvs-china/",
-    "etag": "\"md-a5018cadc8443a1d7d533d59405b3f0ad272f596dc0b8f58c5f61f9482d7df3e\"",
-    "tokens": 5086
+    "etag": "\"md-e922748362daaf9addcbffffc9afcd6a23cbdce6dfcbc7212d3117866765a90c\"",
+    "tokens": 7167
   },
   "/es/guides/comparisons/full-hybrid-vs-mild-hybrid/": {
     "asset": "/_agent-markdown/632c8c0c9529b95ec5fd22a9d43ad26b8b72ff23617cdf4f9981c4a0d1159590.md",
@@ -1848,10 +1866,10 @@
     "tokens": 1982
   },
   "/export-services/buying-guide/": {
-    "asset": "/_agent-markdown/de0907b6a5f60efc851892c199f264e9a9d462e6cfebbc6888fb33de7083aa72.md",
+    "asset": "/_agent-markdown/001bf42967e5f05183520130c67f7ce75eb3d2be71767b892871c12074233b3a.md",
     "canonical": "https://keeyakauto.com/export-services/buying-guide/",
-    "etag": "\"md-de0907b6a5f60efc851892c199f264e9a9d462e6cfebbc6888fb33de7083aa72\"",
-    "tokens": 3207
+    "etag": "\"md-001bf42967e5f05183520130c67f7ce75eb3d2be71767b892871c12074233b3a\"",
+    "tokens": 3521
   },
   "/export-services/buying-guide/byd-export-supplier/": {
     "asset": "/_agent-markdown/41dd5766e3648e6cbac4a626779c5cca5d50678d563c9b854a48767fbbbe3ed1.md",
@@ -1876,6 +1894,18 @@
     "canonical": "https://keeyakauto.com/export-services/buying-guide/changan-version-verification/",
     "etag": "\"md-bcfd8343c62dee1cf57db5cdfe001337365a64aab4b3e84ffdd32b2732a05219\"",
     "tokens": 5122
+  },
+  "/export-services/buying-guide/chery-cars-export-procurement/": {
+    "asset": "/_agent-markdown/c9c025ec70bd69884aae1393bf8bcaed6abfd3be32db11214f90afef3238558e.md",
+    "canonical": "https://keeyakauto.com/export-services/buying-guide/chery-cars-export-procurement/",
+    "etag": "\"md-c9c025ec70bd69884aae1393bf8bcaed6abfd3be32db11214f90afef3238558e\"",
+    "tokens": 5045
+  },
+  "/export-services/buying-guide/china-market-toyota-overseas-compatibility/": {
+    "asset": "/_agent-markdown/336c39243f6dffeb118810daf68dc033ad57fac07508814685c48721d76925e5.md",
+    "canonical": "https://keeyakauto.com/export-services/buying-guide/china-market-toyota-overseas-compatibility/",
+    "etag": "\"md-336c39243f6dffeb118810daf68dc033ad57fac07508814685c48721d76925e5\"",
+    "tokens": 4905
   },
   "/export-services/buying-guide/chinese-car-diagnostics-parts-software/": {
     "asset": "/_agent-markdown/af9db420ba6e21b4e34531e19605f005cb45bc6dfcf178319a80e5b341ec7089.md",
@@ -1942,6 +1972,12 @@
     "canonical": "https://keeyakauto.com/export-services/buying-guide/jetour-suv-export-supplier/",
     "etag": "\"md-1c857a9419f00eb611243e67a1f83bfc251d3cb6d6b851c42d2c00c4089dd557\"",
     "tokens": 5093
+  },
+  "/export-services/buying-guide/mg4-china-version-charging-range/": {
+    "asset": "/_agent-markdown/595662096c3735228e818499259042c8ee10f08fa15e735c1443ee5d78bd197a.md",
+    "canonical": "https://keeyakauto.com/export-services/buying-guide/mg4-china-version-charging-range/",
+    "etag": "\"md-595662096c3735228e818499259042c8ee10f08fa15e735c1443ee5d78bd197a\"",
+    "tokens": 5132
   },
   "/export-services/buying-guide/phev-fleet-running-costs/": {
     "asset": "/_agent-markdown/03c62aa6ad5f9613d02cd21fa82c6f95df22179b638a5e8c633fdf5f478e78fe.md",
@@ -2058,10 +2094,10 @@
     "tokens": 659
   },
   "/guides/comparisons/": {
-    "asset": "/_agent-markdown/662975e1957222d084adad9efbf02e6f8b87ebebf5b18f5fedb939d6bdf9a01f.md",
+    "asset": "/_agent-markdown/de18b822282742766c37cfbb46de783a468b28dd63313e12ec60d1dc907e3590.md",
     "canonical": "https://keeyakauto.com/guides/comparisons/",
-    "etag": "\"md-662975e1957222d084adad9efbf02e6f8b87ebebf5b18f5fedb939d6bdf9a01f\"",
-    "tokens": 2520
+    "etag": "\"md-de18b822282742766c37cfbb46de783a468b28dd63313e12ec60d1dc907e3590\"",
+    "tokens": 2674
   },
   "/guides/comparisons/choose-chinese-electric-hatchbacks-city-fleets/": {
     "asset": "/_agent-markdown/057dc0b25468dca1aefe06daf1d7773d13d0f2dbf09731a48446d9ec5859240e.md",
@@ -2088,10 +2124,10 @@
     "tokens": 4840
   },
   "/guides/comparisons/five-seat-seven-seat-suvs-china/": {
-    "asset": "/_agent-markdown/cb76cd442bfdbe80f3e003dfd5f08f9fe278f266bc00501bb33e58b7c02d232a.md",
+    "asset": "/_agent-markdown/0eff6e04054490cc1d76331c7b92de199edbf15798f462d9cb08295649ac4784.md",
     "canonical": "https://keeyakauto.com/guides/comparisons/five-seat-seven-seat-suvs-china/",
-    "etag": "\"md-cb76cd442bfdbe80f3e003dfd5f08f9fe278f266bc00501bb33e58b7c02d232a\"",
-    "tokens": 4670
+    "etag": "\"md-0eff6e04054490cc1d76331c7b92de199edbf15798f462d9cb08295649ac4784\"",
+    "tokens": 6415
   },
   "/guides/comparisons/full-hybrid-vs-mild-hybrid/": {
     "asset": "/_agent-markdown/ad11d45b2fb4541b3f8b61d8ade35f6f4c2d5de6c4cefd0d2ef4ebb61c14f218.md",

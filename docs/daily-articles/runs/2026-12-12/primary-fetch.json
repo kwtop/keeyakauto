@@ -1,0 +1,37 @@
+[
+  {
+    "name": "gac-warranty.html",
+    "url": "https://www.gac-toyota.com.cn/warranty-period",
+    "status": 200,
+    "bytes": 2759,
+    "sha256": "79a507d3e4e54a408f8db0d51da97ecb704648266d1769a330439fdda1a39a6c"
+  },
+  {
+    "name": "gac-services.html",
+    "url": "https://www.gac-toyota.com.cn/vehicles/bozhi3X/note",
+    "status": 200,
+    "bytes": 2759,
+    "sha256": "79a507d3e4e54a408f8db0d51da97ecb704648266d1769a330439fdda1a39a6c"
+  },
+  {
+    "name": "mg4-config.json",
+    "url": "https://www.saicmg.com/data/carconfig-2026mg4.json",
+    "status": 200,
+    "bytes": 33231,
+    "sha256": "c8696dc723514e789b5eb6e4902a5496d2031e3034fe9f8b66afdc014b95b9a2"
+  },
+  {
+    "name": "gac-warranty.png",
+    "url": "https://www.gac-toyota.com.cn/assets/pc_warranty_period_table-BxuhVkVi.png",
+    "status": 200,
+    "bytes": 111409,
+    "sha256": "83b80d7dff09089dbaea85be0f04d5196d80dec3d75613ee30224f3bfccb4928"
+  },
+  {
+    "name": "toyota-bz3x-manual.pdf",
+    "url": "https://www.gac-toyota.com.cn/pdf/web/usermanual/%E9%93%82%E6%99%BA3X%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C_2605%E7%89%88%EF%BC%8801999-YL004%EF%BC%89.pdf",
+    "status": 200,
+    "bytes": 51198486,
+    "sha256": "4876f00cf58bb730aa19511f333aa8bd3869c1375bfa3e51b36cbeee10aca1ad"
+  }
+]

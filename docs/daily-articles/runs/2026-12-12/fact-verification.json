@@ -1,0 +1,66 @@
+{
+  "verifiedAt": "2026-12-12T02:15:48.830Z",
+  "sourceReferencesRead": {
+    "body": "All four complete public bodies",
+    "planning": "All selected article scopes and applicable planning; numeric, evidence-gap, revision and publication sections in each verification report"
+  },
+  "items": [
+    {
+      "slug": "five-seat-seven-seat-suvs-china",
+      "findings": [
+        "NHTSA child-seat fit and manual requirements; warning, camera and intervention functions are distinct.",
+        "Euro NCAP dual equipment ratings and test-year applicability verified.",
+        "Skoda standard one-litre blocks and measurement-condition differences verified.",
+        "BYD Zambia PDF page2 visually checked: minimum310L with spare and440L without;130L difference is29.55% of440L, roundedabout30%. Regional example only.",
+        "5200-4400=800mm and5200-4800=400mm total bay allowance, not tailgate clearance."
+      ],
+      "retention": "Existing canonical, original published date absent remains absent; four original sections plus two operational paragraphs retained, including six-model reference table explicitly dated21November2026 and7.92L/100km historical catalogue record. Dead internal links retargeted to active guides/services."
+    },
+    {
+      "slug": "china-market-toyota-overseas-compatibility",
+      "findings": [
+        "GAC current warranty module dated31July2026 and public table image visually checked: HEV36months/100000km; model-specific EV/PHEV/bZ4X/bZ3X periods distinct; applies GAC Toyota-brand vehicles produced after1Jan2025.",
+        "Current GAC FAQ basic traction battery,motor,controller8years/150000km, first-owner non-commercial extra benefits distinct from promotional responsibility schemes.",
+        "Official bZ3X2605 manual downloaded51MB,412pages; PDF336-343 (printed328-335) read; printed328 visually checked:AC slow/DC fast, Toyota-supplied220VAC portable option, correct socket and effective earthing.",
+        "Toyota US Parts Center accepts VIN and part-number search; it is not proof of China VIN coverage."
+      ],
+      "limitations": [
+        "No offeredVIN or destination charging hardware. No AC/DC standard, adapter approval, actual warranty acceptance or app functionality claimed.",
+        "Old bZ3X service-terms URL now resolves to a site shell rather than current readable terms. The mainland-only entitlement claim is removed and replaced with current manual-based functional limits and a requirement for current terms."
+      ],
+      "editorialChange": "Retitle as overseas parts,warranty and support. The article is a purchasing-evidence guide; vehicle-specific charging and software acceptance remain explicitly pending, not marked technically approved."
+    },
+    {
+      "slug": "chery-cars-export-procurement",
+      "findings": [
+        "Public local catalogue and business pages support named KEEYAK roles and market-version examples, not stock, authorization or availability promises.",
+        "ICC CIF cost/insurance to destination vs risk on board at origin, and FCA container delivery distinctions verified.",
+        "MOFCOM2025notice checked:from1Jan2026applications within180days including180 require manufacturer-issued/stamped after-sales confirmation. Other used-export and destination requirements still apply.",
+        "Hypothetical per-car subtotal13000+80+620+1450+110+300+250=15810;12units189720. Second15430+300+250=15980;12units191760;difference170/car2040/batch."
+      ],
+      "retiredLinkHandling": "Retired eligibility-guide reference changed to active sourcing-inspection page."
+    },
+    {
+      "slug": "mg4-china-version-charging-range",
+      "findings": [
+        "MG China current JSON downloaded200,SHA recorded:8variants;437group42.8kWhLFP,530group53.9kWh with LFP separate from semi-solid;30-80%20/21minutes;4395mm,2750mm,FWD.",
+        "Official2022EUlaunch4287mm/2705mmMSP; Jan28,2026UKannouncement distinguishesUrban andMG4EV; currentUKUrbanE3FWD andWLTP scoped toUK.",
+        "AustraliaUrban2026PDFpage20 table:CCSType2,6.6kW and model-specificratings do not establish China-market equipment.",
+        "MGChina manual lookup requires17-characterVIN. CharINCANvsPLC/physicaladapter limits andDOEonboardAC-DCconversion checked.",
+        "Assumed40/50kWh x75%=30/37.5;160km at17/22kWhper100km=27.2/35.2. Margins2.8/10.3 and-5.2/2.3. 2.3/22*100=10.45km.",
+        "27.2/.90=30.222..kWh;30.2/6.6=4.58h, /3.3=9.15h;rounded6cars181.2kWh in6h=30.2kWaverage."
+      ],
+      "limitations": [
+        "ChinaVIN-specific inlet standards, onboard charger and destination compatibility remain unverified. Conditional branches do not assert any inlet as fitted.",
+        "Older KEEYAK product timing differs from current Chinese matrix; retain market/battery/source conditions and do not silently modify a different product record."
+      ],
+      "editorialChange": "Title and metadata focus on verified market-version,battery and energy-planning decisions. No universal compatibility result or expert test is claimed."
+    }
+  ],
+  "publicationBoundaries": {
+    "sourceFilesReadOnly": true,
+    "withdrawnManifestUnchanged": true,
+    "sourceDraftGapsNotRepresentedAsResolved": true,
+    "realAuthorOrVehicleTestNotInvented": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "verifiedAt": "2026-12-12T02:15:48.839Z",
+  "changes": [
+    {
+      "slug": "five-seat-seven-seat-suvs-china",
+      "change": "Existing canonical, original published date absent remains absent; four original sections plus two operational paragraphs retained, including six-model reference table explicitly dated21November2026 and7.92L/100km historical catalogue record. Dead internal links retargeted to active guides/services.",
+      "limitations": []
+    },
+    {
+      "slug": "china-market-toyota-overseas-compatibility",
+      "change": "Retitle as overseas parts,warranty and support. The article is a purchasing-evidence guide; vehicle-specific charging and software acceptance remain explicitly pending, not marked technically approved.",
+      "limitations": [
+        "No offeredVIN or destination charging hardware. No AC/DC standard, adapter approval, actual warranty acceptance or app functionality claimed.",
+        "Old bZ3X service-terms URL now resolves to a site shell rather than current readable terms. The mainland-only entitlement claim is removed and replaced with current manual-based functional limits and a requirement for current terms."
+      ]
+    },
+    {
+      "slug": "mg4-china-version-charging-range",
+      "change": "Title and metadata focus on verified market-version,battery and energy-planning decisions. No universal compatibility result or expert test is claimed.",
+      "limitations": [
+        "ChinaVIN-specific inlet standards, onboard charger and destination compatibility remain unverified. Conditional branches do not assert any inlet as fitted.",
+        "Older KEEYAK product timing differs from current Chinese matrix; retain market/battery/source conditions and do not silently modify a different product record."
+      ]
+    }
+  ]
+}
